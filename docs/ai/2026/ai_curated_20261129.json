@@ -1,0 +1,238 @@
+{
+  "analysis_date": "2026-11-29",
+  "total_analyzed": 90,
+  "model": "qwen3.7-flash",
+  "categories": {
+    "Desktop OS": [
+      {
+        "id": "CVE-2026-132876",
+        "reason": "Adobe Dreamweaver relies on a vulnerable third-party component that could lead to arbitrary code execution within the user context. This poses a direct threat to desktop development environments relying on the IDE.",
+        "reason_en": "Adobe Dreamweaver relies on a vulnerable third-party component that could lead to arbitrary code execution within the user context. This poses a direct threat to desktop development environments relying on the IDE.",
+        "reason_zh": "Adobe Dreamweaver 依赖一个存在漏洞的第三方组件，可能导致在用户上下文中执行任意代码。这对依赖该 IDE 的桌面开发环境构成直接威胁。"
+      },
+      {
+        "id": "CVE-2026-133708",
+        "reason": "Crafted CIF symmetry operations trigger Python code execution via an unsafe eval() call in diffpy.structure. Researchers and engineers processing crystallographic data on desktop systems face immediate exploitation risks.",
+        "reason_en": "Crafted CIF symmetry operations trigger Python code execution via an unsafe eval() call in diffpy.structure. Researchers and engineers processing crystallographic data on desktop systems face immediate exploitation risks.",
+        "reason_zh": "构造的 CIF 对称操作通过 diffpy.structure 中不安全的 eval() 调用触发 Python 代码执行。在桌面系统上处理晶体学数据的研究人员和工程师面临即时的利用风险。"
+      },
+      {
+        "id": "CVE-2026-133707",
+        "reason": "Planted format functions in metadata files are passed to eval(), enabling arbitrary R code execution in the targets package. Desktop data scientists managing reproducible research workflows are highly exposed.",
+        "reason_en": "Planted format functions in metadata files are passed to eval(), enabling arbitrary R code execution in the targets package. Desktop data scientists managing reproducible research workflows are highly exposed.",
+        "reason_zh": "元数据文件中植入的格式函数被传入 eval()，可在 targets 包中实现任意 R 代码执行。管理可重复研究工作流程的桌面数据科学家面临极高的暴露风险。"
+      },
+      {
+        "id": "CVE-2026-138154",
+        "reason": "Malicious Steam Workshop mods can escape the game sandbox by invoking ConsoleCommand with a start file URI. Players downloading community content risk full system compromise through predictable installation paths.",
+        "reason_en": "Malicious Steam Workshop mods can escape the game sandbox by invoking ConsoleCommand with a start file URI. Players downloading community content risk full system compromise through predictable installation paths.",
+        "reason_zh": "恶意的 Steam Workshop 模组可通过使用 start 文件 URI 调用 ConsoleCommand 来逃逸游戏沙箱。下载社区内容的玩家可能因可预测的安装路径而面临系统完全沦陷的风险。"
+      }
+    ],
+    "Mobile Security": [
+      {
+        "id": "CVE-2026-138160",
+        "reason": "A stack-based buffer overflow in ReadBackupTextLen() allows memory corruption via crafted GSM backup files containing overlong quoted text. Mobile synchronization clients processing untrusted backups are directly vulnerable.",
+        "reason_en": "A stack-based buffer overflow in ReadBackupTextLen() allows memory corruption via crafted GSM backup files containing overlong quoted text. Mobile synchronization clients processing untrusted backups are directly vulnerable.",
+        "reason_zh": "ReadBackupTextLen() 中存在基于栈的缓冲区溢出漏洞，可通过包含超长引号文本的构造 GSM 备份文件导致内存损坏。处理不受信任备份的移动同步客户端直接面临此漏洞威胁。"
+      },
+      {
+        "id": "CVE-2026-138161",
+        "reason": "LoadBackup() fails to validate MD5 value lengths, enabling heap corruption and pointer overwrites during phonebook restoration. Attackers leveraging compromised backup archives can achieve arbitrary code execution on connected mobile devices.",
+        "reason_en": "LoadBackup() fails to validate MD5 value lengths, enabling heap corruption and pointer overwrites during phonebook restoration. Attackers leveraging compromised backup archives can achieve arbitrary code execution on connected mobile devices.",
+        "reason_zh": "LoadBackup() 未验证 MD5 值长度，导致电话簿恢复期间发生堆损坏和指针覆盖。利用受损备份档案的攻击者可在已连接移动设备上实现任意代码执行。"
+      },
+      {
+        "id": "CVE-2026-138162",
+        "reason": "Oversized encoded phonebook text triggers a stack-based overflow in ALCATEL_EncodeString() during GSM restore operations. Mobile device management tools integrating Alcatel handsets face critical memory safety failures.",
+        "reason_en": "Oversized encoded phonebook text triggers a stack-based overflow in ALCATEL_EncodeString() during GSM restore operations. Mobile device management tools integrating Alcatel handsets face critical memory safety failures.",
+        "reason_zh": "过大的编码电话簿文本在 GSM 恢复操作期间会触发 ALCATEL_EncodeString() 中的栈溢出。集成 Alcatel 手机的移动设备管理工具面临严重的内存安全故障。"
+      }
+    ],
+    "IoT Security": [
+      {
+        "id": "CVE-2026-138091",
+        "reason": "Missing authentication in the Tenda AC10U Web UI Telnet service allows unauthenticated remote access. With public exploits available, home network administrators face immediate device takeover risks.",
+        "reason_en": "Missing authentication in the Tenda AC10U Web UI Telnet service allows unauthenticated remote access. With public exploits available, home network administrators face immediate device takeover risks.",
+        "reason_zh": "Tenda AC10U Web UI 的 Telnet 服务缺少身份验证机制，允许未经认证的远程访问。随着公开利用代码的出现，家庭网络管理员面临设备被立即接管的风险。"
+      },
+      {
+        "id": "CVE-2026-138090",
+        "reason": "OS command injection in the ATE Service HTTP daemon enables remote attackers to execute arbitrary system commands. Publicly disclosed exploits make this firmware version critically vulnerable to complete IoT compromise.",
+        "reason_en": "OS command injection in the ATE Service HTTP daemon enables remote attackers to execute arbitrary system commands. Publicly disclosed exploits make this firmware version critically vulnerable to complete IoT compromise.",
+        "reason_zh": "ATE Service HTTP 守护进程中存在操作系统命令注入漏洞，使远程攻击者能够执行任意系统命令。公开披露的利用代码使该固件版本极易受到攻击，面临物联网设备完全沦陷的风险。"
+      },
+      {
+        "id": "CVE-2026-134882",
+        "reason": "The TOTOLINK A7100RU CGI handler suffers from OS command injection in the OVPN export function. Remote attackers can leverage this flaw to gain full control over consumer-grade routing hardware.",
+        "reason_en": "The TOTOLINK A7100RU CGI handler suffers from OS command injection in the OVPN export function. Remote attackers can leverage this flaw to gain full control over consumer-grade routing hardware.",
+        "reason_zh": "TOTOLINK A7100RU 的 CGI 处理器在 OVPN 导出功能中存在操作系统命令注入漏洞。远程攻击者可利用此缺陷获取对消费级路由硬件的完全控制权。"
+      },
+      {
+        "id": "CVE-2026-135788",
+        "reason": "OS command injection in the D-Link DIR-X1860 anweb binary allows remote exploitation via manipulated arguments. Active public availability of the exploit significantly increases the threat landscape for widespread Wi-Fi deployments.",
+        "reason_en": "OS command injection in the D-Link DIR-X1860 anweb binary allows remote exploitation via manipulated arguments. Active public availability of the exploit significantly increases the threat landscape for widespread Wi-Fi deployments.",
+        "reason_zh": "D-Link DIR-X1860 的 anweb 二进制文件中存在操作系统命令注入漏洞，可通过操纵参数进行远程利用。该利用代码的广泛公开显著增加了大规模 Wi-Fi 部署面临的威胁态势。"
+      }
+    ],
+    "Cloud Security": [
+      {
+        "id": "CVE-2026-138080",
+        "reason": "Missing authentication in the TencentCloud Octop Setup Wizard permits remote attackers to bypass initial configuration controls. Unauthorized parties could manipulate cloud platform settings or install backdoors during deployment.",
+        "reason_en": "Missing authentication in the TencentCloud Octop Setup Wizard permits remote attackers to bypass initial configuration controls. Unauthorized parties could manipulate cloud platform settings or install backdoors during deployment.",
+        "reason_zh": "TencentCloud Octop 安装向导缺少身份验证，允许远程攻击者绕过初始配置控制。未经授权方可能在部署过程中篡改云平台设置或植入后门。"
+      },
+      {
+        "id": "CVE-2026-135389",
+        "reason": "Pion DTLS prematurely saves session IDs and master secrets before enforcing client authentication checks. This design flaw undermines TLS security guarantees for cloud-native datagram communications.",
+        "reason_en": "Pion DTLS prematurely saves session IDs and master secrets before enforcing client authentication checks. This design flaw undermines TLS security guarantees for cloud-native datagram communications.",
+        "reason_zh": "Pion DTLS 在强制执行客户端身份验证检查之前过早保存会话 ID 和主密钥。这一设计缺陷破坏了云原生数据报通信的 TLS 安全保证。"
+      },
+      {
+        "id": "CVE-2026-130178",
+        "reason": "An incomplete IPv6 blocklist in AutoGPT’s SSRF protection allows authenticated users to probe internal cloud services. AI workflow orchestrators remain exposed to lateral movement attacks against backend infrastructure.",
+        "reason_en": "An incomplete IPv6 blocklist in AutoGPT’s SSRF protection allows authenticated users to probe internal cloud services. AI workflow orchestrators remain exposed to lateral movement attacks against backend infrastructure.",
+        "reason_zh": "AutoGPT 的 SSRF 保护中不完整的 IPv6 黑名单允许经过身份验证的用户探测内部云服务。AI 工作流编排器仍面临针对后端基础设施的横向移动攻击风险。"
+      },
+      {
+        "id": "CVE-2026-136190",
+        "reason": "Authorization bypass in gitea-mirror’s SSO provider handlers exposes OIDC client secrets to any authenticated user. Cloud identity management systems risk credential theft and unauthorized provider modifications.",
+        "reason_en": "Authorization bypass in gitea-mirror’s SSO provider handlers exposes OIDC client secrets to any authenticated user. Cloud identity management systems risk credential theft and unauthorized provider modifications.",
+        "reason_zh": "gitea-mirror 的 SSO 提供程序处理程序中存在授权绕过漏洞，导致任何经过身份验证的用户都能获取 OIDC 客户端密钥。云身份管理系统面临凭证被盗和未经授权修改提供程序的风险。"
+      }
+    ],
+    "Network Devices": [
+      {
+        "id": "CVE-2026-135792",
+        "reason": "OS command injection in Panabit Smart Application Gateway’s email authentication module allows remote attackers to execute system commands. Enterprise traffic management appliances face critical compromise due to unsanitized CGI inputs.",
+        "reason_en": "OS command injection in Panabit Smart Application Gateway’s email authentication module allows remote attackers to execute system commands. Enterprise traffic management appliances face critical compromise due to unsanitized CGI inputs.",
+        "reason_zh": "Panabit Smart Application Gateway 的电子邮件认证模块中存在操作系统命令注入漏洞，允许远程攻击者执行系统命令。由于未过滤的 CGI 输入，企业流量管理设备面临严重的安全妥协风险。"
+      },
+      {
+        "id": "CVE-2026-134850",
+        "reason": "WatchYourLAN’s Web API suffers from server-side request forgery in the port state retrieval function. Network monitoring tools can be weaponized to perform internal reconnaissance or redirect traffic flows.",
+        "reason_en": "WatchYourLAN’s Web API suffers from server-side request forgery in the port state retrieval function. Network monitoring tools can be weaponized to perform internal reconnaissance or redirect traffic flows.",
+        "reason_zh": "WatchYourLAN 的 Web API 在端口状态检索功能中存在服务端请求伪造漏洞。网络监控工具可能被武器化，用于执行内部侦察或重定向流量。"
+      }
+    ],
+    "Industrial Control": [
+      {
+        "id": "CVE-2026-131849",
+        "reason": "Heap-based buffer overflow in Snap7’s SZL read operation allows malicious PLCs to overwrite client memory. SCADA integrations processing untrusted industrial controller responses face critical memory corruption risks.",
+        "reason_en": "Heap-based buffer overflow in Snap7’s SZL read operation allows malicious PLCs to overwrite client memory. SCADA integrations processing untrusted industrial controller responses face critical memory corruption risks.",
+        "reason_zh": "Snap7 的 SZL 读取操作中存在基于堆的缓冲区溢出漏洞，允许恶意 PLC 覆盖客户端内存。处理不受信任工业控制器响应的 SCADA 集成系统面临严重的内存损坏风险。"
+      },
+      {
+        "id": "CVE-2026-131848",
+        "reason": "Out-of-bounds writes in Snap7’s multi-variable read function occur due to unchecked DataLength fields. Rogue industrial controllers can exploit this flaw to corrupt client buffers and disrupt automation processes.",
+        "reason_en": "Out-of-bounds writes in Snap7’s multi-variable read function occur due to unchecked DataLength fields. Rogue industrial controllers can exploit this flaw to corrupt client buffers and disrupt automation processes.",
+        "reason_zh": "Snap7 的多变量读取函数中因未检查 DataLength 字段而导致越界写入。恶意工业控制器可利用此缺陷破坏客户端缓冲区并干扰自动化流程。"
+      },
+      {
+        "id": "CVE-2026-11826",
+        "reason": "OpenPLC’s getData() function reads delimiter-separated characters into a fixed-size buffer without bounds validation. Runtime PLC configurations processed from untrusted sources can trigger heap corruption and code execution.",
+        "reason_en": "OpenPLC’s getData() function reads delimiter-separated characters into a fixed-size buffer without bounds validation. Runtime PLC configurations processed from untrusted sources can trigger heap corruption and code execution.",
+        "reason_zh": "OpenPLC 的 getData() 函数将分隔符分隔的字符读入固定大小缓冲区且未进行边界验证。从不受信任来源处理的运行时 PLC 配置可能触发堆损坏和代码执行。"
+      },
+      {
+        "id": "CVE-2026-121016",
+        "reason": "CODESYS visualization data lacks sufficient runtime restrictions, enabling local program execution on engineering workstations. Industrial automation setups connecting to malicious runtimes risk full control plane compromise.",
+        "reason_en": "CODESYS visualization data lacks sufficient runtime restrictions, enabling local program execution on engineering workstations. Industrial automation setups connecting to malicious runtimes risk full control plane compromise.",
+        "reason_zh": "CODESYS 可视化数据缺乏足够的运行时限制，可在工程工作站上启用本地程序执行。连接到恶意运行时的工业自动化组态面临控制平面完全沦陷的风险。"
+      }
+    ],
+    "Web Security": [
+      {
+        "id": "CVE-2026-63305",
+        "reason": "AVideo concatenates unsanitized notifyCode and callback parameters into shell commands, enabling OS command injection. Video streaming platforms processing encrypted payloads face direct remote code execution threats.",
+        "reason_en": "AVideo concatenates unsanitized notifyCode and callback parameters into shell commands, enabling OS command injection. Video streaming platforms processing encrypted payloads face direct remote code execution threats.",
+        "reason_zh": "AVideo 将未过滤的 notifyCode 和 callback 参数拼接至 Shell 命令中，导致操作系统命令注入。处理加密负载的视频流媒体平台面临直接的远程代码执行威胁。"
+      },
+      {
+        "id": "CVE-2026-126806",
+        "reason": "Stored cross-site scripting in AVideo occurs when unescaped video download links are rendered in Source tags. Attackers embedding event-handler payloads can compromise viewer browsers and steal session cookies.",
+        "reason_en": "Stored cross-site scripting in AVideo occurs when unescaped video download links are rendered in Source tags. Attackers embedding event-handler payloads can compromise viewer browsers and steal session cookies.",
+        "reason_zh": "当未转义的视频下载链接在 Source 标签中渲染时，AVideo 会发生存储型跨站脚本漏洞。嵌入事件处理程序负载的攻击者可劫持观看者浏览器并窃取会话 Cookie。"
+      },
+      {
+        "id": "CVE-2026-135691",
+        "reason": "Open5GS WebUI incorrectly authorizes user-role accounts to modify the Account model, enabling privilege escalation. Telecom management portals risk account takeover and password hash manipulation by lower-privileged users.",
+        "reason_en": "Open5GS WebUI incorrectly authorizes user-role accounts to modify the Account model, enabling privilege escalation. Telecom management portals risk account takeover and password hash manipulation by lower-privileged users.",
+        "reason_zh": "Open5GS WebUI 错误地授权用户角色账户修改 Account 模型，导致权限提升。电信管理门户面临低权限用户接管账户和篡改密码哈希的风险。"
+      },
+      {
+        "id": "CVE-2026-135695",
+        "reason": "Authorization bypass in rConfig’s users API allows authenticated users to update administrator accounts and reset passwords. Network configuration management web applications suffer from broken access control mechanisms.",
+        "reason_en": "Authorization bypass in rConfig’s users API allows authenticated users to update administrator accounts and reset passwords. Network configuration management web applications suffer from broken access control mechanisms.",
+        "reason_zh": "rConfig 的 users API 中存在授权绕过漏洞，允许经过身份验证的用户更新管理员账户并重置密码。网络配置管理 Web 应用程序存在访问控制机制失效的问题。"
+      },
+      {
+        "id": "CVE-2026-138119",
+        "reason": "Reflected cross-site scripting in Kestra’s execution page sort parameter enables unauthenticated JavaScript execution. Workflow orchestration dashboards expose users to phishing-style attacks via crafted URLs.",
+        "reason_en": "Reflected cross-site scripting in Kestra’s execution page sort parameter enables unauthenticated JavaScript execution. Workflow orchestration dashboards expose users to phishing-style attacks via crafted URLs.",
+        "reason_zh": "Kestra 的执行页面排序参数中存在反射型跨站脚本漏洞，可实现未经认证的 JavaScript 执行。工作流编排仪表板使用户面临通过构造 URL 发起的钓鱼式攻击风险。"
+      },
+      {
+        "id": "CVE-2026-138093",
+        "reason": "SQL injection in Yona CMS’s admin login controller allows remote attackers to manipulate database queries. Deployments on network-facing web servers risk unauthorized administrative access and data exfiltration.",
+        "reason_en": "SQL injection in Yona CMS’s admin login controller allows remote attackers to manipulate database queries. Deployments on network-facing web servers risk unauthorized administrative access and data exfiltration.",
+        "reason_zh": "Yona CMS 的管理员登录控制器中存在 SQL 注入漏洞，允许远程攻击者操纵数据库查询。部署在网络面向的 Web 服务器上的实例面临未授权管理访问和数据泄露的风险。"
+      }
+    ],
+    "Databases & Middleware": [
+      {
+        "id": "CVE-2026-99362",
+        "reason": "The Linux kernel NFS server fails to preflight SEQUENCE replies before accepting slots, allowing session negotiation abuse. Storage middleware relying on NFS faces potential resource exhaustion and protocol manipulation.",
+        "reason_en": "The Linux kernel NFS server fails to preflight SEQUENCE replies before accepting slots, allowing session negotiation abuse. Storage middleware relying on NFS faces potential resource exhaustion and protocol manipulation.",
+        "reason_zh": "Linux 内核 NFS 服务器在接受槽位前未预检 SEQUENCE 回复，导致会话协商滥用。依赖 NFS 的存储中间件面临潜在的资源耗尽和协议操纵风险。"
+      },
+      {
+        "id": "CVE-2026-101870",
+        "reason": "Uncontrolled recursion in cJSON when applying RFC 6902 JSON patches leads to stack exhaustion. JSON parsing libraries used across database drivers and API gateways are vulnerable to denial-of-service attacks.",
+        "reason_en": "Uncontrolled recursion in cJSON when applying RFC 6902 JSON patches leads to stack exhaustion. JSON parsing libraries used across database drivers and API gateways are vulnerable to denial-of-service attacks.",
+        "reason_zh": "在应用 RFC 6902 JSON 补丁时，cJSON 中的无控制递归会导致栈耗尽。广泛用于数据库驱动和 API 网关的 JSON 解析库易受拒绝服务攻击影响。"
+      },
+      {
+        "id": "CVE-2026-129975",
+        "reason": "Early returns following memory reallocation in gpgme leave internal pointers referencing freed memory, causing double-free conditions. Cryptographic middleware processing crafted inputs risks process memory corruption and crashes.",
+        "reason_en": "Early returns following memory reallocation in gpgme leave internal pointers referencing freed memory, causing double-free conditions. Cryptographic middleware processing crafted inputs risks process memory corruption and crashes.",
+        "reason_zh": "gpgme 在内存重新分配后提前返回，导致内部指针引用已释放内存，引发双重释放条件。处理构造输入的加密中间件面临进程内存损坏和崩溃的风险。"
+      },
+      {
+        "id": "CVE-2026-135740",
+        "reason": "FFmpeg’s histogram builder fails to clamp high bit-depth luma samples, triggering heap out-of-bounds writes. Media processing pipelines ingesting crafted video streams face memory corruption and potential code execution.",
+        "reason_en": "FFmpeg’s histogram builder fails to clamp high bit-depth luma samples, triggering heap out-of-bounds writes. Media processing pipelines ingesting crafted video streams face memory corruption and potential code execution.",
+        "reason_zh": "FFmpeg的直方图构建器未对高位深度亮度样本进行钳位处理，引发堆越界写入。接收构造视频流的媒体处理流水线面临内存损坏及潜在代码执行风险。"
+      }
+    ],
+    "Other": [
+      {
+        "id": "CVE-2026-137089",
+        "reason": "Prototype pollution in merge-deep-composed allows remote attackers to inject inherited properties via __proto__ keys. JavaScript utility libraries processing untrusted JSON inputs face widespread object manipulation risks.",
+        "reason_en": "Prototype pollution in merge-deep-composed allows remote attackers to inject inherited properties via __proto__ keys. JavaScript utility libraries processing untrusted JSON inputs face widespread object manipulation risks.",
+        "reason_zh": "merge-deep-composed存在原型链污染漏洞，允许远程攻击者通过__proto__键注入继承属性。处理不可信JSON输入的JavaScript工具库面临广泛的对象篡改风险。"
+      },
+      {
+        "id": "CVE-2026-137058",
+        "reason": "Cron-parser allocates unbounded memory when parsing oversized expressions, enabling denial-of-service attacks. Scheduling middleware handling unvalidated cron strings is vulnerable to rapid resource exhaustion.",
+        "reason_en": "Cron-parser allocates unbounded memory when parsing oversized expressions, enabling denial-of-service attacks. Scheduling middleware handling unvalidated cron strings is vulnerable to rapid resource exhaustion.",
+        "reason_zh": "Cron-parser在解析超大表达式时会分配无界内存，从而引发拒绝服务攻击。处理未经验证的cron字符串的调度中间件存在快速资源耗尽漏洞。"
+      },
+      {
+        "id": "CVE-2026-138159",
+        "reason": "Integer overflow in edbrowse skips heap reallocation for response bodies exceeding 2 GB, allowing buffer overruns. Lightweight terminal browsers processing malicious HTTP/FTP servers face memory corruption vulnerabilities.",
+        "reason_en": "Integer overflow in edbrowse skips heap reallocation for response bodies exceeding 2 GB, allowing buffer overruns. Lightweight terminal browsers processing malicious HTTP/FTP servers face memory corruption vulnerabilities.",
+        "reason_zh": "edbrowse存在整数溢出漏洞，在处理超过2GB的响应体时跳过堆内存重分配，从而导致缓冲区溢出。处理恶意HTTP/FTP服务器的轻量级终端浏览器存在内存损坏风险。"
+      },
+      {
+        "id": "CVE-2026-134836",
+        "reason": "Prefix-only origin checks in Dashy attach user credentials to lookalike hosts, facilitating token theft. Dashboard applications relying on simple host validation expose users to credential harvesting via crafted links.",
+        "reason_en": "Prefix-only origin checks in Dashy attach user credentials to lookalike hosts, facilitating token theft. Dashboard applications relying on simple host validation expose users to credential harvesting via crafted links.",
+        "reason_zh": "Dashy中仅基于前缀的同源检查机制会将用户凭据发送至外观相似的主机，从而导致令牌窃取。依赖简单主机验证的仪表板应用使用户面临通过构造链接泄露凭据的风险。"
+      }
+    ]
+  },
+  "summary": "Today's vulnerability landscape is dominated by remote code execution and memory corruption flaws spanning web applications, IoT devices, industrial control systems, and cloud infrastructure. Prominent attack vectors include OS command injection, stack and heap overflows, and authorization bypasses that affect widely deployed platforms such as AVideo, Snap7, D-Link routers, and TencentCloud services. These weaknesses expose critical endpoints to full system compromise and data exfiltration, highlighting the urgent need for improved input validation and access controls across consumer, enterprise, and operational technology environments.",
+  "summary_en": "Today's vulnerability landscape is dominated by remote code execution and memory corruption flaws spanning web applications, IoT devices, industrial control systems, and cloud infrastructure. Prominent attack vectors include OS command injection, stack and heap overflows, and authorization bypasses that affect widely deployed platforms such as AVideo, Snap7, D-Link routers, and TencentCloud services. These weaknesses expose critical endpoints to full system compromise and data exfiltration, highlighting the urgent need for improved input validation and access controls across consumer, enterprise, and operational technology environments.",
+  "summary_zh": "当前漏洞态势以跨Web应用、物联网设备、工业控制系统及云基础设施的远程代码执行与内存损坏缺陷为主导。主要攻击向量包括操作系统命令注入、栈/堆溢出及权限绕过，波及AVideo、Snap7、D-Link路由器及TencentCloud服务等广泛部署的平台。此类缺陷使关键端点面临系统完全沦陷与数据外泄风险，凸显了在消费级、企业级及运营技术环境中强化输入验证与访问控制的紧迫性。"
+}
