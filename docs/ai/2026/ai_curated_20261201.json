@@ -1,0 +1,1936 @@
+{
+  "analysis_date": "2026-12-01",
+  "total_analyzed": 1750,
+  "model": "qwen3.7-flash",
+  "categories": {
+    "Desktop OS": [
+      {
+        "id": "CVE-2026-136422",
+        "reason": "Memory corruption in Soda PDF parsing allows remote code execution upon opening malicious files, posing a direct threat to end-user workstations.",
+        "reason_en": "Memory corruption in Soda PDF parsing allows remote code execution upon opening malicious files, posing a direct threat to end-user workstations.",
+        "reason_zh": "Soda PDF 解析过程中的内存破坏漏洞允许在打开恶意文件时执行远程代码，对终端用户工作站构成直接威胁。"
+      },
+      {
+        "id": "CVE-2026-136423",
+        "reason": "Out-of-bounds write vulnerability in the same PDF parser enables arbitrary code execution, highlighting critical weaknesses in desktop document viewers.",
+        "reason_en": "Out-of-bounds write vulnerability in the same PDF parser enables arbitrary code execution, highlighting critical weaknesses in desktop document viewers.",
+        "reason_zh": "同一 PDF 解析器中的越界写入漏洞可导致任意代码执行，凸显了桌面文档查看器的严重安全缺陷。"
+      },
+      {
+        "id": "CVE-2026-138781",
+        "reason": "Incorrect bounds checks in GIMP's PSD plugin lead to out-of-bounds reads and potential code execution when processing crafted image files.",
+        "reason_en": "Incorrect bounds checks in GIMP's PSD plugin lead to out-of-bounds reads and potential code execution when processing crafted image files.",
+        "reason_zh": "GIMP 的 PSD 插件存在边界检查错误，在处理特制图像文件时会导致越界读取及潜在的代码执行风险。"
+      },
+      {
+        "id": "CVE-2026-138346",
+        "reason": "Flawed isolation between client instances on Windows and macOS allows cross-workstation file access, compromising user data privacy.",
+        "reason_en": "Flawed isolation between client instances on Windows and macOS allows cross-workstation file access, compromising user data privacy.",
+        "reason_zh": "Windows 与 macOS 客户端实例间的隔离机制存在缺陷，允许跨工作站访问文件，从而危及用户数据隐私。"
+      },
+      {
+        "id": "CVE-2026-100281",
+        "reason": "Local unprivileged users can exploit path validation flaws to force the LocalSystem service into authenticating to attacker-controlled SMB shares.",
+        "reason_en": "Local unprivileged users can exploit path validation flaws to force the LocalSystem service into authenticating to attacker-controlled SMB shares.",
+        "reason_zh": "本地非特权用户可利用路径验证缺陷，强制 LocalSystem 服务向攻击者控制的 SMB 共享进行身份验证。"
+      },
+      {
+        "id": "CVE-2026-136950",
+        "reason": "The macOS terminal hyperlink handler fails to sanitize OSC 8 sequences, enabling remote injection of malicious links via crafted terminal output.",
+        "reason_en": "The macOS terminal hyperlink handler fails to sanitize OSC 8 sequences, enabling remote injection of malicious links via crafted terminal output.",
+        "reason_zh": "macOS 终端超链接处理程序未能正确过滤 OSC 8 序列，允许通过构造的终端输出远程注入恶意链接。"
+      },
+      {
+        "id": "CVE-2026-33824",
+        "reason": "Actively exploited in the wild with a critical CVSS score, this flaw in the Windows IKE Extension allows unauthorized remote code execution, severely impacting endpoint security and network trust boundaries.",
+        "reason_en": "Actively exploited in the wild with a critical CVSS score, this flaw in the Windows IKE Extension allows unauthorized remote code execution, severely impacting endpoint security and network trust boundaries.",
+        "reason_zh": "该 Windows IKE Extension 漏洞具有高危 CVSS 评分且已在野外被积极利用，可导致未经授权的远程代码执行，严重破坏端点安全与网络信任边界。"
+      },
+      {
+        "id": "CVE-2026-41089",
+        "reason": "CVSS 9.8 stack-based buffer overflow in Windows Netlogon enables unauthenticated remote code execution over the network, critically threatening Active Directory authentication infrastructure.",
+        "reason_en": "CVSS 9.8 stack-based buffer overflow in Windows Netlogon enables unauthenticated remote code execution over the network, critically threatening Active Directory authentication infrastructure.",
+        "reason_zh": "Windows Netlogon 中存在 CVSS 9.8 分的基于栈的缓冲区溢出漏洞，允许通过网络进行无需身份验证的远程代码执行，严重威胁 Active Directory 认证基础设施。"
+      },
+      {
+        "id": "CVE-2026-40363",
+        "reason": "CVSS 8.4 heap-based buffer overflow in Microsoft Office allows unauthenticated local code execution via malicious files, posing a widespread risk to end-user workstations.",
+        "reason_en": "CVSS 8.4 heap-based buffer overflow in Microsoft Office allows unauthenticated local code execution via malicious files, posing a widespread risk to end-user workstations.",
+        "reason_zh": "Microsoft Office 中存在 CVSS 8.4 分的基于堆的缓冲区溢出漏洞，允许通过恶意文件实现无需身份验证的本地代码执行，对终端用户工作站构成广泛风险。"
+      },
+      {
+        "id": "CVE-2026-32091",
+        "reason": "CVSS 8.4 race condition in the Microsoft Brokering File System permits unauthorized local privilege escalation by exploiting improper resource synchronization.",
+        "reason_en": "CVSS 8.4 race condition in the Microsoft Brokering File System permits unauthorized local privilege escalation by exploiting improper resource synchronization.",
+        "reason_zh": "Microsoft Brokering File System 中存在 CVSS 8.4 分的竞争条件漏洞，可通过利用资源同步不当实现未经授权的本地权限提升。"
+      },
+      {
+        "id": "CVE-2026-35420",
+        "reason": "CVSS 7.8 heap-based buffer overflow in the Windows Kernel facilitates local privilege escalation, undermining core operating system security boundaries.",
+        "reason_en": "CVSS 7.8 heap-based buffer overflow in the Windows Kernel facilitates local privilege escalation, undermining core operating system security boundaries.",
+        "reason_zh": "Windows Kernel 中存在 CVSS 7.8 分的基于堆的缓冲区溢出漏洞，可导致本地权限提升，破坏核心操作系统的安全边界。"
+      },
+      {
+        "id": "CVE-2026-34329",
+        "reason": "Heap-based buffer overflow in Windows Message Queuing enables remote code execution over the network without user interaction, directly compromising endpoint integrity.",
+        "reason_en": "Heap-based buffer overflow in Windows Message Queuing enables remote code execution over the network without user interaction, directly compromising endpoint integrity.",
+        "reason_zh": "Windows Message Queuing 中存在基于堆的缓冲区溢出漏洞，允许无需用户交互即可通过网络执行远程代码，直接破坏端点完整性。"
+      },
+      {
+        "id": "CVE-2026-32157",
+        "reason": "Use-after-free in the Remote Desktop Client allows unauthorized network-based code execution, threatening widely deployed administrative and remote access tools.",
+        "reason_en": "Use-after-free in the Remote Desktop Client allows unauthorized network-based code execution, threatening widely deployed administrative and remote access tools.",
+        "reason_zh": "Remote Desktop Client 中存在释放后使用漏洞，可导致未经授权的基于网络的代码执行，威胁广泛部署的管理与远程访问工具。"
+      },
+      {
+        "id": "CVE-2026-32071",
+        "reason": "Null pointer dereference in LSASS can trigger a denial-of-service over the network, disrupting critical Windows authentication and security subsystems.",
+        "reason_en": "Null pointer dereference in LSASS can trigger a denial-of-service over the network, disrupting critical Windows authentication and security subsystems.",
+        "reason_zh": "LSASS 中存在空指针解引用漏洞，可在网络上触发拒绝服务攻击，中断关键的 Windows 认证与安全子系统。"
+      },
+      {
+        "id": "CVE-2026-26110",
+        "reason": "Type confusion in Microsoft Office enables unauthorized local code execution via crafted documents, posing a persistent threat to enterprise productivity environments.",
+        "reason_en": "Type confusion in Microsoft Office enables unauthorized local code execution via crafted documents, posing a persistent threat to enterprise productivity environments.",
+        "reason_zh": "Microsoft Office 中存在类型混淆漏洞，允许通过特制文档实现未经授权的本地代码执行，对企业办公环境构成长期威胁。"
+      },
+      {
+        "id": "CVE-2026-26132",
+        "reason": "Windows Kernel use-after-free flaw enables local privilege escalation, frequently exploited in targeted attacks to gain system-level control.",
+        "reason_en": "Windows Kernel use-after-free flaw enables local privilege escalation, frequently exploited in targeted attacks to gain system-level control.",
+        "reason_zh": "Windows Kernel 中存在释放后使用漏洞，可导致本地权限提升，该漏洞常在定向攻击中被利用以获取系统级控制权。"
+      },
+      {
+        "id": "CVE-2026-26134",
+        "reason": "Integer overflow in Microsoft Office allows authorized attackers to elevate privileges locally, posing a significant risk through malicious document delivery.",
+        "reason_en": "Integer overflow in Microsoft Office allows authorized attackers to elevate privileges locally, posing a significant risk through malicious document delivery.",
+        "reason_zh": "Microsoft Office 中存在整数溢出漏洞，允许已授权攻击者在本地提升权限，通过恶意文档投递带来显著安全风险。"
+      },
+      {
+        "id": "CVE-2026-120002",
+        "reason": "This critical SharePoint flaw allows an authorized attacker to escalate privileges over the network, directly compromising enterprise identity and document management systems.",
+        "reason_en": "This critical SharePoint flaw allows an authorized attacker to escalate privileges over the network, directly compromising enterprise identity and document management systems.",
+        "reason_zh": "该高危 SharePoint 漏洞允许已授权攻击者通过网络提升权限，直接危及企业身份认证与文档管理系统。"
+      },
+      {
+        "id": "CVE-2026-120001",
+        "reason": "A heap-based buffer overflow in PowerPoint enables remote code execution triggered by opening malicious documents, representing a high-value phishing vector.",
+        "reason_en": "A heap-based buffer overflow in PowerPoint enables remote code execution triggered by opening malicious documents, representing a high-value phishing vector.",
+        "reason_zh": "PowerPoint 中存在基于堆的缓冲区溢出漏洞，可通过打开恶意文档触发远程代码执行，是高价值的钓鱼攻击载体。"
+      },
+      {
+        "id": "CVE-2026-118148",
+        "reason": "Incorrect authorization in Active Directory Domain Services permits privilege escalation over the network, threatening core Windows infrastructure authentication.",
+        "reason_en": "Incorrect authorization in Active Directory Domain Services permits privilege escalation over the network, threatening core Windows infrastructure authentication.",
+        "reason_zh": "Active Directory Domain Services 中存在权限校验错误漏洞，允许通过网络提升权限，威胁核心 Windows 基础设施的身份认证机制。"
+      },
+      {
+        "id": "CVE-2026-120000",
+        "reason": "Unsafe deserialization in SharePoint allows authenticated users to execute arbitrary code remotely, bypassing standard security controls.",
+        "reason_en": "Unsafe deserialization in SharePoint allows authenticated users to execute arbitrary code remotely, bypassing standard security controls.",
+        "reason_zh": "SharePoint 中存在不安全的反序列化漏洞，允许已认证用户远程执行任意代码，从而绕过常规安全控制措施。"
+      },
+      {
+        "id": "CVE-2026-119958",
+        "reason": "Out-of-bounds write in Windows LDAP allows remote code execution over the network, posing a direct threat to Active Directory and domain controller stability.",
+        "reason_en": "Out-of-bounds write in Windows LDAP allows remote code execution over the network, posing a direct threat to Active Directory and domain controller stability.",
+        "reason_zh": "Windows LDAP 中存在越界写入漏洞，允许通过网络执行远程代码，直接威胁 Active Directory 及域控制器的稳定性。"
+      },
+      {
+        "id": "CVE-2026-122176",
+        "reason": "Heap-based buffer overflow in Windows SMB enables remote code execution, maintaining SMB as a high-value attack surface for lateral movement.",
+        "reason_en": "Heap-based buffer overflow in Windows SMB enables remote code execution, maintaining SMB as a high-value attack surface for lateral movement.",
+        "reason_zh": "Windows SMB 中存在基于堆的缓冲区溢出漏洞，可导致远程代码执行，使 SMB 继续保持为横向移动的高价值攻击面。"
+      },
+      {
+        "id": "CVE-2026-119950",
+        "reason": "Heap overflow in Windows Print Spooler components facilitates privilege escalation, continuing the service's history as a frequent exploitation target.",
+        "reason_en": "Heap overflow in Windows Print Spooler components facilitates privilege escalation, continuing the service's history as a frequent exploitation target.",
+        "reason_zh": "Windows Print Spooler 组件中存在堆溢出漏洞，可导致权限提升，延续了该服务长期作为高频利用目标的历史。"
+      },
+      {
+        "id": "CVE-2026-119934",
+        "reason": "Double free vulnerability in the Remote Desktop Client allows remote code execution, directly impacting enterprise remote access infrastructure.",
+        "reason_en": "Double free vulnerability in the Remote Desktop Client allows remote code execution, directly impacting enterprise remote access infrastructure.",
+        "reason_zh": "Remote Desktop Client 中存在双重释放漏洞，可导致远程代码执行，直接影响企业远程访问基础设施。"
+      },
+      {
+        "id": "CVE-2026-116923",
+        "reason": "Heap-based buffer overflow in Microsoft Office Word enables remote code execution via crafted documents, remaining a highly effective phishing delivery vector.",
+        "reason_en": "Heap-based buffer overflow in Microsoft Office Word enables remote code execution via crafted documents, remaining a highly effective phishing delivery vector.",
+        "reason_zh": "Microsoft Office Word 中存在基于堆的缓冲区溢出漏洞，允许通过特制文档执行远程代码，仍是极具效力的钓鱼投递载体。"
+      },
+      {
+        "id": "CVE-2026-119881",
+        "reason": "Heap-based buffer overflow in XPS Document Converter allows unauthorized network-based code execution, significantly impacting print service security.",
+        "reason_en": "Heap-based buffer overflow in XPS Document Converter allows unauthorized network-based code execution, significantly impacting print service security.",
+        "reason_zh": "XPS Document Converter 中存在基于堆的缓冲区溢出漏洞，允许未经授权的基于网络的代码执行，严重影响打印服务的安全性。"
+      },
+      {
+        "id": "CVE-2026-119858",
+        "reason": "Remote Desktop Client heap overflow enables remote attackers to execute arbitrary code via crafted RDP connections without prior authentication.",
+        "reason_en": "Remote Desktop Client heap overflow enables remote attackers to execute arbitrary code via crafted RDP connections without prior authentication.",
+        "reason_zh": "Remote Desktop Client 的堆溢出漏洞允许远程攻击者通过构造的 RDP 连接，在无需预先身份验证的情况下执行任意代码。"
+      },
+      {
+        "id": "CVE-2026-119839",
+        "reason": "Untrusted search path in Remote Desktop Client allows network-based privilege escalation by forcing the loading of malicious DLLs.",
+        "reason_en": "Untrusted search path in Remote Desktop Client allows network-based privilege escalation by forcing the loading of malicious DLLs.",
+        "reason_zh": "Remote Desktop Client 中存在不受信任的搜索路径漏洞，可通过强制加载恶意 DLL 实现基于网络的权限提升。"
+      },
+      {
+        "id": "CVE-2026-119824",
+        "reason": "Missing authentication in Remote Desktop Client permits unauthorized network tampering and potential full system compromise.",
+        "reason_en": "Missing authentication in Remote Desktop Client permits unauthorized network tampering and potential full system compromise.",
+        "reason_zh": "Remote Desktop Client 中存在身份验证缺失漏洞，允许未经授权的远程篡改，并可能导致系统被全面接管。"
+      },
+      {
+        "id": "CVE-2026-119392",
+        "reason": "Storage Spaces Controller heap overflow allows network-based privilege escalation, threatening core Windows storage infrastructure.",
+        "reason_en": "Storage Spaces Controller heap overflow allows network-based privilege escalation, threatening core Windows storage infrastructure.",
+        "reason_zh": "Storage Spaces Controller 堆溢出漏洞允许基于网络的提权，威胁核心 Windows 存储基础设施。"
+      },
+      {
+        "id": "CVE-2026-119847",
+        "reason": "Windows Kerberos heap overflow poses a risk to Active Directory authentication mechanisms, enabling local privilege escalation.",
+        "reason_en": "Windows Kerberos heap overflow poses a risk to Active Directory authentication mechanisms, enabling local privilege escalation.",
+        "reason_zh": "Windows Kerberos 堆溢出对 Active Directory 身份验证机制构成风险，可导致本地提权。"
+      },
+      {
+        "id": "CVE-2026-119826",
+        "reason": "Hyper-V use-after-free vulnerability could allow guest-to-host escape, compromising virtualization isolation and host stability.",
+        "reason_en": "Hyper-V use-after-free vulnerability could allow guest-to-host escape, compromising virtualization isolation and host stability.",
+        "reason_zh": "Hyper-V 释放后使用漏洞可能导致客户机到主机逃逸，破坏虚拟化隔离性并影响主机稳定性。"
+      },
+      {
+        "id": "CVE-2026-116928",
+        "reason": "This out-of-bounds write flaw in the Windows Search Component enables remote code execution. It severely compromises endpoint integrity and requires immediate mitigation.",
+        "reason_en": "This out-of-bounds write flaw in the Windows Search Component enables remote code execution. It severely compromises endpoint integrity and requires immediate mitigation.",
+        "reason_zh": "Windows Search Component 中的越界写入缺陷可触发远程代码执行。该漏洞严重破坏终端完整性，需立即采取缓解措施。"
+      },
+      {
+        "id": "CVE-2026-120779",
+        "reason": "Code injection in Visual Studio Code allows attackers to execute arbitrary code remotely. This directly threatens developer environments and workstation security.",
+        "reason_en": "Code injection in Visual Studio Code allows attackers to execute arbitrary code remotely. This directly threatens developer environments and workstation security.",
+        "reason_zh": "Visual Studio Code 中的代码注入漏洞允许攻击者远程执行任意代码，直接威胁开发环境与工作站安全。"
+      },
+      {
+        "id": "CVE-2026-124225",
+        "reason": "Code injection in Windows PowerShell permits unauthorized local execution. This undermines operating system security boundaries and enables privilege escalation.",
+        "reason_en": "Code injection in Windows PowerShell permits unauthorized local execution. This undermines operating system security boundaries and enables privilege escalation.",
+        "reason_zh": "Windows PowerShell 中的代码注入漏洞允许未授权的本地代码执行，削弱操作系统安全边界并导致提权。"
+      },
+      {
+        "id": "CVE-2026-112735",
+        "reason": "Use-after-free vulnerability in Microsoft Office Word facilitates remote code execution via malicious documents. It targets a vast global user base and demands urgent patching.",
+        "reason_en": "Use-after-free vulnerability in Microsoft Office Word facilitates remote code execution via malicious documents. It targets a vast global user base and demands urgent patching.",
+        "reason_zh": "Microsoft Office Word 的释放后使用漏洞可通过恶意文档实现远程代码执行。该漏洞影响全球海量用户，亟需紧急打补丁修复。"
+      },
+      {
+        "id": "CVE-2026-109501",
+        "reason": "High-severity out-of-bounds read in Microsoft Office Word enables remote code execution via malicious documents, posing a significant threat to end-user workstations.",
+        "reason_en": "High-severity out-of-bounds read in Microsoft Office Word enables remote code execution via malicious documents, posing a significant threat to end-user workstations.",
+        "reason_zh": "Microsoft Office Word 的高危越界读取漏洞可通过恶意文档触发远程代码执行，对终端用户工作站构成重大威胁。"
+      },
+      {
+        "id": "CVE-2026-112732",
+        "reason": "Critical double-free vulnerability in Microsoft Office Visio allows unauthorized remote code execution, frequently targeted in spear-phishing campaigns.",
+        "reason_en": "Critical double-free vulnerability in Microsoft Office Visio allows unauthorized remote code execution, frequently targeted in spear-phishing campaigns.",
+        "reason_zh": "Microsoft Office Visio 的关键双重释放漏洞允许未授权的远程代码执行，在鱼叉式网络钓鱼活动中常被利用。"
+      },
+      {
+        "id": "CVE-2026-118221",
+        "reason": "Heap-based buffer overflow in the Windows Advanced Rasterization Platform can lead to local privilege escalation, affecting core graphics processing across modern Windows systems.",
+        "reason_en": "Heap-based buffer overflow in the Windows Advanced Rasterization Platform can lead to local privilege escalation, affecting core graphics processing across modern Windows systems.",
+        "reason_zh": "Windows Advanced Rasterization Platform 的堆缓冲区溢出漏洞可导致本地提权，影响现代 Windows 系统的核心图形处理功能。"
+      },
+      {
+        "id": "CVE-2026-105542",
+        "reason": "Untrusted pointer dereference in the Windows NTFS file system driver allows attackers to execute arbitrary code remotely by manipulating crafted disk images or network shares.",
+        "reason_en": "Untrusted pointer dereference in the Windows NTFS file system driver allows attackers to execute arbitrary code remotely by manipulating crafted disk images or network shares.",
+        "reason_zh": "Windows NTFS 文件系统驱动程序中的不受信任指针解引用漏洞，允许攻击者通过操纵构造的磁盘镜像或网络共享远程执行任意代码。"
+      },
+      {
+        "id": "CVE-2026-105581",
+        "reason": "Stack-based buffer overflow in the Desktop Window Manager enables local privilege escalation, compromising desktop security boundaries and enabling full system control upon exploitation.",
+        "reason_en": "Stack-based buffer overflow in the Desktop Window Manager enables local privilege escalation, compromising desktop security boundaries and enabling full system control upon exploitation.",
+        "reason_zh": "Desktop Window Manager 的栈缓冲区溢出漏洞可导致本地提权，破坏桌面安全边界，成功利用后可获得完全的系统控制权。"
+      },
+      {
+        "id": "CVE-2026-112967",
+        "reason": "Heap overflow in Xbox Live Networking Service enables unauthenticated remote code execution, posing a severe risk to gaming and enterprise Windows environments.",
+        "reason_en": "Heap overflow in Xbox Live Networking Service enables unauthenticated remote code execution, posing a severe risk to gaming and enterprise Windows environments.",
+        "reason_zh": "Xbox Live Networking Service 的堆溢出漏洞支持无需身份验证的远程代码执行，对游戏及企业 Windows 环境构成严重风险。"
+      },
+      {
+        "id": "CVE-2026-113863",
+        "reason": "Heap overflow in Windows DHCP Client allows local privilege escalation, which attackers can leverage to compromise host security after initial network access.",
+        "reason_en": "Heap overflow in Windows DHCP Client allows local privilege escalation, which attackers can leverage to compromise host security after initial network access.",
+        "reason_zh": "Windows DHCP Client 的堆溢出漏洞可导致本地提权，攻击者在获取初始网络访问权限后可借此破坏主机安全。"
+      },
+      {
+        "id": "CVE-2026-108401",
+        "reason": "Heap overflow in Remote Desktop Services permits unauthorized code execution over the network, directly impacting widely deployed terminal server infrastructure.",
+        "reason_en": "Heap overflow in Remote Desktop Services permits unauthorized code execution over the network, directly impacting widely deployed terminal server infrastructure.",
+        "reason_zh": "Remote Desktop Services 的堆溢出漏洞允许通过网络进行未授权代码执行，直接影响广泛部署的终端服务器基础设施。"
+      },
+      {
+        "id": "CVE-2026-113848",
+        "reason": "Null pointer dereference in Windows NTFS can lead to local code execution, exploiting a fundamental file system component present in all modern Windows deployments.",
+        "reason_en": "Null pointer dereference in Windows NTFS can lead to local code execution, exploiting a fundamental file system component present in all modern Windows deployments.",
+        "reason_zh": "Windows NTFS 的空指针解引用漏洞可导致本地代码执行，该漏洞利用了所有现代 Windows 部署中均存在的基础文件系统组件。"
+      },
+      {
+        "id": "CVE-2026-113770",
+        "reason": "Untrusted pointer dereference in Print Spooler Components facilitates local privilege escalation, maintaining the print spooler's historical relevance as a common attack vector.",
+        "reason_en": "Untrusted pointer dereference in Print Spooler Components facilitates local privilege escalation, maintaining the print spooler's historical relevance as a common attack vector.",
+        "reason_zh": "Print Spooler Components 中的不受信任指针解引用漏洞可促成本地提权，延续了打印后台处理程序作为常见攻击向量的历史地位。"
+      },
+      {
+        "id": "CVE-2026-112805",
+        "reason": "Critical kernel-level flaw allowing local privilege escalation; compromises the core OS security boundary and affects system-wide stability.",
+        "reason_en": "Critical kernel-level flaw allowing local privilege escalation; compromises the core OS security boundary and affects system-wide stability.",
+        "reason_zh": "关键的内核级漏洞可导致本地提权，破坏操作系统核心安全边界并影响系统全局稳定性。"
+      },
+      {
+        "id": "CVE-2026-112762",
+        "reason": "Print Spooler path traversal enables remote unauthenticated privilege escalation, mirroring historically exploited high-impact print service vulnerabilities.",
+        "reason_en": "Print Spooler path traversal enables remote unauthenticated privilege escalation, mirroring historically exploited high-impact print service vulnerabilities.",
+        "reason_zh": "Print Spooler 的路径遍历漏洞可实现远程无需身份验证的提权，其特性与历史上被频繁利用的高影响打印服务漏洞相似。"
+      },
+      {
+        "id": "CVE-2026-96157",
+        "reason": "Media Foundation heap overflow permits remote code execution over a network, posing severe threats to media processing pipelines and user endpoints.",
+        "reason_en": "Media Foundation heap overflow permits remote code execution over a network, posing severe threats to media processing pipelines and user endpoints.",
+        "reason_zh": "Media Foundation 的堆溢出漏洞允许通过网络远程执行代码，对媒体处理流水线及用户终端构成严重威胁。"
+      },
+      {
+        "id": "CVE-2026-96067",
+        "reason": "Color Management integer overflow allows remote code execution, potentially exploitable via malicious image files or display rendering workflows.",
+        "reason_en": "Color Management integer overflow allows remote code execution, potentially exploitable via malicious image files or display rendering workflows.",
+        "reason_zh": "Color Management 的整数溢出漏洞可导致远程代码执行，可能通过恶意图像文件或显示渲染工作流被利用。"
+      },
+      {
+        "id": "CVE-2026-95901",
+        "reason": "CVSS 9.8 heap-based buffer overflow in DirectMusic enables unauthenticated remote code execution, posing a severe threat to endpoint stability and user safety.",
+        "reason_en": "CVSS 9.8 heap-based buffer overflow in DirectMusic enables unauthenticated remote code execution, posing a severe threat to endpoint stability and user safety.",
+        "reason_zh": "DirectMusic 中 CVSS 评分为 9.8 的堆缓冲区溢出漏洞支持无需身份验证的远程代码执行，对终端稳定性和用户安全构成严重威胁。"
+      },
+      {
+        "id": "CVE-2026-96078",
+        "reason": "Critical 9.8 score for a Color Management overflow allowing remote code execution without user interaction, highly exploitable via crafted system files or images.",
+        "reason_en": "Critical 9.8 score for a Color Management overflow allowing remote code execution without user interaction, highly exploitable via crafted system files or images.",
+        "reason_zh": "Color Management 溢出漏洞 CVSS 评分高达 9.8，可在无需用户交互的情况下实现远程代码执行，极易通过构造的系统文件或图像利用。"
+      },
+      {
+        "id": "CVE-2026-88229",
+        "reason": "Media Player buffer overflow rated 8.8 permits remote code execution, targeting widely deployed consumer software and increasing lateral movement risk.",
+        "reason_en": "Media Player buffer overflow rated 8.8 permits remote code execution, targeting widely deployed consumer software and increasing lateral movement risk.",
+        "reason_zh": "Media Player 评分为 8.8 的缓冲区溢出漏洞允许远程代码执行，针对广泛部署的消费级软件，增加了横向移动风险。"
+      },
+      {
+        "id": "CVE-2026-96164",
+        "reason": "Imaging Component overflow at 8.8 allows remote code execution through malicious image parsing, directly compromising system integrity upon file opening.",
+        "reason_en": "Imaging Component overflow at 8.8 allows remote code execution through malicious image parsing, directly compromising system integrity upon file opening.",
+        "reason_zh": "Imaging Component 评分为 8.8 的溢出漏洞可通过恶意图像解析实现远程代码执行，在打开文件时直接破坏系统完整性。"
+      },
+      {
+        "id": "CVE-2026-70094",
+        "reason": "VS Code untrusted search path vulnerability (8.8) enables remote code execution, potentially compromising developer workstations and automated build environments.",
+        "reason_en": "VS Code untrusted search path vulnerability (8.8) enables remote code execution, potentially compromising developer workstations and automated build environments.",
+        "reason_zh": "VS Code 不受信任的搜索路径漏洞（CVSS 8.8）可导致远程代码执行，可能危及开发者工作站和自动化构建环境。"
+      },
+      {
+        "id": "CVE-2026-95882",
+        "reason": "CVSS 9.8 network-based RCE in DirectMusic poses severe threat to Windows multimedia subsystems.",
+        "reason_en": "CVSS 9.8 network-based RCE in DirectMusic poses severe threat to Windows multimedia subsystems.",
+        "reason_zh": "DirectMusic 中 CVSS 评分为 9.8 的基于网络的远程代码执行漏洞对 Windows 多媒体子系统构成严重威胁。"
+      },
+      {
+        "id": "CVE-2026-114164",
+        "reason": "Integer underflow in Windows Codecs Library enables unauthenticated network RCE across widespread Windows 10/11 deployments.",
+        "reason_en": "Integer underflow in Windows Codecs Library enables unauthenticated network RCE across widespread Windows 10/11 deployments.",
+        "reason_zh": "Windows Codecs Library 的整数下溢漏洞可在广泛的 Windows 10/11 部署中实现无需身份验证的网络远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-102236",
+        "reason": "UI layer bypass in Visual Studio Code allows local attackers to circumvent critical security features.",
+        "reason_en": "UI layer bypass in Visual Studio Code allows local attackers to circumvent critical security features.",
+        "reason_zh": "Visual Studio Code 的 UI 层绕过漏洞允许本地攻击者规避关键安全功能。"
+      },
+      {
+        "id": "CVE-2026-137941",
+        "reason": "Heap out-of-bounds read/write in GIMP triggered by crafted XCF files threatens desktop creative workflows.",
+        "reason_en": "Heap out-of-bounds read/write in GIMP triggered by crafted XCF files threatens desktop creative workflows.",
+        "reason_zh": "由构造的 XCF 文件触发的 GIMP 堆越界读写漏洞威胁桌面创意工作流程。"
+      },
+      {
+        "id": "CVE-2026-21510",
+        "reason": "Windows Shell protection mechanism failure allows network-based security bypass and is already listed in CISA KEV, indicating active exploitation.",
+        "reason_en": "Windows Shell protection mechanism failure allows network-based security bypass and is already listed in CISA KEV, indicating active exploitation.",
+        "reason_zh": "Windows Shell 保护机制失效可导致基于网络的安全绕过，该漏洞已列入 CISA KEV，表明已被活跃利用。"
+      },
+      {
+        "id": "CVE-2026-21514",
+        "reason": "Office Word relies on untrusted inputs for security decisions, enabling local feature bypass; confirmed exploited in the wild per CISA KEV.",
+        "reason_en": "Office Word relies on untrusted inputs for security decisions, enabling local feature bypass; confirmed exploited in the wild per CISA KEV.",
+        "reason_zh": "Office Word 在安全决策中依赖不可信输入，可触发本地功能绕过；据 CISA KEV 确认，该漏洞已在实际环境中被利用。"
+      },
+      {
+        "id": "CVE-2026-21533",
+        "reason": "Windows Remote Desktop improper privilege management allows local privilege escalation and is actively exploited, posing direct RDP attack surface risks.",
+        "reason_en": "Windows Remote Desktop improper privilege management allows local privilege escalation and is actively exploited, posing direct RDP attack surface risks.",
+        "reason_zh": "Windows Remote Desktop 权限管理不当可导致本地提权且正被活跃利用，直接增加了 RDP 攻击面风险。"
+      },
+      {
+        "id": "CVE-2026-20868",
+        "reason": "Heap-based buffer overflow in RRAS enables remote code execution over the network, severely impacting critical routing and firewall infrastructure.",
+        "reason_en": "Heap-based buffer overflow in RRAS enables remote code execution over the network, severely impacting critical routing and firewall infrastructure.",
+        "reason_zh": "RRAS 中的堆缓冲区溢出漏洞可导致通过网络远程执行代码，严重危及关键路由与防火墙基础设施。"
+      },
+      {
+        "id": "CVE-2026-20856",
+        "reason": "CVSS 8.1 vulnerability in Windows Server Update Service allows network-based code execution, directly compromising enterprise patch management infrastructure.",
+        "reason_en": "CVSS 8.1 vulnerability in Windows Server Update Service allows network-based code execution, directly compromising enterprise patch management infrastructure.",
+        "reason_zh": "Windows Server Update Service 中评分为 8.1 的漏洞允许基于网络的代码执行，直接破坏企业补丁管理基础设施。"
+      },
+      {
+        "id": "CVE-2026-20840",
+        "reason": "Heap-based buffer overflow in the NTFS driver enables local privilege escalation by exploiting core filesystem operations.",
+        "reason_en": "Heap-based buffer overflow in the NTFS driver enables local privilege escalation by exploiting core filesystem operations.",
+        "reason_zh": "NTFS 驱动程序的堆缓冲区溢出漏洞可通过利用核心文件系统操作实现本地提权。"
+      },
+      {
+        "id": "CVE-2026-20832",
+        "reason": "Double free in the Windows RPC IDL component undermines inter-process communication security, facilitating local privilege escalation.",
+        "reason_en": "Double free in the Windows RPC IDL component undermines inter-process communication security, facilitating local privilege escalation.",
+        "reason_zh": "Windows RPC IDL 组件中的双重释放漏洞破坏了进程间通信的安全性，从而促成本地提权。"
+      }
+    ],
+    "Mobile Security": [
+      {
+        "id": "CVE-2026-138378",
+        "reason": "Android JWT library omits algorithm pinning during decoding, allowing attackers to forge tokens using alg=none and bypass authentication.",
+        "reason_en": "Android JWT library omits algorithm pinning during decoding, allowing attackers to forge tokens using alg=none and bypass authentication.",
+        "reason_zh": "Android JWT 库在解码时省略了算法固定，攻击者可利用 alg=none 伪造令牌并绕过身份验证。"
+      },
+      {
+        "id": "CVE-2026-81301",
+        "reason": "An exported Android ContentProvider lacks caller permission checks, permitting local applications to read, modify, or delete arbitrary device files.",
+        "reason_en": "An exported Android ContentProvider lacks caller permission checks, permitting local applications to read, modify, or delete arbitrary device files.",
+        "reason_zh": "导出的 Android ContentProvider 缺乏调用者权限检查，允许本地应用读取、修改或删除任意设备文件。"
+      },
+      {
+        "id": "CVE-2026-138161",
+        "reason": "A buffer overflow in Gammu's backup loader permits memory corruption via crafted files, potentially leading to crashes or code execution in mobile synchronization and SMS gateway applications.",
+        "reason_en": "A buffer overflow in Gammu's backup loader permits memory corruption via crafted files, potentially leading to crashes or code execution in mobile synchronization and SMS gateway applications.",
+        "reason_zh": "Gammu 备份加载器中的缓冲区溢出漏洞可通过构造文件导致内存损坏，可能引发移动同步和短信网关应用程序崩溃或代码执行。"
+      },
+      {
+        "id": "CVE-2026-122979",
+        "reason": "Code injection flaw in Microsoft Teams for Android allows unauthorized network attackers to perform spoofing attacks, potentially compromising mobile user credentials and communications.",
+        "reason_en": "Code injection flaw in Microsoft Teams for Android allows unauthorized network attackers to perform spoofing attacks, potentially compromising mobile user credentials and communications.",
+        "reason_zh": "Android 版 Microsoft Teams 的代码注入缺陷允许未授权的网络攻击者实施欺骗攻击，可能导致移动用户凭据和通信数据受损。"
+      },
+      {
+        "id": "CVE-2026-138162",
+        "reason": "Stack buffer overflow in Gammu via oversized Alcatel phonebook backups enables local memory corruption on connected mobile devices.",
+        "reason_en": "Stack buffer overflow in Gammu via oversized Alcatel phonebook backups enables local memory corruption on connected mobile devices.",
+        "reason_zh": "Gammu 通过过大的 Alcatel 电话簿备份触发栈缓冲区溢出，导致已连接移动设备的本地内存损坏。"
+      },
+      {
+        "id": "CVE-2026-85082",
+        "reason": "Shell command injection via crafted SQLite filenames allows arbitrary command execution with application privileges on Android devices.",
+        "reason_en": "Shell command injection via crafted SQLite filenames allows arbitrary command execution with application privileges on Android devices.",
+        "reason_zh": "通过构造的 SQLite 文件名触发的 Shell 命令注入漏洞，可在 Android 设备上以应用权限执行任意命令。"
+      }
+    ],
+    "IoT Security": [
+      {
+        "id": "CVE-2026-138287",
+        "reason": "Critical command injection in D-Link router firmware allows unauthenticated remote attackers to execute arbitrary system commands, compromising entire home networks.",
+        "reason_en": "Critical command injection in D-Link router firmware allows unauthenticated remote attackers to execute arbitrary system commands, compromising entire home networks.",
+        "reason_zh": "D-Link 路由器固件中的严重命令注入漏洞允许未认证的攻击者远程执行任意系统命令，从而危及整个家庭网络。"
+      },
+      {
+        "id": "CVE-2026-138279",
+        "reason": "Remote OS command injection in another D-Link model bypasses security controls, granting full device control to attackers.",
+        "reason_en": "Remote OS command injection in another D-Link model bypasses security controls, granting full device control to attackers.",
+        "reason_zh": "另一款 D-Link 型号的远程操作系统命令注入漏洞绕过了安全控制，使攻击者能够完全控制设备。"
+      },
+      {
+        "id": "CVE-2026-138274",
+        "reason": "Authentication bypass in Tenda router web interface allows unauthorized access to administrative functions without valid credentials.",
+        "reason_en": "Authentication bypass in Tenda router web interface allows unauthorized access to administrative functions without valid credentials.",
+        "reason_zh": "Tenda 路由器 Web 界面的身份验证绕过漏洞允许在未提供有效凭据的情况下未经授权访问管理功能。"
+      },
+      {
+        "id": "CVE-2026-138091",
+        "reason": "Missing authentication in the router Web UI permits unauthenticated remote attackers to execute administrative commands or fully compromise the device.",
+        "reason_en": "Missing authentication in the router Web UI permits unauthenticated remote attackers to execute administrative commands or fully compromise the device.",
+        "reason_zh": "路由器 Web 界面缺失身份验证机制，允许未认证的攻击者远程执行管理命令或完全控制设备。"
+      },
+      {
+        "id": "CVE-2026-137179",
+        "reason": "ESP32 WebServer authentication logic incorrectly parses Authorization headers, enabling credential bypass for unauthenticated network access.",
+        "reason_en": "ESP32 WebServer authentication logic incorrectly parses Authorization headers, enabling credential bypass for unauthenticated network access.",
+        "reason_zh": "ESP32 WebServer 的身份验证逻辑错误解析 Authorization 头，导致未认证的网络访问可绕过凭据校验。"
+      },
+      {
+        "id": "CVE-2026-140033",
+        "reason": "Firmware ignores buffer size constraints in HID SET_REPORT requests, allowing host-driven out-of-bounds writes that could corrupt memory or escalate privileges.",
+        "reason_en": "Firmware ignores buffer size constraints in HID SET_REPORT requests, allowing host-driven out-of-bounds writes that could corrupt memory or escalate privileges.",
+        "reason_zh": "固件在 HID SET_REPORT 请求中忽略缓冲区大小限制，允许主机驱动的越界写入，可能导致内存损坏或权限提升。"
+      },
+      {
+        "id": "CVE-2026-21515",
+        "reason": "This vulnerability exposes sensitive data and enables privilege escalation in Azure IoT Central, directly threatening connected device management, telemetry pipelines, and edge-to-cloud security.",
+        "reason_en": "This vulnerability exposes sensitive data and enables privilege escalation in Azure IoT Central, directly threatening connected device management, telemetry pipelines, and edge-to-cloud security.",
+        "reason_zh": "该漏洞导致 Azure IoT Central 敏感数据泄露并可提权，直接威胁连接设备管理、遥测管道及端云安全。"
+      },
+      {
+        "id": "CVE-2026-23662",
+        "reason": "Missing authentication in Azure IoT Explorer allows unauthorized actors to disclose sensitive device telemetry and configuration data.",
+        "reason_en": "Missing authentication in Azure IoT Explorer allows unauthorized actors to disclose sensitive device telemetry and configuration data.",
+        "reason_zh": "Azure IoT Explorer 缺失身份验证机制，允许未授权方泄露敏感的设备遥测与配置数据。"
+      },
+      {
+        "id": "CVE-2026-23661",
+        "reason": "Cleartext transmission of sensitive information in Azure IoT Explorer exposes credentials and operational data to network sniffing and man-in-the-middle attacks.",
+        "reason_en": "Cleartext transmission of sensitive information in Azure IoT Explorer exposes credentials and operational data to network sniffing and man-in-the-middle attacks.",
+        "reason_zh": "Azure IoT Explorer 中敏感信息的明文传输使凭据和运营数据暴露于网络嗅探和中间人攻击之下。"
+      },
+      {
+        "id": "CVE-2026-138225",
+        "reason": "Critical OS command injection in D-Link routers allows unauthenticated remote code execution, completely compromising IoT device integrity.",
+        "reason_en": "Critical OS command injection in D-Link routers allows unauthenticated remote code execution, completely compromising IoT device integrity.",
+        "reason_zh": "D-Link 路由器中的严重操作系统命令注入漏洞允许未认证远程执行代码，彻底破坏物联网设备的完整性。"
+      },
+      {
+        "id": "CVE-2026-138280",
+        "reason": "Improper authentication bypass in Tenda firmware grants attackers unrestricted administrative access to consumer networking hardware.",
+        "reason_en": "Improper authentication bypass in Tenda firmware grants attackers unrestricted administrative access to consumer networking hardware.",
+        "reason_zh": "Tenda 固件中的身份验证绕过缺陷使攻击者能够无限制地访问消费级网络设备的管理权限。"
+      },
+      {
+        "id": "CVE-2026-95996",
+        "reason": "Windows Bluetooth Port Driver integer underflow allows remote privilege escalation over a network, impacting connected peripherals and IoT device ecosystems.",
+        "reason_en": "Windows Bluetooth Port Driver integer underflow allows remote privilege escalation over a network, impacting connected peripherals and IoT device ecosystems.",
+        "reason_zh": "Windows Bluetooth Port Driver 整数下溢漏洞允许通过网络远程提权，影响已连接的外设及物联网设备生态。"
+      },
+      {
+        "id": "CVE-2026-20131",
+        "reason": "Missing authentication on D-Link routers exposes TFTP services, allowing unauthenticated attackers to steal plaintext configurations.",
+        "reason_en": "Missing authentication on D-Link routers exposes TFTP services, allowing unauthenticated attackers to steal plaintext configurations.",
+        "reason_zh": "D-Link 路由器缺失身份验证机制会暴露 TFTP 服务，使未认证攻击者能够窃取明文配置文件。"
+      },
+      {
+        "id": "CVE-2026-137723",
+        "reason": "Command injection in Mitel OpenScape VoIP platforms enables arbitrary code execution within enterprise communication infrastructure.",
+        "reason_en": "Command injection in Mitel OpenScape VoIP platforms enables arbitrary code execution within enterprise communication infrastructure.",
+        "reason_zh": "Mitel OpenScape VoIP 平台中的命令注入漏洞可在企业通信基础设施内实现任意代码执行。"
+      },
+      {
+        "id": "CVE-2026-138165",
+        "reason": "Critical command injection in D-Link R15 firmware allows unauthenticated remote code execution via the upload handler, with publicly available exploits.",
+        "reason_en": "Critical command injection in D-Link R15 firmware allows unauthenticated remote code execution via the upload handler, with publicly available exploits.",
+        "reason_zh": "D-Link R15 固件中的严重命令注入漏洞允许通过上传处理程序进行未认证远程代码执行，且已有公开利用工具。"
+      },
+      {
+        "id": "CVE-2026-138226",
+        "reason": "SOAP interface manipulation in D-Link R95 leads to full device takeover through remote OS command injection.",
+        "reason_en": "SOAP interface manipulation in D-Link R95 leads to full device takeover through remote OS command injection.",
+        "reason_zh": "D-Link R95 的 SOAP 接口操纵漏洞通过远程操作系统命令注入导致设备被完全接管。"
+      },
+      {
+        "id": "CVE-2026-138417",
+        "reason": "Command injection in Tenda AX9 MAC filter configuration enables remote attackers to gain root-level access to consumer routers.",
+        "reason_en": "Command injection in Tenda AX9 MAC filter configuration enables remote attackers to gain root-level access to consumer routers.",
+        "reason_zh": "Tenda AX9 MAC 过滤配置中的命令注入漏洞使远程攻击者能够获取消费级路由器的 root 级访问权限。"
+      },
+      {
+        "id": "CVE-2026-80304",
+        "reason": "Weak HMAC key management in the web interface allows network attackers to forge requests and bypass authentication on energy monitoring devices.",
+        "reason_en": "Weak HMAC key management in the web interface allows network attackers to forge requests and bypass authentication on energy monitoring devices.",
+        "reason_zh": "Web界面的HMAC密钥管理存在缺陷，允许网络攻击者伪造请求并绕过能源监控设备的身份验证。"
+      },
+      {
+        "id": "CVE-2026-22105",
+        "reason": "Predictable credential derivation from device serial numbers enables adjacent attackers to authenticate and modify critical charging station configurations.",
+        "reason_en": "Predictable credential derivation from device serial numbers enables adjacent attackers to authenticate and modify critical charging station configurations.",
+        "reason_zh": "基于设备序列号的可预测凭据派生机制使邻近攻击者能够进行身份验证并修改充电站的关键配置。"
+      },
+      {
+        "id": "CVE-2026-22110",
+        "reason": "Missing authentication checks on HTTP methods permit unauthenticated attackers to reboot devices and alter sensitive operational settings.",
+        "reason_en": "Missing authentication checks on HTTP methods permit unauthenticated attackers to reboot devices and alter sensitive operational settings.",
+        "reason_zh": "HTTP方法缺少身份验证检查，允许未认证的攻击者重启设备并更改敏感的运行设置。"
+      }
+    ],
+    "Cloud Security": [
+      {
+        "id": "CVE-2026-106169",
+        "reason": "Untrusted data deserialization in Google Cloud Application Integration enables authenticated attackers to achieve remote code execution on managed infrastructure.",
+        "reason_en": "Untrusted data deserialization in Google Cloud Application Integration enables authenticated attackers to achieve remote code execution on managed infrastructure.",
+        "reason_zh": "Google Cloud Application Integration中的不受信任数据反序列化漏洞使已认证攻击者能够在托管基础设施上实现远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-85258",
+        "reason": "Missing authorization in Google Cloud Vertex AI console API allows unauthenticated actors to intercept and manipulate other users' chat sessions.",
+        "reason_en": "Missing authorization in Google Cloud Vertex AI console API allows unauthenticated actors to intercept and manipulate other users' chat sessions.",
+        "reason_zh": "Google Cloud Vertex AI控制台API缺少权限控制，允许未认证的攻击者拦截和操纵其他用户的聊天会话。"
+      },
+      {
+        "id": "CVE-2026-110739",
+        "reason": "Incomplete input validation in GKE Fleet namespace onboarding permits privilege escalation to project owner level, risking cluster-wide compromise.",
+        "reason_en": "Incomplete input validation in GKE Fleet namespace onboarding permits privilege escalation to project owner level, risking cluster-wide compromise.",
+        "reason_zh": "GKE Fleet命名空间加入流程中的输入验证不完整，可导致权限提升至项目所有者级别，引发集群全面沦陷。"
+      },
+      {
+        "id": "CVE-2026-16526",
+        "reason": "Exposure of an unsecured internal socket allows attackers with initial code execution to escalate privileges and gain root access on the host.",
+        "reason_en": "Exposure of an unsecured internal socket allows attackers with initial code execution to escalate privileges and gain root access on the host.",
+        "reason_zh": "未受保护的内部套接字暴露使得具备初始代码执行能力的攻击者能够提权并获取主机root权限。"
+      },
+      {
+        "id": "CVE-2026-73517",
+        "reason": "Command injection in the terminal file download endpoint executes arbitrary shell commands inside target containers, breaking Kubernetes pod isolation.",
+        "reason_en": "Command injection in the terminal file download endpoint executes arbitrary shell commands inside target containers, breaking Kubernetes pod isolation.",
+        "reason_zh": "终端文件下载端点存在命令注入漏洞，可在目标容器内执行任意Shell命令，从而破坏Kubernetes Pod隔离性。"
+      },
+      {
+        "id": "CVE-2026-129514",
+        "reason": "Actively exploited deserialization flaw in the Erlang request parser enables unauthenticated remote code execution, severely impacting package registry integrity.",
+        "reason_en": "Actively exploited deserialization flaw in the Erlang request parser enables unauthenticated remote code execution, severely impacting package registry integrity.",
+        "reason_zh": "Erlang请求解析器中存在正被活跃利用的反序列化漏洞，可实现未认证的远程代码执行，严重破坏软件包注册表的完整性。"
+      },
+      {
+        "id": "CVE-2026-33105",
+        "reason": "A critical authentication bypass in Azure Kubernetes Service allows unauthorized privilege escalation, risking complete compromise of containerized workloads and cluster control planes.",
+        "reason_en": "A critical authentication bypass in Azure Kubernetes Service allows unauthorized privilege escalation, risking complete compromise of containerized workloads and cluster control planes.",
+        "reason_zh": "Azure Kubernetes Service中存在关键的身份验证绕过漏洞，允许未授权的权限提升，可能导致容器化工作负载和集群控制平面完全沦陷。"
+      },
+      {
+        "id": "CVE-2026-42901",
+        "reason": "Origin validation errors in Microsoft Entra ID enable unauthorized privilege elevation over networks, undermining identity federation and multi-tenant cloud access controls.",
+        "reason_en": "Origin validation errors in Microsoft Entra ID enable unauthorized privilege elevation over networks, undermining identity federation and multi-tenant cloud access controls.",
+        "reason_zh": "Microsoft Entra ID中的来源验证错误可被用于网络层面的未授权权限提升，破坏了身份联合与多租户云访问控制机制。"
+      },
+      {
+        "id": "CVE-2026-33107",
+        "reason": "CVSS 10 SSRF vulnerability in Azure Databricks allows unauthenticated attackers to elevate privileges over the network, directly compromising cloud data processing workloads.",
+        "reason_en": "CVSS 10 SSRF vulnerability in Azure Databricks allows unauthenticated attackers to elevate privileges over the network, directly compromising cloud data processing workloads.",
+        "reason_zh": "Azure Databricks中存在CVSS评分为10的SSRF漏洞，允许未认证攻击者通过网络提权，直接导致云端数据处理工作负载沦陷。"
+      },
+      {
+        "id": "CVE-2026-35439",
+        "reason": "CVSS 8.8 deserialization flaw in Microsoft Office SharePoint enables remote code execution over the network, threatening enterprise content management and collaboration platforms.",
+        "reason_en": "CVSS 8.8 deserialization flaw in Microsoft Office SharePoint enables remote code execution over the network, threatening enterprise content management and collaboration platforms.",
+        "reason_zh": "Microsoft Office SharePoint中存在CVSS评分为8.8的反序列化漏洞，可实现网络远程代码执行，威胁企业内容管理与协作平台的安全。"
+      },
+      {
+        "id": "CVE-2026-35438",
+        "reason": "CVSS 8.3 missing authorization in Windows Admin Center permits unauthorized privilege escalation over the network, risking centralized server management infrastructure.",
+        "reason_en": "CVSS 8.3 missing authorization in Windows Admin Center permits unauthorized privilege escalation over the network, risking centralized server management infrastructure.",
+        "reason_zh": "Windows Admin Center中存在CVSS评分为8.3的授权缺失漏洞，允许网络未授权权限提升，危及集中式服务器管理基础设施。"
+      },
+      {
+        "id": "CVE-2026-47280",
+        "reason": "Critical improper authentication in Azure Resource Manager enables complete infrastructure takeover by unauthorized actors over the network.",
+        "reason_en": "Critical improper authentication in Azure Resource Manager enables complete infrastructure takeover by unauthorized actors over the network.",
+        "reason_zh": "Azure Resource Manager中存在关键的身份验证缺陷，允许未授权攻击者通过网络完全接管基础设施。"
+      },
+      {
+        "id": "CVE-2026-33843",
+        "reason": "Authentication bypass in Azure AD B2C allows privilege escalation across identity management systems, risking widespread account and session compromise.",
+        "reason_en": "Authentication bypass in Azure AD B2C allows privilege escalation across identity management systems, risking widespread account and session compromise.",
+        "reason_zh": "Azure AD B2C中的身份验证绕过漏洞允许跨身份管理系统提权，可能导致大规模账户与会话沦陷。"
+      },
+      {
+        "id": "CVE-2026-40412",
+        "reason": "Unrestricted file upload in Azure Orbital Spatio permits remote code execution, directly impacting cloud storage and data processing pipelines.",
+        "reason_en": "Unrestricted file upload in Azure Orbital Spatio permits remote code execution, directly impacting cloud storage and data processing pipelines.",
+        "reason_zh": "Azure Orbital Spatio中存在无限制的文件上传漏洞，可导致远程代码执行，直接影响云存储与数据处理流水线。"
+      },
+      {
+        "id": "CVE-2026-26137",
+        "reason": "Server-side request forgery in Microsoft Exchange facilitates lateral movement and privilege escalation within enterprise email and collaboration environments.",
+        "reason_en": "Server-side request forgery in Microsoft Exchange facilitates lateral movement and privilege escalation within enterprise email and collaboration environments.",
+        "reason_zh": "Microsoft Exchange中的服务端请求伪造(SSRF)漏洞有助于在企业邮件与协作环境中进行横向移动和权限提升。"
+      },
+      {
+        "id": "CVE-2026-23658",
+        "reason": "Insufficiently protected credentials in Azure DevOps expose sensitive secrets and build artifacts, enabling supply chain and deployment pipeline attacks.",
+        "reason_en": "Insufficiently protected credentials in Azure DevOps expose sensitive secrets and build artifacts, enabling supply chain and deployment pipeline attacks.",
+        "reason_zh": "Azure DevOps中凭证保护不足会暴露敏感密钥与构建产物，从而导致供应链与部署流水线遭受攻击。"
+      },
+      {
+        "id": "CVE-2026-32169",
+        "reason": "Server-side request forgery in Azure Cloud Shell enables unauthorized network pivoting and privilege escalation within cloud environments.",
+        "reason_en": "Server-side request forgery in Azure Cloud Shell enables unauthorized network pivoting and privilege escalation within cloud environments.",
+        "reason_zh": "Azure Cloud Shell中的服务端请求伪造(SSRF)漏洞允许在云环境中进行未授权的网络跳板操作与权限提升。"
+      },
+      {
+        "id": "CVE-2026-137018",
+        "reason": "JWT signature verification bypass in Enclave OS Mini breaks the confidentiality guarantees of Intel SGX-based secure workloads.",
+        "reason_en": "JWT signature verification bypass in Enclave OS Mini breaks the confidentiality guarantees of Intel SGX-based secure workloads.",
+        "reason_zh": "Enclave OS Mini中的JWT签名验证绕过漏洞破坏了基于Intel SGX的安全工作负载的机密性保证。"
+      },
+      {
+        "id": "CVE-2026-62841",
+        "reason": "Critical authentication bypass in Azure Event Grid enables unauthorized privilege escalation, potentially allowing attackers to compromise entire cloud event workflows.",
+        "reason_en": "Critical authentication bypass in Azure Event Grid enables unauthorized privilege escalation, potentially allowing attackers to compromise entire cloud event workflows.",
+        "reason_zh": "Azure Event Grid中存在关键的身份验证绕过漏洞，允许未授权权限提升，可能导致攻击者沦陷整个云事件工作流。"
+      },
+      {
+        "id": "CVE-2026-109484",
+        "reason": "Special element injection in Azure App Service permits remote code execution and privilege escalation due to inadequate input sanitization.",
+        "reason_en": "Special element injection in Azure App Service permits remote code execution and privilege escalation due to inadequate input sanitization.",
+        "reason_zh": "由于输入清理不足，Azure App Service中存在特殊元素注入漏洞，可导致远程代码执行与权限提升。"
+      },
+      {
+        "id": "CVE-2026-50691",
+        "reason": "Authorization flaw in M365 Copilot allows attackers to escalate privileges within enterprise productivity environments, risking data exfiltration.",
+        "reason_en": "Authorization flaw in M365 Copilot allows attackers to escalate privileges within enterprise productivity environments, risking data exfiltration.",
+        "reason_zh": "M365 Copilot中的权限控制缺陷允许攻击者在企业生产力环境中提权，可能导致数据外泄。"
+      },
+      {
+        "id": "CVE-2026-118285",
+        "reason": "Server-side request forgery in Azure Machine Learning can be chained to elevate privileges and access restricted internal cloud endpoints.",
+        "reason_en": "Server-side request forgery in Azure Machine Learning can be chained to elevate privileges and access restricted internal cloud endpoints.",
+        "reason_zh": "Azure Machine Learning中的服务端请求伪造(SSRF)漏洞可被链式利用以提权并访问受限的内部云端点。"
+      },
+      {
+        "id": "CVE-2026-122986",
+        "reason": "Improper privilege management in Azure Kubernetes Service allows local privilege escalation, risking container breakout and cluster compromise.",
+        "reason_en": "Improper privilege management in Azure Kubernetes Service allows local privilege escalation, risking container breakout and cluster compromise.",
+        "reason_zh": "Azure Kubernetes Service中权限管理不当允许本地权限提升，可能导致容器逃逸与集群沦陷。"
+      },
+      {
+        "id": "CVE-2026-121668",
+        "reason": "Missing authorization in Azure Confidential Clean Rooms enables network-based tampering, jeopardizing isolated multi-party cloud workloads.",
+        "reason_en": "Missing authorization in Azure Confidential Clean Rooms enables network-based tampering, jeopardizing isolated multi-party cloud workloads.",
+        "reason_zh": "Azure Confidential Clean Rooms中缺少权限控制允许基于网络的篡改，危及隔离的多方云工作负载。"
+      },
+      {
+        "id": "CVE-2026-109469",
+        "reason": "Authorization bypass in Entra Device Registration allows unauthenticated privilege escalation. This critically impacts cloud identity infrastructure and tenant security.",
+        "reason_en": "Authorization bypass in Entra Device Registration allows unauthenticated privilege escalation. This critically impacts cloud identity infrastructure and tenant security.",
+        "reason_zh": "Entra Device Registration中的权限绕过漏洞允许未认证权限提升，严重影响云身份基础设施与租户安全。"
+      },
+      {
+        "id": "CVE-2026-119990",
+        "reason": "Missing authentication in Azure OpenAI enables unauthorized privilege elevation. It risks direct exploitation of AI services and potential data leakage.",
+        "reason_en": "Missing authentication in Azure OpenAI enables unauthorized privilege elevation. It risks direct exploitation of AI services and potential data leakage.",
+        "reason_zh": "Azure OpenAI中缺少身份验证允许未授权权限提升，可能导致AI服务被直接利用及潜在数据泄露。"
+      },
+      {
+        "id": "CVE-2026-114162",
+        "reason": "Incorrect authorization in Microsoft Graph allows privilege escalation across enterprise APIs. This disrupts cloud application workflows and exposes sensitive organizational data.",
+        "reason_en": "Incorrect authorization in Microsoft Graph allows privilege escalation across enterprise APIs. This disrupts cloud application workflows and exposes sensitive organizational data.",
+        "reason_zh": "Microsoft Graph中的授权逻辑错误允许跨企业API提权，破坏云应用工作流并暴露敏感的组织数据。"
+      },
+      {
+        "id": "CVE-2026-105494",
+        "reason": "Untrusted search path in the Azure NFS mount helper permits local privilege escalation. It weakens hybrid cloud storage security and requires configuration hardening.",
+        "reason_en": "Untrusted search path in the Azure NFS mount helper permits local privilege escalation. It weakens hybrid cloud storage security and requires configuration hardening.",
+        "reason_zh": "Azure NFS mount helper 中的不受信任搜索路径可导致本地权限提升。该漏洞削弱了混合云存储安全性，需进行配置加固。"
+      },
+      {
+        "id": "CVE-2026-114160",
+        "reason": "Server-side request forgery in Azure Managed Grafana enables unauthorized privilege escalation, threatening cloud monitoring environments and potentially exposing sensitive telemetry data.",
+        "reason_en": "Server-side request forgery in Azure Managed Grafana enables unauthorized privilege escalation, threatening cloud monitoring environments and potentially exposing sensitive telemetry data.",
+        "reason_zh": "Azure Managed Grafana 中的服务端请求伪造漏洞可导致未授权权限提升，威胁云监控环境并可能泄露敏感遥测数据。"
+      },
+      {
+        "id": "CVE-2026-118742",
+        "reason": "Incorrect permission assignment in Azure Front Door allows unauthorized network elevation of privileges, risking misconfigured traffic routing and potential service disruption.",
+        "reason_en": "Incorrect permission assignment in Azure Front Door allows unauthorized network elevation of privileges, risking misconfigured traffic routing and potential service disruption.",
+        "reason_zh": "Azure Front Door 中的权限分配错误可导致未授权的网络权限提升，存在流量路由配置错误及服务中断风险。"
+      },
+      {
+        "id": "CVE-2026-114161",
+        "reason": "Path traversal vulnerability in Azure CycleCloud permits authorized attackers to escalate privileges locally, compromising cloud-native HPC workload orchestration.",
+        "reason_en": "Path traversal vulnerability in Azure CycleCloud permits authorized attackers to escalate privileges locally, compromising cloud-native HPC workload orchestration.",
+        "reason_zh": "Azure CycleCloud 中的路径遍历漏洞允许已授权攻击者在本地提升权限，破坏云原生高性能计算工作负载编排。"
+      },
+      {
+        "id": "CVE-2026-113823",
+        "reason": "Azure CycleCloud path traversal allows unauthorized information disclosure, risking sensitive configuration and tenant data in cloud orchestration environments.",
+        "reason_en": "Azure CycleCloud path traversal allows unauthorized information disclosure, risking sensitive configuration and tenant data in cloud orchestration environments.",
+        "reason_zh": "Azure CycleCloud 路径遍历漏洞可导致未授权的信息泄露，危及云编排环境中的敏感配置与租户数据。"
+      },
+      {
+        "id": "CVE-2026-85923",
+        "reason": "Azure DevOps Server authorization bypass (8.8) enables network privilege escalation, directly endangering source control repositories and CI/CD deployment pipelines.",
+        "reason_en": "Azure DevOps Server authorization bypass (8.8) enables network privilege escalation, directly endangering source control repositories and CI/CD deployment pipelines.",
+        "reason_zh": "Azure DevOps Server 授权绕过漏洞（8.8）可导致网络权限提升，直接危及源代码控制仓库及 CI/CD 部署流水线。"
+      },
+      {
+        "id": "CVE-2026-109467",
+        "reason": "Improper authentication in Azure DevOps allows network-based code execution that could compromise entire CI/CD pipelines.",
+        "reason_en": "Improper authentication in Azure DevOps allows network-based code execution that could compromise entire CI/CD pipelines.",
+        "reason_zh": "Azure DevOps 的身份验证缺陷允许基于网络的代码执行，可能导致整个 CI/CD 流水线被攻破。"
+      },
+      {
+        "id": "CVE-2026-102224",
+        "reason": "OS command injection in Azure CycleCloud permits privilege escalation in cloud-native cluster management environments.",
+        "reason_en": "OS command injection in Azure CycleCloud permits privilege escalation in cloud-native cluster management environments.",
+        "reason_zh": "Azure CycleCloud 中的操作系统命令注入漏洞可在云原生集群管理环境中实现权限提升。"
+      },
+      {
+        "id": "CVE-2026-21228",
+        "reason": "Certificate validation flaw in Azure Local enables unauthenticated network RCE in edge cloud deployments.",
+        "reason_en": "Certificate validation flaw in Azure Local enables unauthenticated network RCE in edge cloud deployments.",
+        "reason_zh": "Azure Local 的证书验证缺陷可在边缘云部署中导致未认证的远程网络代码执行（RCE）。"
+      },
+      {
+        "id": "CVE-2026-24304",
+        "reason": "Azure Resource Manager improper access control allows network-based privilege escalation, potentially compromising entire cloud tenants and resource provisioning.",
+        "reason_en": "Azure Resource Manager improper access control allows network-based privilege escalation, potentially compromising entire cloud tenants and resource provisioning.",
+        "reason_zh": "Azure Resource Manager 的访问控制不当可导致基于网络的权限提升，可能危及整个云租户及资源调配流程。"
+      },
+      {
+        "id": "CVE-2026-24300",
+        "reason": "Azure Front Door improper access control enables unauthorized privilege elevation across global traffic routing, disrupting cloud edge security policies.",
+        "reason_en": "Azure Front Door improper access control enables unauthorized privilege elevation across global traffic routing, disrupting cloud edge security policies.",
+        "reason_zh": "Azure Front Door 的访问控制不当可在全局流量路由中实现未授权权限提升，破坏云边缘安全策略。"
+      },
+      {
+        "id": "CVE-2026-21531",
+        "reason": "Azure SDK deserialization of untrusted data permits remote code execution, threatening cloud-native applications and serverless workloads.",
+        "reason_en": "Azure SDK deserialization of untrusted data permits remote code execution, threatening cloud-native applications and serverless workloads.",
+        "reason_zh": "Azure SDK 对不受信任数据的反序列化漏洞可导致远程代码执行，威胁云原生应用及无服务器工作负载。"
+      },
+      {
+        "id": "CVE-2026-24305",
+        "reason": "Azure Entra ID elevation of privilege flaw compromises identity management, granting attackers unauthorized access to enterprise cloud resources.",
+        "reason_en": "Azure Entra ID elevation of privilege flaw compromises identity management, granting attackers unauthorized access to enterprise cloud resources.",
+        "reason_zh": "Azure Entra ID 的权限提升缺陷破坏了身份管理机制，使攻击者能够未授权访问企业云资源。"
+      },
+      {
+        "id": "CVE-2026-120747",
+        "reason": "Command injection in Tanium Comply threatens endpoint detection and response platforms used for critical cloud and hybrid infrastructure management.",
+        "reason_en": "Command injection in Tanium Comply threatens endpoint detection and response platforms used for critical cloud and hybrid infrastructure management.",
+        "reason_zh": "Tanium Comply 中的命令注入漏洞威胁到用于关键云与混合基础设施管理的端点检测与响应平台。"
+      },
+      {
+        "id": "CVE-2026-115576",
+        "reason": "Unauthenticated gRPC exposure in NetBird clients compromises zero-trust networking control planes accessible to any local process.",
+        "reason_en": "Unauthenticated gRPC exposure in NetBird clients compromises zero-trust networking control planes accessible to any local process.",
+        "reason_zh": "NetBird 客户端中未认证的 gRPC 接口暴露会破坏零信任网络控制平面，导致其可被任意本地进程访问。"
+      },
+      {
+        "id": "CVE-2026-126984",
+        "reason": "Server-side request forgery in Pulp Python package registry allows attackers to manipulate artifact URLs, risking CI/CD pipeline integrity.",
+        "reason_en": "Server-side request forgery in Pulp Python package registry allows attackers to manipulate artifact URLs, risking CI/CD pipeline integrity.",
+        "reason_zh": "Pulp Python 软件包注册表中的服务端请求伪造漏洞允许攻击者操纵制品 URL，危及 CI/CD 流水线完整性。"
+      },
+      {
+        "id": "CVE-2026-80279",
+        "reason": "Missing authorization on the cloud platform allows retrieval of sensitive device PIN codes using only publicly available serial numbers.",
+        "reason_en": "Missing authorization on the cloud platform allows retrieval of sensitive device PIN codes using only publicly available serial numbers.",
+        "reason_zh": "云平台上的授权缺失漏洞使得仅凭公开可用的序列号即可获取敏感设备 PIN 码。"
+      },
+      {
+        "id": "CVE-2026-80278",
+        "reason": "Unauthorized API access exposes Bluetooth pairing secrets, compromising the physical security layer of connected charging infrastructure.",
+        "reason_en": "Unauthorized API access exposes Bluetooth pairing secrets, compromising the physical security layer of connected charging infrastructure.",
+        "reason_zh": "未授权的 API 访问会泄露蓝牙配对密钥，破坏联网充电基础设施的物理安全层。"
+      },
+      {
+        "id": "CVE-2026-110744",
+        "reason": "Overly broad RBAC permissions in the global hub operator enable cluster-wide impersonation, granting compromised accounts unrestricted resource access.",
+        "reason_en": "Overly broad RBAC permissions in the global hub operator enable cluster-wide impersonation, granting compromised accounts unrestricted resource access.",
+        "reason_zh": "全局 Hub Operator 中过于宽泛的 RBAC 权限可实现全集群身份模拟，使被攻陷的账户获得无限制的资源访问权限。"
+      },
+      {
+        "id": "CVE-2026-92092",
+        "reason": "Unverified remote script execution during installation exposes clusters to MITM attacks that can hijack the deployment pipeline.",
+        "reason_en": "Unverified remote script execution during installation exposes clusters to MITM attacks that can hijack the deployment pipeline.",
+        "reason_zh": "安装过程中未经验证的远程脚本执行会使集群面临中间人攻击风险，攻击者可借此劫持部署流水线。"
+      }
+    ],
+    "Network Devices": [
+      {
+        "id": "CVE-2026-80186",
+        "reason": "Stack-based buffer overflow in Linux BlueZ Bluetooth stack enables remote code execution via specially crafted discovery packets from nearby devices.",
+        "reason_en": "Stack-based buffer overflow in Linux BlueZ Bluetooth stack enables remote code execution via specially crafted discovery packets from nearby devices.",
+        "reason_zh": "Linux BlueZ 蓝牙协议栈中的基于栈的缓冲区溢出漏洞可通过附近设备发送的精心构造发现数据包实现远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-125088",
+        "reason": "Wildcard scoping flaw in Kong Gateway Admin API allows workspace administrators to modify accounts outside their scope, breaking multi-tenant isolation.",
+        "reason_en": "Wildcard scoping flaw in Kong Gateway Admin API allows workspace administrators to modify accounts outside their scope, breaking multi-tenant isolation.",
+        "reason_zh": "Kong Gateway Admin API 的通配符作用域缺陷允许工作区管理员修改超出其权限范围的账户，破坏多租户隔离机制。"
+      },
+      {
+        "id": "CVE-2026-92440",
+        "reason": "Incorrect route priority calculation in Kong Gateway can bypass intended authentication plugins, exposing protected backend services.",
+        "reason_en": "Incorrect route priority calculation in Kong Gateway can bypass intended authentication plugins, exposing protected backend services.",
+        "reason_zh": "Kong Gateway 的路由优先级计算错误可绕过预期的身份验证插件，导致受保护的后台服务暴露。"
+      },
+      {
+        "id": "CVE-2026-135797",
+        "reason": "OS command injection in the SSLVPN client PHP script allows unauthenticated remote attackers to execute arbitrary commands on the firewall management plane.",
+        "reason_en": "OS command injection in the SSLVPN client PHP script allows unauthenticated remote attackers to execute arbitrary commands on the firewall management plane.",
+        "reason_zh": "SSLVPN 客户端 PHP 脚本中的操作系统命令注入漏洞允许未认证远程攻击者在防火墙管理平面执行任意命令。"
+      },
+      {
+        "id": "CVE-2026-137481",
+        "reason": "Authorization bypass occurs because unresolved dot-segments in sanitized paths evade router matching rules, granting unauthenticated access to protected routes.",
+        "reason_en": "Authorization bypass occurs because unresolved dot-segments in sanitized paths evade router matching rules, granting unauthenticated access to protected routes.",
+        "reason_zh": "授权绕过漏洞源于清理后路径中未解析的点段规避了路由匹配规则，从而为受保护路由提供未认证访问权限。"
+      },
+      {
+        "id": "CVE-2026-136822",
+        "reason": "OS command injection in the DHCP API handler enables remote exploitation via crafted timezone parameters, potentially compromising router configurations.",
+        "reason_en": "OS command injection in the DHCP API handler enables remote exploitation via crafted timezone parameters, potentially compromising router configurations.",
+        "reason_zh": "DHCP API 处理器中的操作系统命令注入漏洞可通过精心构造的时区参数实现远程利用，可能破坏路由器配置。"
+      },
+      {
+        "id": "CVE-2026-138005",
+        "reason": "Exploits a critical command injection flaw in the UPnP handler of Trendnet routers, enabling unauthenticated attackers to execute arbitrary system commands and seize network infrastructure control.",
+        "reason_en": "Exploits a critical command injection flaw in the UPnP handler of Trendnet routers, enabling unauthenticated attackers to execute arbitrary system commands and seize network infrastructure control.",
+        "reason_zh": "利用 Trendnet 路由器 UPnP 处理器中的严重命令注入缺陷，使未认证攻击者能够执行任意系统命令并夺取网络基础设施控制权。"
+      },
+      {
+        "id": "CVE-2026-40415",
+        "reason": "CVSS 8.1 use-after-free in Windows TCP/IP allows unauthenticated remote code execution over the network, compromising core networking protocol implementations.",
+        "reason_en": "CVSS 8.1 use-after-free in Windows TCP/IP allows unauthenticated remote code execution over the network, compromising core networking protocol implementations.",
+        "reason_zh": "Windows TCP/IP 模块中评分为 8.1 的释放后使用漏洞允许通过网络进行未认证远程代码执行，破坏核心网络协议实现。"
+      },
+      {
+        "id": "CVE-2026-35424",
+        "reason": "CVSS 7.5 memory leak in the Windows IKE Protocol enables unauthenticated denial-of-service over the network, degrading secure VPN and tunnel connectivity.",
+        "reason_en": "CVSS 7.5 memory leak in the Windows IKE Protocol enables unauthenticated denial-of-service over the network, degrading secure VPN and tunnel connectivity.",
+        "reason_zh": "Windows IKE 协议中评分为 7.5 的内存泄漏漏洞可导致网络层面的未认证拒绝服务，影响安全 VPN 与隧道连接的稳定性。"
+      },
+      {
+        "id": "CVE-2026-32149",
+        "reason": "CVSS 7.3 improper input validation in Windows Hyper-V permits authorized local code execution, potentially breaking virtualization isolation and host security.",
+        "reason_en": "CVSS 7.3 improper input validation in Windows Hyper-V permits authorized local code execution, potentially breaking virtualization isolation and host security.",
+        "reason_zh": "Windows Hyper-V 中评分为 7.3 的输入验证不当漏洞允许已授权用户执行本地代码，可能破坏虚拟化隔离机制及主机安全。"
+      },
+      {
+        "id": "CVE-2026-40411",
+        "reason": "Improper input validation in Azure Virtual Network Gateway permits remote code execution over the network, compromising core routing and perimeter security infrastructure.",
+        "reason_en": "Improper input validation in Azure Virtual Network Gateway permits remote code execution over the network, compromising core routing and perimeter security infrastructure.",
+        "reason_zh": "Azure Virtual Network Gateway 中的输入验证不当允许通过网络进行远程代码执行，危及核心路由与边界安全基础设施。"
+      },
+      {
+        "id": "CVE-2026-26111",
+        "reason": "Integer overflow in Windows RRAS permits remote code execution over the network, threatening routing and remote access infrastructure.",
+        "reason_en": "Integer overflow in Windows RRAS permits remote code execution over the network, threatening routing and remote access infrastructure.",
+        "reason_zh": "Windows RRAS 中的整数溢出允许通过网络进行远程代码执行，威胁路由与远程访问基础设施。"
+      },
+      {
+        "id": "CVE-2026-138436",
+        "reason": "OS command injection in TRENDnet switches allows remote attackers to execute arbitrary system commands and take full control of network equipment.",
+        "reason_en": "OS command injection in TRENDnet switches allows remote attackers to execute arbitrary system commands and take full control of network equipment.",
+        "reason_zh": "TRENDnet 交换机中的 OS 命令注入允许远程攻击者执行任意系统命令并完全控制网络设备。"
+      },
+      {
+        "id": "CVE-2026-81060",
+        "reason": "Path traversal in Dell Secure Connect Gateway allows low-privileged local attackers to access restricted filesystem directories, weakening perimeter security.",
+        "reason_en": "Path traversal in Dell Secure Connect Gateway allows low-privileged local attackers to access restricted filesystem directories, weakening perimeter security.",
+        "reason_zh": "Dell Secure Connect Gateway 中的路径遍历漏洞允许低权限本地攻击者访问受限文件系统目录，从而削弱边界安全。"
+      },
+      {
+        "id": "CVE-2026-137702",
+        "reason": "Heap out-of-bounds write in Exim triggered by SMTP traffic runs as root, enabling potential mail server compromise and lateral movement.",
+        "reason_en": "Heap out-of-bounds write in Exim triggered by SMTP traffic runs as root, enabling potential mail server compromise and lateral movement.",
+        "reason_zh": "Exim 中由 SMTP 流量触发的堆越界写入漏洞以 root 权限运行，可能导致邮件服务器被攻破及横向移动。"
+      },
+      {
+        "id": "CVE-2026-80459",
+        "reason": "Insecure temporary file handling in Dell's virtual gateway grants local attackers unintended filesystem access, increasing risk of data exfiltration.",
+        "reason_en": "Insecure temporary file handling in Dell's virtual gateway grants local attackers unintended filesystem access, increasing risk of data exfiltration.",
+        "reason_zh": "Dell 虚拟网关中不安全的临时文件处理机制授予本地攻击者非预期的文件系统访问权限，增加了数据外泄风险。"
+      },
+      {
+        "id": "CVE-2026-80483",
+        "reason": "Off-by-one errors in the same gateway product can lead to session theft, undermining secure remote access for enterprise networks.",
+        "reason_en": "Off-by-one errors in the same gateway product can lead to session theft, undermining secure remote access for enterprise networks.",
+        "reason_zh": "该网关产品中的差一错误可导致会话窃取，破坏企业网络的安全远程访问能力。"
+      },
+      {
+        "id": "CVE-2026-85844",
+        "reason": "Authentication bypass in Windows Kerberos allows unauthorized network elevation of privileges, fundamentally undermining enterprise identity infrastructure and enabling lateral movement.",
+        "reason_en": "Authentication bypass in Windows Kerberos allows unauthorized network elevation of privileges, fundamentally undermining enterprise identity infrastructure and enabling lateral movement.",
+        "reason_zh": "Windows Kerberos 中的身份验证绕过漏洞允许未经授权的网络提权，从根本上破坏企业身份基础设施并促成横向移动。"
+      },
+      {
+        "id": "CVE-2026-112727",
+        "reason": "Untrusted pointer dereference in the Windows DNS Server enables remote code execution, directly impacting critical name resolution services across corporate networks.",
+        "reason_en": "Untrusted pointer dereference in the Windows DNS Server enables remote code execution, directly impacting critical name resolution services across corporate networks.",
+        "reason_zh": "Windows DNS Server 中的不受信任指针解引用漏洞可触发远程代码执行，直接影响企业网络中的关键名称解析服务。"
+      },
+      {
+        "id": "CVE-2026-118141",
+        "reason": "Stack-based buffer overflow in the Windows Client for NFS allows unauthorized remote code execution over the network, exposing legacy file-sharing protocols to exploitation.",
+        "reason_en": "Stack-based buffer overflow in the Windows Client for NFS allows unauthorized remote code execution over the network, exposing legacy file-sharing protocols to exploitation.",
+        "reason_zh": "Windows Client for NFS 中的基于栈的缓冲区溢出漏洞允许未经授权的网络远程代码执行，使传统文件共享协议面临利用风险。"
+      },
+      {
+        "id": "CVE-2026-123387",
+        "reason": "Command injection in Windows Active Directory enables network-based privilege escalation, allowing attackers to manipulate directory services and compromise domain controllers.",
+        "reason_en": "Command injection in Windows Active Directory enables network-based privilege escalation, allowing attackers to manipulate directory services and compromise domain controllers.",
+        "reason_zh": "Windows Active Directory 中的命令注入漏洞可实现基于网络的提权，使攻击者能够操纵目录服务并攻破域控制器。"
+      },
+      {
+        "id": "CVE-2026-116710",
+        "reason": "Heap-based buffer overflow in Windows Message Queuing permits unauthorized remote code execution, threatening enterprise messaging infrastructure and inter-service communication.",
+        "reason_en": "Heap-based buffer overflow in Windows Message Queuing permits unauthorized remote code execution, threatening enterprise messaging infrastructure and inter-service communication.",
+        "reason_zh": "Windows Message Queuing 中的基于堆的缓冲区溢出漏洞允许未经授权的网络远程代码执行，威胁企业消息传递基础设施及服务间通信。"
+      },
+      {
+        "id": "CVE-2026-105518",
+        "reason": "Use-after-free in Windows iSCSI initiator allows unauthenticated remote code execution, compromising storage area network connectivity and data integrity.",
+        "reason_en": "Use-after-free in Windows iSCSI initiator allows unauthenticated remote code execution, compromising storage area network connectivity and data integrity.",
+        "reason_zh": "Windows iSCSI initiator 中的释放后使用漏洞允许未经认证的远程代码执行，危及存储区域网络连接与数据完整性。"
+      },
+      {
+        "id": "CVE-2026-113862",
+        "reason": "Use-after-free in Windows NAT driver enables remote code execution, potentially allowing attackers to intercept or manipulate internal network traffic flows.",
+        "reason_en": "Use-after-free in Windows NAT driver enables remote code execution, potentially allowing attackers to intercept or manipulate internal network traffic flows.",
+        "reason_zh": "Windows NAT 驱动中的释放后使用漏洞可触发远程代码执行，可能使攻击者能够拦截或篡改内部网络流量。"
+      },
+      {
+        "id": "CVE-2026-113825",
+        "reason": "Race condition in the SMB Server Network Transport Driver (srvnet.sys) permits remote code execution, directly targeting the ubiquitous file-sharing protocol.",
+        "reason_en": "Race condition in the SMB Server Network Transport Driver (srvnet.sys) permits remote code execution, directly targeting the ubiquitous file-sharing protocol.",
+        "reason_zh": "SMB Server Network Transport Driver (srvnet.sys) 中的竞态条件漏洞允许远程代码执行，直接针对广泛使用的文件共享协议。"
+      },
+      {
+        "id": "CVE-2026-105520",
+        "reason": "Improper link resolution in Windows DNS allows network-based privilege escalation, undermining name resolution security and enabling lateral movement.",
+        "reason_en": "Improper link resolution in Windows DNS allows network-based privilege escalation, undermining name resolution security and enabling lateral movement.",
+        "reason_zh": "Windows DNS 中的链接解析不当漏洞可实现基于网络的提权，破坏名称解析安全性并促成横向移动。"
+      },
+      {
+        "id": "CVE-2026-96056",
+        "reason": "DNS Server use-after-free permits remote code execution, compromising critical name resolution infrastructure essential for enterprise networking.",
+        "reason_en": "DNS Server use-after-free permits remote code execution, compromising critical name resolution infrastructure essential for enterprise networking.",
+        "reason_zh": "DNS Server 中的释放后使用漏洞允许远程代码执行，危及企业网络所依赖的关键名称解析基础设施。"
+      },
+      {
+        "id": "CVE-2026-96079",
+        "reason": "DNS Server out-of-bounds write enables remote code execution, severely impacting network routing, discovery, and internal communication services.",
+        "reason_en": "DNS Server out-of-bounds write enables remote code execution, severely impacting network routing, discovery, and internal communication services.",
+        "reason_zh": "DNS Server 中的越界写入漏洞可触发远程代码执行，严重影响网络路由、服务发现及内部通信服务。"
+      },
+      {
+        "id": "CVE-2026-96082",
+        "reason": "DNS Server heap overflow allows remote code execution, reinforcing the urgent need to patch core networking components against active exploitation.",
+        "reason_en": "DNS Server heap overflow allows remote code execution, reinforcing the urgent need to patch core networking components against active exploitation.",
+        "reason_zh": "DNS Server 中的堆溢出漏洞允许远程代码执行，凸显了紧急修补核心网络组件以防范活跃利用的迫切需求。"
+      },
+      {
+        "id": "CVE-2026-88243",
+        "reason": "DHCP Server out-of-bounds read (9.8) allows unauthenticated remote code execution, threatening core network infrastructure and IP address management services.",
+        "reason_en": "DHCP Server out-of-bounds read (9.8) allows unauthenticated remote code execution, threatening core network infrastructure and IP address management services.",
+        "reason_zh": "DHCP Server 越界读取漏洞（9.8）允许未经认证的远程代码执行，威胁核心网络基础设施与IP地址管理服务。"
+      },
+      {
+        "id": "CVE-2026-88234",
+        "reason": "iSCSI invalid pointer release (9.8) enables remote code execution, jeopardizing storage area network reliability and data availability.",
+        "reason_en": "iSCSI invalid pointer release (9.8) enables remote code execution, jeopardizing storage area network reliability and data availability.",
+        "reason_zh": "iSCSI 无效指针释放漏洞（9.8）可触发远程代码执行，危及存储区域网络可靠性与数据可用性。"
+      },
+      {
+        "id": "CVE-2026-96064",
+        "reason": "DNS Server heap overflow (8.8) permits authenticated remote code execution, risking critical name resolution services and network routing stability.",
+        "reason_en": "DNS Server heap overflow (8.8) permits authenticated remote code execution, risking critical name resolution services and network routing stability.",
+        "reason_zh": "DNS Server 堆溢出漏洞（8.8）允许经认证的远程代码执行，危及关键名称解析服务与网络路由稳定性。"
+      },
+      {
+        "id": "CVE-2026-96177",
+        "reason": "DNS Server use-after-free (8.1) allows remote code execution, exposing fundamental network infrastructure vulnerabilities that require immediate mitigation.",
+        "reason_en": "DNS Server use-after-free (8.1) allows remote code execution, exposing fundamental network infrastructure vulnerabilities that require immediate mitigation.",
+        "reason_zh": "DNS Server 释放后使用漏洞（8.1）允许远程代码执行，暴露出需立即缓解的基础网络基础设施漏洞。"
+      },
+      {
+        "id": "CVE-2026-88218",
+        "reason": "Double free in Windows DNS allows unauthenticated network RCE, directly threatening core network resolution infrastructure.",
+        "reason_en": "Double free in Windows DNS allows unauthenticated network RCE, directly threatening core network resolution infrastructure.",
+        "reason_zh": "Windows DNS 中的重复释放漏洞允许未经认证的网络远程代码执行，直接威胁核心网络解析基础设施。"
+      },
+      {
+        "id": "CVE-2026-109463",
+        "reason": "Deserialization of untrusted data in Windows DNS enables unauthenticated network code execution with high exploitation potential.",
+        "reason_en": "Deserialization of untrusted data in Windows DNS enables unauthenticated network code execution with high exploitation potential.",
+        "reason_zh": "Windows DNS 中不受信任数据的反序列化漏洞可触发未经认证的网络代码执行，且具有高利用潜力。"
+      },
+      {
+        "id": "CVE-2026-88249",
+        "reason": "Use-after-free in Windows NFS Client permits unauthenticated network RCE against file-sharing gateways.",
+        "reason_en": "Use-after-free in Windows NFS Client permits unauthenticated network RCE against file-sharing gateways.",
+        "reason_zh": "Windows NFS Client 中的释放后使用漏洞允许对文件共享网关发起未经认证的网络远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-137456",
+        "reason": "Integer overflow in FreeRDP client allows malicious RDP servers to bypass rendering bounds and execute code locally.",
+        "reason_en": "Integer overflow in FreeRDP client allows malicious RDP servers to bypass rendering bounds and execute code locally.",
+        "reason_zh": "FreeRDP 客户端中的整数溢出漏洞允许恶意 RDP 服务器绕过渲染边界限制并在本地执行代码。"
+      },
+      {
+        "id": "CVE-2026-20848",
+        "reason": "SMB Server race condition allows network-based privilege escalation, directly impacting file sharing services and domain controller communications.",
+        "reason_en": "SMB Server race condition allows network-based privilege escalation, directly impacting file sharing services and domain controller communications.",
+        "reason_zh": "SMB Server 竞态条件漏洞可实现基于网络的提权，直接影响文件共享服务与域控制器通信。"
+      },
+      {
+        "id": "CVE-2026-20929",
+        "reason": "HTTP.sys improper access control enables network-based privilege escalation, affecting core Windows web request handling and proxy deployments.",
+        "reason_en": "HTTP.sys improper access control enables network-based privilege escalation, affecting core Windows web request handling and proxy deployments.",
+        "reason_zh": "HTTP.sys 访问控制不当漏洞可实现基于网络的提权，影响核心 Windows Web 请求处理及代理部署。"
+      },
+      {
+        "id": "CVE-2026-20854",
+        "reason": "LSASS use-after-free allows network-based code execution, posing severe risks for credential dumping and lateral movement in Active Directory environments.",
+        "reason_en": "LSASS use-after-free allows network-based code execution, posing severe risks for credential dumping and lateral movement in Active Directory environments.",
+        "reason_zh": "LSASS 释放后使用漏洞允许基于网络的代码执行，在 Active Directory 环境中对凭据抓取和横向移动构成严重风险。"
+      },
+      {
+        "id": "CVE-2026-91949",
+        "reason": "Protocol negotiation bypass in FreeRDP circumvents server policies, allowing unauthenticated attackers to establish unauthorized RDSTLS sessions.",
+        "reason_en": "Protocol negotiation bypass in FreeRDP circumvents server policies, allowing unauthenticated attackers to establish unauthorized RDSTLS sessions.",
+        "reason_zh": "FreeRDP中的协议协商绕过漏洞可规避服务器策略，使未经身份验证的攻击者能够建立未授权的RDSTLS会话。"
+      },
+      {
+        "id": "CVE-2026-137478",
+        "reason": "Authentication bypass in Traefik ForwardAuth middleware undermines reverse proxy security by ignoring Proxy-Authorization headers.",
+        "reason_en": "Authentication bypass in Traefik ForwardAuth middleware undermines reverse proxy security by ignoring Proxy-Authorization headers.",
+        "reason_zh": "Traefik ForwardAuth中间件的身份验证绕过漏洞通过忽略Proxy-Authorization头削弱了反向代理的安全性。"
+      },
+      {
+        "id": "CVE-2026-119224",
+        "reason": "Stack-based buffer overflow in Reprise License Manager enables unauthenticated remote code execution via oversized HTTP cookie headers.",
+        "reason_en": "Stack-based buffer overflow in Reprise License Manager enables unauthenticated remote code execution via oversized HTTP cookie headers.",
+        "reason_zh": "Reprise License Manager中的基于栈的缓冲区溢出漏洞可通过过大的HTTP Cookie头实现未经身份验证的远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-138407",
+        "reason": "Critical authentication bypass in the router management console allows remote attackers to gain full administrative control over network hardware.",
+        "reason_en": "Critical authentication bypass in the router management console allows remote attackers to gain full administrative control over network hardware.",
+        "reason_zh": "路由器管理控制台的关键身份验证绕过漏洞允许远程攻击者获得对网络硬件的完全管理控制权。"
+      },
+      {
+        "id": "CVE-2026-138391",
+        "reason": "Heap-based buffer overflow in the HTTP daemon enables remote attackers to execute arbitrary code and fully compromise consumer routers.",
+        "reason_en": "Heap-based buffer overflow in the HTTP daemon enables remote attackers to execute arbitrary code and fully compromise consumer routers.",
+        "reason_zh": "HTTP守护进程中的基于堆的缓冲区溢出漏洞使远程攻击者能够执行任意代码并完全控制消费级路由器。"
+      },
+      {
+        "id": "CVE-2026-138355",
+        "reason": "Remote OS command injection in the SOAP handler permits complete device takeover without requiring any authentication credentials.",
+        "reason_en": "Remote OS command injection in the SOAP handler permits complete device takeover without requiring any authentication credentials.",
+        "reason_zh": "SOAP处理程序中的远程操作系统命令注入漏洞无需任何认证凭据即可实现设备的完全接管。"
+      },
+      {
+        "id": "CVE-2026-126256",
+        "reason": "Out-of-bounds read in packet processing allows unauthenticated attackers to trigger remote code execution on widely deployed enterprise firewalls.",
+        "reason_en": "Out-of-bounds read in packet processing allows unauthenticated attackers to trigger remote code execution on widely deployed enterprise firewalls.",
+        "reason_zh": "数据包处理过程中的越界读取漏洞允许未经身份验证的攻击者在广泛部署的企业防火墙上触发远程代码执行。"
+      }
+    ],
+    "Industrial Control": [
+      {
+        "id": "CVE-2023-54425",
+        "reason": "Unrestricted file upload in the streaming media server allows writing arbitrary files outside intended directories, risking surveillance infrastructure compromise.",
+        "reason_en": "Unrestricted file upload in the streaming media server allows writing arbitrary files outside intended directories, risking surveillance infrastructure compromise.",
+        "reason_zh": "流媒体服务器的无限制文件上传漏洞允许在预期目录外写入任意文件，可能导致监控基础设施被入侵。"
+      },
+      {
+        "id": "CVE-2026-135791",
+        "reason": "OS command injection in the flow control CGI interface poses significant risks to network traffic management systems frequently deployed in OT environments.",
+        "reason_en": "OS command injection in the flow control CGI interface poses significant risks to network traffic management systems frequently deployed in OT environments.",
+        "reason_zh": "流量控制CGI接口中的操作系统命令注入对频繁部署于OT环境的网络流量管理系统构成重大风险。"
+      },
+      {
+        "id": "CVE-2026-138109",
+        "reason": "Stack-based buffer overflow in the snap7 S7 Server implementation can lead to arbitrary code execution on PLC communication gateways.",
+        "reason_en": "Stack-based buffer overflow in the snap7 S7 Server implementation can lead to arbitrary code execution on PLC communication gateways.",
+        "reason_zh": "snap7 S7 Server实现中的基于栈的缓冲区溢出漏洞可能导致PLC通信网关上发生任意代码执行。"
+      },
+      {
+        "id": "CVE-2026-127167",
+        "reason": "Improper length checking in CODESYS Control runtime allows authenticated attackers to execute arbitrary code on programmable logic controllers.",
+        "reason_en": "Improper length checking in CODESYS Control runtime allows authenticated attackers to execute arbitrary code on programmable logic controllers.",
+        "reason_zh": "CODESYS Control运行时的长度检查不当漏洞允许已认证攻击者在可编程逻辑控制器上执行任意代码。"
+      },
+      {
+        "id": "CVE-2026-115405",
+        "reason": "Out-of-bounds read in BACnet NPDU parser causes denial of service in building automation and industrial network routing systems.",
+        "reason_en": "Out-of-bounds read in BACnet NPDU parser causes denial of service in building automation and industrial network routing systems.",
+        "reason_zh": "BACnet NPDU解析器中的越界读取漏洞会导致楼宇自动化和工业网络路由系统发生拒绝服务。"
+      },
+      {
+        "id": "CVE-2023-25915",
+        "reason": "Actively exploited vulnerability allows authenticated attackers to execute arbitrary commands on Danfoss industrial control systems, posing severe operational risks.",
+        "reason_en": "Actively exploited vulnerability allows authenticated attackers to execute arbitrary commands on Danfoss industrial control systems, posing severe operational risks.",
+        "reason_zh": "处于活跃利用状态的漏洞允许已认证攻击者在Danfoss工业控制系统上执行任意命令，带来严重的操作风险。"
+      },
+      {
+        "id": "CVE-2023-25914",
+        "reason": "Known exploited file reading flaw via XML interface enables full system compromise and data exfiltration from deployed control devices.",
+        "reason_en": "Known exploited file reading flaw via XML interface enables full system compromise and data exfiltration from deployed control devices.",
+        "reason_zh": "通过XML接口的已知被利用的文件读取缺陷可导致已部署控制设备的完全系统沦陷及数据外泄。"
+      },
+      {
+        "id": "CVE-2026-127148",
+        "reason": "Out-of-bounds write in online service packet handling enables unauthenticated remote code execution in CODESYS runtime environments.",
+        "reason_en": "Out-of-bounds write in online service packet handling enables unauthenticated remote code execution in CODESYS runtime environments.",
+        "reason_zh": "在线服务数据包处理过程中的越界写入漏洞可在CODESYS运行时环境中实现未经身份验证的远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-115404",
+        "reason": "OS command injection with root privileges allows remote attackers to achieve full compromise of industrial networking equipment.",
+        "reason_en": "OS command injection with root privileges allows remote attackers to achieve full compromise of industrial networking equipment.",
+        "reason_zh": "具有root权限的操作系统命令注入漏洞允许远程攻击者完全控制工业网络设备。"
+      }
+    ],
+    "Web Security": [
+      {
+        "id": "CVE-2026-140097",
+        "reason": "Network-exposed Vite development server embeds request-derived identifiers, potentially leaking sensitive module paths and enabling unauthorized resource access.",
+        "reason_en": "Network-exposed Vite development server embeds request-derived identifiers, potentially leaking sensitive module paths and enabling unauthorized resource access.",
+        "reason_zh": "暴露于网络的Vite开发服务器会嵌入由请求派生的标识符，可能泄露敏感模块路径并导致未授权的资源访问。"
+      },
+      {
+        "id": "CVE-2026-129393",
+        "reason": "Inadequate escaping of media field parameters in Joomla allows form definition manipulation, leading to remote code execution on widely used CMS installations.",
+        "reason_en": "Inadequate escaping of media field parameters in Joomla allows form definition manipulation, leading to remote code execution on widely used CMS installations.",
+        "reason_zh": "Joomla中媒体字段参数的转义不足允许篡改表单定义，导致广泛使用的CMS安装实例发生远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-137199",
+        "reason": "Flawed argument handling in cross-spawn on Windows applications routed through cmd.exe enables command injection attacks against batch file executions.",
+        "reason_en": "Flawed argument handling in cross-spawn on Windows applications routed through cmd.exe enables command injection attacks against batch file executions.",
+        "reason_zh": "Windows应用程序中通过cmd.exe路由的cross-spawn存在参数处理缺陷，可对批处理文件执行发起命令注入攻击。"
+      },
+      {
+        "id": "CVE-2026-123986",
+        "reason": "Code injection vulnerability allows low-privileged attackers to execute arbitrary code within the application context, bypassing standard security boundaries.",
+        "reason_en": "Code injection vulnerability allows low-privileged attackers to execute arbitrary code within the application context, bypassing standard security boundaries.",
+        "reason_zh": "代码注入漏洞允许低权限攻击者在应用上下文中执行任意代码，从而绕过标准安全边界。"
+      },
+      {
+        "id": "CVE-2026-129243",
+        "reason": "Improper authorization in the WFS dispatcher allows unauthenticated attackers to bypass security controls and access sensitive geospatial data (CISA KEV).",
+        "reason_en": "Improper authorization in the WFS dispatcher allows unauthenticated attackers to bypass security controls and access sensitive geospatial data (CISA KEV).",
+        "reason_zh": "WFS分发器的授权不当漏洞允许未经身份验证的攻击者绕过安全控制并访问敏感地理空间数据（CISA KEV）。"
+      },
+      {
+        "id": "CVE-2026-137491",
+        "reason": "Query injection in the low-code platform enables anonymous users to extract entire database contents from ArangoDB and Snowflake backends via crafted parameters.",
+        "reason_en": "Query injection in the low-code platform enables anonymous users to extract entire database contents from ArangoDB and Snowflake backends via crafted parameters.",
+        "reason_zh": "低代码平台的查询注入漏洞使匿名用户能够通过构造参数从ArangoDB和Snowflake后端提取完整的数据库内容。"
+      },
+      {
+        "id": "CVE-2026-41104",
+        "reason": "Deserialization of untrusted data in Microsoft Planetary Computer Pro allows remote attackers to disclose sensitive information, highlighting critical risks in web-facing data processing and analytics platforms.",
+        "reason_en": "Deserialization of untrusted data in Microsoft Planetary Computer Pro allows remote attackers to disclose sensitive information, highlighting critical risks in web-facing data processing and analytics platforms.",
+        "reason_zh": "Microsoft Planetary Computer Pro中不受信任数据的反序列化漏洞允许远程攻击者泄露敏感信息，凸显了面向Web的数据处理和数据分析平台面临的重大风险。"
+      },
+      {
+        "id": "CVE-2026-42897",
+        "reason": "CVSS 8.1 cross-site scripting in Microsoft Exchange Server is actively exploited in the wild (CISA KEV), enabling phishing campaigns and account spoofing attacks.",
+        "reason_en": "CVSS 8.1 cross-site scripting in Microsoft Exchange Server is actively exploited in the wild (CISA KEV), enabling phishing campaigns and account spoofing attacks.",
+        "reason_zh": "Microsoft Exchange Server中CVSS评分为8.1的跨站脚本漏洞在实际环境中正被利用（CISA KEV），可用于发起钓鱼活动和账户伪造攻击。"
+      },
+      {
+        "id": "CVE-2026-42899",
+        "reason": "CVSS 7.5 infinite loop vulnerability in ASP.NET Core allows unauthenticated denial-of-service over the network, disrupting web application availability.",
+        "reason_en": "CVSS 7.5 infinite loop vulnerability in ASP.NET Core allows unauthenticated denial-of-service over the network, disrupting web application availability.",
+        "reason_zh": "ASP.NET Core中CVSS评分为7.5的无限循环漏洞允许通过网络进行未经身份验证的拒绝服务攻击，从而破坏Web应用程序的可用性。"
+      },
+      {
+        "id": "CVE-2026-41611",
+        "reason": "CVSS 7.8 basic XSS in Visual Studio Code can be triggered locally to execute arbitrary code, directly compromising developer IDE environments.",
+        "reason_en": "CVSS 7.8 basic XSS in Visual Studio Code can be triggered locally to execute arbitrary code, directly compromising developer IDE environments.",
+        "reason_zh": "Visual Studio Code中CVSS评分为7.8的基础XSS漏洞可在本地触发以执行任意代码，直接危及开发者IDE环境。"
+      },
+      {
+        "id": "CVE-2026-41090",
+        "reason": "Command injection in Microsoft Copilot allows network-based tampering, exploiting AI-integrated web interfaces to execute arbitrary system commands.",
+        "reason_en": "Command injection in Microsoft Copilot allows network-based tampering, exploiting AI-integrated web interfaces to execute arbitrary system commands.",
+        "reason_zh": "Microsoft Copilot中的命令注入漏洞允许基于网络的篡改，通过利用集成AI的Web界面执行任意系统命令。"
+      },
+      {
+        "id": "CVE-2026-23652",
+        "reason": "Command injection in Microsoft Power Pages enables remote code execution through web application inputs, threatening low-code business platform deployments.",
+        "reason_en": "Command injection in Microsoft Power Pages enables remote code execution through web application inputs, threatening low-code business platform deployments.",
+        "reason_zh": "Microsoft Power Pages中的命令注入漏洞可通过Web应用程序输入实现远程代码执行，威胁低代码业务平台的部署。"
+      },
+      {
+        "id": "CVE-2026-33819",
+        "reason": "Unsafe deserialization in Microsoft Bing allows remote code execution via crafted network requests, highlighting severe input handling risks in large-scale web services.",
+        "reason_en": "Unsafe deserialization in Microsoft Bing allows remote code execution via crafted network requests, highlighting severe input handling risks in large-scale web services.",
+        "reason_zh": "Microsoft Bing中的不安全反序列化漏洞可通过构造的网络请求实现远程代码执行，凸显了大规模Web服务中输入处理的严重风险。"
+      },
+      {
+        "id": "CVE-2026-32194",
+        "reason": "OS command injection in Bing Images permits remote code execution, demonstrating critical input validation failures in web-facing image processing services.",
+        "reason_en": "OS command injection in Bing Images permits remote code execution, demonstrating critical input validation failures in web-facing image processing services.",
+        "reason_zh": "Bing Images中的操作系统命令注入漏洞允许远程代码执行，表明面向Web的图像处理服务存在严重的输入验证缺陷。"
+      },
+      {
+        "id": "CVE-2026-26144",
+        "reason": "Cross-site scripting in Microsoft Office Excel enables client-side information disclosure and spoofing attacks against end users interacting with web-rendered spreadsheets.",
+        "reason_en": "Cross-site scripting in Microsoft Office Excel enables client-side information disclosure and spoofing attacks against end users interacting with web-rendered spreadsheets.",
+        "reason_zh": "Microsoft Office Excel 中的跨站脚本漏洞可导致客户端信息泄露，并使最终用户在访问 Web 渲染电子表格时遭受欺骗攻击。"
+      },
+      {
+        "id": "CVE-2026-26114",
+        "reason": "Deserialization of untrusted data in SharePoint enables remote code execution, directly impacting enterprise web application servers.",
+        "reason_en": "Deserialization of untrusted data in SharePoint enables remote code execution, directly impacting enterprise web application servers.",
+        "reason_zh": "SharePoint 中的不信任数据反序列化漏洞可导致远程代码执行，直接影响企业 Web 应用服务器。"
+      },
+      {
+        "id": "CVE-2026-138445",
+        "reason": "SQL injection in Umami reporting API allows attackers to manipulate or exfiltrate database contents using crafted report filters.",
+        "reason_en": "SQL injection in Umami reporting API allows attackers to manipulate or exfiltrate database contents using crafted report filters.",
+        "reason_zh": "Umami reporting API 中的 SQL 注入漏洞允许攻击者利用构造的报告过滤器操纵或窃取数据库内容。"
+      },
+      {
+        "id": "CVE-2026-106125",
+        "reason": "The Sneeit WordPress plugin contains a direct remote code execution flaw via an unauthenticated AJAX callback, making it immediately exploitable in the wild.",
+        "reason_en": "The Sneeit WordPress plugin contains a direct remote code execution flaw via an unauthenticated AJAX callback, making it immediately exploitable in the wild.",
+        "reason_zh": "Sneeit WordPress 插件存在通过未认证 AJAX 回调直接导致远程代码执行的缺陷，使其在实际环境中可被立即利用。"
+      },
+      {
+        "id": "CVE-2026-119071",
+        "reason": "W3 Total Cache exposes an unprotected AJAX handler that allows unauthorized file deletion, potentially disrupting website functionality and configuration.",
+        "reason_en": "W3 Total Cache exposes an unprotected AJAX handler that allows unauthorized file deletion, potentially disrupting website functionality and configuration.",
+        "reason_zh": "W3 Total Cache 暴露了一个未受保护的 AJAX 处理程序，允许未授权的文件删除，可能破坏网站功能与配置。"
+      },
+      {
+        "id": "CVE-2026-139872",
+        "reason": "Path traversal in XSLWeb's unzip extension enables attackers to write arbitrary files outside the extraction directory, compromising web server integrity.",
+        "reason_en": "Path traversal in XSLWeb's unzip extension enables attackers to write arbitrary files outside the extraction directory, compromising web server integrity.",
+        "reason_zh": "XSLWeb 的 unzip 扩展中存在路径遍历漏洞，使攻击者能够在解压目录外写入任意文件，从而破坏 Web 服务器完整性。"
+      },
+      {
+        "id": "CVE-2026-137678",
+        "reason": "SQL injection in the Online Job Portal's admin registration module allows remote attackers to manipulate backend databases and extract sensitive user data.",
+        "reason_en": "SQL injection in the Online Job Portal's admin registration module allows remote attackers to manipulate backend databases and extract sensitive user data.",
+        "reason_zh": "Online Job Portal 管理员注册模块中的 SQL 注入漏洞允许远程攻击者操纵后端数据库并提取敏感用户数据。"
+      },
+      {
+        "id": "CVE-2026-121662",
+        "reason": "Command injection in Visual Studio Code allows attackers to execute arbitrary system commands locally, compromising developer workstations and code repositories.",
+        "reason_en": "Command injection in Visual Studio Code allows attackers to execute arbitrary system commands locally, compromising developer workstations and code repositories.",
+        "reason_zh": "Visual Studio Code 中的命令注入漏洞允许攻击者在本地执行任意系统命令，危及开发者工作站和代码仓库。"
+      },
+      {
+        "id": "CVE-2026-121681",
+        "reason": "Cross-site scripting in Visual Studio Code enables remote code execution over the network, affecting both web and desktop IDE deployments.",
+        "reason_en": "Cross-site scripting in Visual Studio Code enables remote code execution over the network, affecting both web and desktop IDE deployments.",
+        "reason_zh": "Visual Studio Code 中的跨站脚本漏洞可通过网络实现远程代码执行，影响 Web 和桌面 IDE 部署环境。"
+      },
+      {
+        "id": "CVE-2026-116926",
+        "reason": "XSS in Microsoft Teams allows network-based spoofing attacks, potentially tricking users into disclosing credentials or interacting with malicious payloads.",
+        "reason_en": "XSS in Microsoft Teams allows network-based spoofing attacks, potentially tricking users into disclosing credentials or interacting with malicious payloads.",
+        "reason_zh": "Microsoft Teams 中的 XSS 漏洞允许基于网络的欺骗攻击，可能诱使用户泄露凭据或与恶意载荷交互。"
+      },
+      {
+        "id": "CVE-2026-137660",
+        "reason": "Hardcoded cryptographic key in stylefeng Guns JWT implementation breaks authentication integrity, enabling unauthorized access to vulnerable web applications.",
+        "reason_en": "Hardcoded cryptographic key in stylefeng Guns JWT implementation breaks authentication integrity, enabling unauthorized access to vulnerable web applications.",
+        "reason_zh": "stylefeng Guns 的 JWT 实现中存在硬编码加密密钥，破坏了身份验证完整性，导致可未授权访问易受攻击的 Web 应用。"
+      },
+      {
+        "id": "CVE-2026-119975",
+        "reason": "Cross-site scripting in Visual Studio Code enables remote code execution through malicious web page generation during development workflows.",
+        "reason_en": "Cross-site scripting in Visual Studio Code enables remote code execution through malicious web page generation during development workflows.",
+        "reason_zh": "Visual Studio Code 中的跨站脚本漏洞可在开发工作流中通过生成恶意网页实现远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-121665",
+        "reason": "Trust boundary violation in Visual Studio Code allows unauthorized attackers to bypass security features remotely, undermining IDE integrity.",
+        "reason_en": "Trust boundary violation in Visual Studio Code allows unauthorized attackers to bypass security features remotely, undermining IDE integrity.",
+        "reason_zh": "Visual Studio Code 中的信任边界违规漏洞允许未授权攻击者远程绕过安全功能，破坏 IDE 完整性。"
+      },
+      {
+        "id": "CVE-2026-138438",
+        "reason": "RackTables installer suffers from code injection via manipulated MySQL arguments, allowing remote attackers to compromise the web application.",
+        "reason_en": "RackTables installer suffers from code injection via manipulated MySQL arguments, allowing remote attackers to compromise the web application.",
+        "reason_zh": "RackTables 安装程序存在通过篡改 MySQL 参数导致的代码注入漏洞，允许远程攻击者攻破该 Web 应用。"
+      },
+      {
+        "id": "CVE-2026-118207",
+        "reason": "Improper input validation in Exchange Server enables remote code execution. This threatens critical enterprise email infrastructure and operational continuity.",
+        "reason_en": "Improper input validation in Exchange Server enables remote code execution. This threatens critical enterprise email infrastructure and operational continuity.",
+        "reason_zh": "Exchange Server 中的输入验证不当漏洞可导致远程代码执行，威胁关键的企业电子邮件基础设施和业务连续性。"
+      },
+      {
+        "id": "CVE-2026-118150",
+        "reason": "Authorization bypass in Exchange Server allows privilege escalation over the network. It compromises server-side administrative controls and exposes internal resources.",
+        "reason_en": "Authorization bypass in Exchange Server allows privilege escalation over the network. It compromises server-side administrative controls and exposes internal resources.",
+        "reason_zh": "Exchange Server 中的授权绕过漏洞允许通过网络进行权限提升，破坏服务端管理控制并暴露内部资源。"
+      },
+      {
+        "id": "CVE-2026-111296",
+        "reason": "Server-side request forgery in SharePoint enables attackers to escalate privileges. Attackers can manipulate internal network requests to bypass security controls.",
+        "reason_en": "Server-side request forgery in SharePoint enables attackers to escalate privileges. Attackers can manipulate internal network requests to bypass security controls.",
+        "reason_zh": "SharePoint 中的服务端请求伪造漏洞可使攻击者提升权限。攻击者可操纵内部网络请求以绕过安全控制。"
+      },
+      {
+        "id": "CVE-2026-118750",
+        "reason": "Resource exhaustion in ASP.NET Core allows denial-of-service attacks. This impacts web applications hosting .NET services and degrades overall availability.",
+        "reason_en": "Resource exhaustion in ASP.NET Core allows denial-of-service attacks. This impacts web applications hosting .NET services and degrades overall availability.",
+        "reason_zh": "ASP.NET Core 中的资源耗尽漏洞可导致拒绝服务攻击，影响托管 .NET 服务的 Web 应用并降低整体可用性。"
+      },
+      {
+        "id": "CVE-2026-80095",
+        "reason": "Cross-site scripting in Microsoft Office SharePoint allows authorized attackers to elevate privileges over the network, facilitating session hijacking and data exfiltration in web portals.",
+        "reason_en": "Cross-site scripting in Microsoft Office SharePoint allows authorized attackers to elevate privileges over the network, facilitating session hijacking and data exfiltration in web portals.",
+        "reason_zh": "Microsoft Office SharePoint 中的跨站脚本漏洞允许已认证攻击者通过网络提升权限，便于在 Web 门户中进行会话劫持和数据外泄。"
+      },
+      {
+        "id": "CVE-2026-109499",
+        "reason": "Type confusion vulnerability in Microsoft Office SharePoint enables remote code execution, highlighting risks in web-based document collaboration platforms.",
+        "reason_en": "Type confusion vulnerability in Microsoft Office SharePoint enables remote code execution, highlighting risks in web-based document collaboration platforms.",
+        "reason_zh": "Microsoft Office SharePoint 中的类型混淆漏洞可导致远程代码执行，凸显了基于 Web 的文档协作平台的风险。"
+      },
+      {
+        "id": "CVE-2026-105578",
+        "reason": "Integer overflow in Microsoft JScript allows remote code execution via crafted web pages, impacting client-side script execution in browser environments.",
+        "reason_en": "Integer overflow in Microsoft JScript allows remote code execution via crafted web pages, impacting client-side script execution in browser environments.",
+        "reason_zh": "Microsoft JScript 中的整数溢出漏洞允许通过构造的网页实现远程代码执行，影响浏览器环境中的客户端脚本执行。"
+      },
+      {
+        "id": "CVE-2026-114146",
+        "reason": "Incorrect authorization in ASP.NET Core allows network-based privilege escalation, threatening backend web applications and API services relying on this framework.",
+        "reason_en": "Incorrect authorization in ASP.NET Core allows network-based privilege escalation, threatening backend web applications and API services relying on this framework.",
+        "reason_zh": "ASP.NET Core 中的授权错误漏洞允许基于网络的权限提升，威胁依赖该框架的后端 Web 应用和 API 服务。"
+      },
+      {
+        "id": "CVE-2026-114154",
+        "reason": "Uncontrolled resource consumption in ASP.NET Core enables denial-of-service attacks against web servers, disrupting availability for hosted applications.",
+        "reason_en": "Uncontrolled resource consumption in ASP.NET Core enables denial-of-service attacks against web servers, disrupting availability for hosted applications.",
+        "reason_zh": "ASP.NET Core 中的不受控资源消耗漏洞可对 Web 服务器发起拒绝服务攻击，中断托管应用的可用性。"
+      },
+      {
+        "id": "CVE-2026-109481",
+        "reason": "CSRF vulnerability in ASP.NET Core allows unauthorized privilege elevation across web applications.",
+        "reason_en": "CSRF vulnerability in ASP.NET Core allows unauthorized privilege elevation across web applications.",
+        "reason_zh": "ASP.NET Core 中的 CSRF 漏洞允许跨 Web 应用进行未授权的权限提升。"
+      },
+      {
+        "id": "CVE-2026-137469",
+        "reason": "DOM-based XSS in SiYuan Note AI chat panel enables spoofing attacks via unsanitized assistant replies.",
+        "reason_en": "DOM-based XSS in SiYuan Note AI chat panel enables spoofing attacks via unsanitized assistant replies.",
+        "reason_zh": "SiYuan Note AI 聊天面板中的基于 DOM 的 XSS 漏洞可通过未经过滤的助手回复启用欺骗攻击。"
+      },
+      {
+        "id": "CVE-2026-137409",
+        "reason": "OS command injection in node-webcam allows remote attackers to execute arbitrary system commands.",
+        "reason_en": "OS command injection in node-webcam allows remote attackers to execute arbitrary system commands.",
+        "reason_zh": "node-webcam 中的 OS 命令注入漏洞允许远程攻击者执行任意系统命令。"
+      },
+      {
+        "id": "CVE-2026-137465",
+        "reason": "Authentication bypass in Parse Server Google Play Games adapter compromises user identity verification mechanisms.",
+        "reason_en": "Authentication bypass in Parse Server Google Play Games adapter compromises user identity verification mechanisms.",
+        "reason_zh": "Parse Server Google Play Games 适配器中的身份验证绕过漏洞破坏了用户身份验证机制。"
+      },
+      {
+        "id": "CVE-2026-20963",
+        "reason": "SharePoint deserialization of untrusted data allows remote code execution over the network and is actively exploited, targeting enterprise web portals.",
+        "reason_en": "SharePoint deserialization of untrusted data allows remote code execution over the network and is actively exploited, targeting enterprise web portals.",
+        "reason_zh": "SharePoint 的不信任数据反序列化漏洞允许通过网络实现远程代码执行，且已在野被积极利用，主要针对企业 Web 门户。"
+      },
+      {
+        "id": "CVE-2026-21513",
+        "reason": "MSHTML framework protection mechanism failure enables network-based security bypass and is in CISA KEV, widely impacting legacy web rendering engines.",
+        "reason_en": "MSHTML framework protection mechanism failure enables network-based security bypass and is in CISA KEV, widely impacting legacy web rendering engines.",
+        "reason_zh": "MSHTML 框架的保护机制失效可导致基于网络的安全绕过，该漏洞已被列入 CISA KEV，广泛影响遗留 Web 渲染引擎。"
+      },
+      {
+        "id": "CVE-2026-21264",
+        "reason": "Cross-site scripting in Microsoft Account allows network-based spoofing, directly undermining user authentication and session integrity.",
+        "reason_en": "Cross-site scripting in Microsoft Account allows network-based spoofing, directly undermining user authentication and session integrity.",
+        "reason_zh": "Microsoft Account 中的跨站脚本漏洞允许基于网络的欺骗，直接破坏用户身份验证与会话完整性。"
+      },
+      {
+        "id": "CVE-2026-21256",
+        "reason": "Command injection in GitHub Copilot and Visual Studio permits unauthorized remote code execution, targeting developer environments and CI/CD pipelines.",
+        "reason_en": "Command injection in GitHub Copilot and Visual Studio permits unauthorized remote code execution, targeting developer environments and CI/CD pipelines.",
+        "reason_zh": "GitHub Copilot 和 Visual Studio 中的命令注入漏洞允许未经授权的远程代码执行，针对开发者环境和 CI/CD 流水线。"
+      },
+      {
+        "id": "CVE-2026-134173",
+        "reason": "Arbitrary file deletion flaw in WordPress File Upload plugin allows unauthenticated attackers to compromise website integrity and remove critical files.",
+        "reason_en": "Arbitrary file deletion flaw in WordPress File Upload plugin allows unauthenticated attackers to compromise website integrity and remove critical files.",
+        "reason_zh": "WordPress File Upload 插件中的任意文件删除缺陷允许未认证攻击者破坏网站完整性并删除关键文件。"
+      },
+      {
+        "id": "CVE-2026-137903",
+        "reason": "High-severity SQL injection in MY ERP enables remote attackers to extract sensitive business data and manipulate enterprise records.",
+        "reason_en": "High-severity SQL injection in MY ERP enables remote attackers to extract sensitive business data and manipulate enterprise records.",
+        "reason_zh": "MY ERP 中的高危 SQL 注入漏洞使远程攻击者能够提取敏感业务数据并篡改企业记录。"
+      },
+      {
+        "id": "CVE-2026-137523",
+        "reason": "Google SSO authentication bypass in ToolJet due to default misconfiguration grants unauthorized administrators full platform control.",
+        "reason_en": "Google SSO authentication bypass in ToolJet due to default misconfiguration grants unauthorized administrators full platform control.",
+        "reason_zh": "由于默认配置错误，ToolJet 中存在 Google SSO 身份验证绕过漏洞，授予未授权管理员完整的平台控制权。"
+      },
+      {
+        "id": "CVE-2026-126628",
+        "reason": "Missing authentication on GraphQL endpoints enables unauthorized access to critical customer data functions in Apache Unomi deployments.",
+        "reason_en": "Missing authentication on GraphQL endpoints enables unauthorized access to critical customer data functions in Apache Unomi deployments.",
+        "reason_zh": "Apache Unomi 部署中 GraphQL 端点缺少身份验证，导致未经授权访问关键客户数据功能。"
+      },
+      {
+        "id": "CVE-2026-115968",
+        "reason": "Deserialization of untrusted data in the WordPress plugin allows attackers to inject objects and execute arbitrary code on web servers.",
+        "reason_en": "Deserialization of untrusted data in the WordPress plugin allows attackers to inject objects and execute arbitrary code on web servers.",
+        "reason_zh": "WordPress 插件中对不可信数据的反序列化允许攻击者注入对象并在 Web 服务器上执行任意代码。"
+      },
+      {
+        "id": "CVE-2026-91107",
+        "reason": "Broken access control enables teachers to reset arbitrary staff passwords, severely compromising educational institution account security.",
+        "reason_en": "Broken access control enables teachers to reset arbitrary staff passwords, severely compromising educational institution account security.",
+        "reason_zh": "访问控制失效使教师能够重置任意员工密码，严重损害教育机构账户安全。"
+      },
+      {
+        "id": "CVE-2026-138651",
+        "reason": "SQL injection in the property management system allows authenticated attackers to read, modify, or delete critical reservation databases.",
+        "reason_en": "SQL injection in the property management system allows authenticated attackers to read, modify, or delete critical reservation databases.",
+        "reason_zh": "物业管理系统中的 SQL 注入漏洞允许已认证攻击者读取、修改或删除关键预订数据库。"
+      }
+    ],
+    "Databases & Middleware": [
+      {
+        "id": "CVE-2026-115422",
+        "reason": "389 Directory Server evaluates LDAP search filters without enforcing attribute access controls, allowing authorized clients to bypass intended data restrictions.",
+        "reason_en": "389 Directory Server evaluates LDAP search filters without enforcing attribute access controls, allowing authorized clients to bypass intended data restrictions.",
+        "reason_zh": "389 Directory Server 在评估 LDAP 搜索过滤器时未强制执行属性访问控制，允许已授权客户端绕过预期的数据限制。"
+      },
+      {
+        "id": "CVE-2026-108122",
+        "reason": "FreeIPA generates predictable all-zero NT hashes when hash generation is disabled, enabling remote attackers to forge authentication tokens.",
+        "reason_en": "FreeIPA generates predictable all-zero NT hashes when hash generation is disabled, enabling remote attackers to forge authentication tokens.",
+        "reason_zh": "当禁用哈希生成时，FreeIPA 会生成可预测的全零 NT 哈希，使远程攻击者能够伪造身份验证令牌。"
+      },
+      {
+        "id": "CVE-2026-107934",
+        "reason": "Lack of insignificant-space normalization in Kerberos principal matching rules allows service principals to escalate privileges to domain admin level.",
+        "reason_en": "Lack of insignificant-space normalization in Kerberos principal matching rules allows service principals to escalate privileges to domain admin level.",
+        "reason_zh": "Kerberos 主体匹配规则中缺乏不显著空格规范化处理，允许服务主体将权限提升至域管理员级别。"
+      },
+      {
+        "id": "CVE-2026-134019",
+        "reason": "Insecure deserialization triggered by NumPy bytes scalar invokes pickle.loads(), enabling remote code execution when dataset attributes are accessed.",
+        "reason_en": "Insecure deserialization triggered by NumPy bytes scalar invokes pickle.loads(), enabling remote code execution when dataset attributes are accessed.",
+        "reason_zh": "NumPy bytes 标量触发的不安全反序列化会调用 pickle.loads()，在访问数据集属性时启用远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-116681",
+        "reason": "Row-scoped shared view endpoints fail to apply row filters, inadvertently exposing restricted records to unauthorized recipients via primary key lookups.",
+        "reason_en": "Row-scoped shared view endpoints fail to apply row filters, inadvertently exposing restricted records to unauthorized recipients via primary key lookups.",
+        "reason_zh": "行作用域共享视图端点未能应用行级过滤器，通过主键查找意外向未授权接收者暴露受限记录。"
+      },
+      {
+        "id": "CVE-2026-125628",
+        "reason": "Type confusion in LDAP extended response parsing allows network attackers to manipulate unauthenticated connections and potentially escalate privileges.",
+        "reason_en": "Type confusion in LDAP extended response parsing allows network attackers to manipulate unauthenticated connections and potentially escalate privileges.",
+        "reason_zh": "LDAP 扩展响应解析中的类型混淆漏洞允许网络攻击者操纵未认证连接并可能提升权限。"
+      },
+      {
+        "id": "CVE-2026-40370",
+        "reason": "External control of file paths in Microsoft SQL Server can lead to unauthorized code execution, posing severe risks to enterprise database integrity, configuration safety, and operational continuity.",
+        "reason_en": "External control of file paths in Microsoft SQL Server can lead to unauthorized code execution, posing severe risks to enterprise database integrity, configuration safety, and operational continuity.",
+        "reason_zh": "Microsoft SQL Server 中文件路径的外部可控可导致未经授权的代码执行，对企业数据库完整性、配置安全性和运营连续性构成严重风险。"
+      },
+      {
+        "id": "CVE-2026-33120",
+        "reason": "CVSS 8.8 untrusted pointer dereference in SQL Server enables remote code execution over the network, jeopardizing critical database integrity and availability.",
+        "reason_en": "CVSS 8.8 untrusted pointer dereference in SQL Server enables remote code execution over the network, jeopardizing critical database integrity and availability.",
+        "reason_zh": "SQL Server 中 CVSS 评分为 8.8 的不可信指针解引用漏洞可通过网络实现远程代码执行，危及关键数据库的完整性和可用性。"
+      },
+      {
+        "id": "CVE-2026-41096",
+        "reason": "CVSS 9.8 heap-based buffer overflow in Windows DNS allows unauthenticated remote code execution, severely impacting fundamental network resolution services.",
+        "reason_en": "CVSS 9.8 heap-based buffer overflow in Windows DNS allows unauthenticated remote code execution, severely impacting fundamental network resolution services.",
+        "reason_zh": "Windows DNS 中 CVSS 评分为 9.8 的基于堆的缓冲区溢出漏洞允许未认证的远程代码执行，严重影响基础网络解析服务。"
+      },
+      {
+        "id": "CVE-2026-23666",
+        "reason": "CVSS 7.5 input validation flaw in the .NET Framework permits unauthenticated denial-of-service over the network, affecting a vast array of backend services and applications.",
+        "reason_en": "CVSS 7.5 input validation flaw in the .NET Framework permits unauthenticated denial-of-service over the network, affecting a vast array of backend services and applications.",
+        "reason_zh": ".NET Framework 中 CVSS 评分为 7.5 的输入验证缺陷允许通过网络进行未认证的拒绝服务攻击，影响大量后端服务和应用程序。"
+      },
+      {
+        "id": "CVE-2026-33109",
+        "reason": "Improper access control in Azure Managed Instance for Apache Cassandra allows remote code execution, jeopardizing distributed NoSQL database deployments.",
+        "reason_en": "Improper access control in Azure Managed Instance for Apache Cassandra allows remote code execution, jeopardizing distributed NoSQL database deployments.",
+        "reason_zh": "Azure Managed Instance for Apache Cassandra 中的访问控制不当允许远程代码执行，危及分布式 NoSQL 数据库部署。"
+      },
+      {
+        "id": "CVE-2026-26130",
+        "reason": "Resource exhaustion in ASP.NET Core enables network-based denial-of-service attacks, severely impacting web application performance and availability.",
+        "reason_en": "Resource exhaustion in ASP.NET Core enables network-based denial-of-service attacks, severely impacting web application performance and availability.",
+        "reason_zh": "ASP.NET Core 中的资源耗尽漏洞可引发基于网络的拒绝服务攻击，严重影响 Web 应用程序的性能和可用性。"
+      },
+      {
+        "id": "CVE-2026-26106",
+        "reason": "Input validation flaws in Microsoft SharePoint allow remote code execution over the network, threatening enterprise content management and collaboration systems.",
+        "reason_en": "Input validation flaws in Microsoft SharePoint allow remote code execution over the network, threatening enterprise content management and collaboration systems.",
+        "reason_zh": "Microsoft SharePoint 中的输入验证缺陷允许通过网络实现远程代码执行，威胁企业内容管理和协作系统。"
+      },
+      {
+        "id": "CVE-2026-26116",
+        "reason": "SQL injection in Microsoft SQL Server allows authenticated users to escalate privileges and execute arbitrary commands against the database engine.",
+        "reason_en": "SQL injection in Microsoft SQL Server allows authenticated users to escalate privileges and execute arbitrary commands against the database engine.",
+        "reason_zh": "Microsoft SQL Server 中的 SQL 注入漏洞允许已认证用户提升权限并对数据库引擎执行任意命令。"
+      },
+      {
+        "id": "CVE-2026-116945",
+        "reason": "A heap-based buffer overflow in Microsoft SQL Server allows unauthenticated remote code execution, posing an immediate threat to database availability and confidentiality.",
+        "reason_en": "A heap-based buffer overflow in Microsoft SQL Server allows unauthenticated remote code execution, posing an immediate threat to database availability and confidentiality.",
+        "reason_zh": "Microsoft SQL Server 中的基于堆的缓冲区溢出漏洞允许未认证的远程代码执行，对数据库的可用性和机密性构成直接威胁。"
+      },
+      {
+        "id": "CVE-2026-118106",
+        "reason": "Another SQL Server heap overflow enables remote code execution, highlighting systemic memory safety issues in widely deployed database engines.",
+        "reason_en": "Another SQL Server heap overflow enables remote code execution, highlighting systemic memory safety issues in widely deployed database engines.",
+        "reason_zh": "另一处 SQL Server 堆溢出漏洞可实现远程代码执行，凸显了广泛部署的数据库引擎中存在的系统性内存安全问题。"
+      },
+      {
+        "id": "CVE-2026-139877",
+        "reason": "Flawed backslash escaping in the mysql2 Node.js driver leads to SQL injection when NO_BACKSLASH_ESCAPES mode is active, affecting modern web stacks.",
+        "reason_en": "Flawed backslash escaping in the mysql2 Node.js driver leads to SQL injection when NO_BACKSLASH_ESCAPES mode is active, affecting modern web stacks.",
+        "reason_zh": "mysql2 Node.js 驱动程序的转义反斜杠缺陷在启用 NO_BACKSLASH_ESCAPES 模式时会导致 SQL 注入，影响现代 Web 技术栈。"
+      },
+      {
+        "id": "CVE-2026-137684",
+        "reason": "Argument manipulation in DB-GPT's SQL editor API allows unauthorized database queries, exposing sensitive analytics and AI-generated data pipelines.",
+        "reason_en": "Argument manipulation in DB-GPT's SQL editor API allows unauthorized database queries, exposing sensitive analytics and AI-generated data pipelines.",
+        "reason_zh": "DB-GPT 的 SQL 编辑器 API 中的参数操纵允许未经授权查询数据库，暴露敏感分析数据和 AI 生成的数据管道。"
+      },
+      {
+        "id": "CVE-2026-65817",
+        "reason": "OS command injection in Azure Managed Instance for Apache Cassandra allows remote code execution, threatening database integrity and cluster availability.",
+        "reason_en": "OS command injection in Azure Managed Instance for Apache Cassandra allows remote code execution, threatening database integrity and cluster availability.",
+        "reason_zh": "Azure Managed Instance for Apache Cassandra 中的操作系统命令注入漏洞允许远程代码执行，威胁数据库完整性和集群可用性。"
+      },
+      {
+        "id": "CVE-2026-119961",
+        "reason": "Race condition in Windows Internet Information Services (IIS) enables remote code execution, impacting widely deployed web hosting and application middleware.",
+        "reason_en": "Race condition in Windows Internet Information Services (IIS) enables remote code execution, impacting widely deployed web hosting and application middleware.",
+        "reason_zh": "Windows Internet Information Services (IIS) 中的竞争条件漏洞可实现远程代码执行，影响广泛部署的 Web 托管和应用中间件。"
+      },
+      {
+        "id": "CVE-2026-123390",
+        "reason": "Deserialization of untrusted data in Microsoft Office SharePoint allows remote attackers to execute arbitrary code over the network.",
+        "reason_en": "Deserialization of untrusted data in Microsoft Office SharePoint allows remote attackers to execute arbitrary code over the network.",
+        "reason_zh": "Microsoft Office SharePoint 中对不可信数据的反序列化允许远程攻击者通过网络执行任意代码。"
+      },
+      {
+        "id": "CVE-2026-123391",
+        "reason": "Incorrect authorization in SharePoint permits network-based privilege escalation, exposing sensitive enterprise content management systems.",
+        "reason_en": "Incorrect authorization in SharePoint permits network-based privilege escalation, exposing sensitive enterprise content management systems.",
+        "reason_zh": "SharePoint 中的授权错误允许基于网络的权限提升，暴露敏感的企业内容管理系统。"
+      },
+      {
+        "id": "CVE-2026-84010",
+        "reason": "Exposed dangerous function in SQL Server permits authorized attackers to elevate privileges. It risks direct database compromise and unauthorized data access.",
+        "reason_en": "Exposed dangerous function in SQL Server permits authorized attackers to elevate privileges. It risks direct database compromise and unauthorized data access.",
+        "reason_zh": "SQL Server 中暴露的危险函数允许已授权攻击者提升权限。该漏洞可能导致数据库直接被攻破及未授权的数据访问。"
+      },
+      {
+        "id": "CVE-2026-118747",
+        "reason": "Inefficient algorithmic complexity in the .NET runtime enables network-based denial-of-service. This affects backend middleware stability and requires performance tuning.",
+        "reason_en": "Inefficient algorithmic complexity in the .NET runtime enables network-based denial-of-service. This affects backend middleware stability and requires performance tuning.",
+        "reason_zh": ".NET 运行时中的算法复杂度低效可导致基于网络的拒绝服务攻击。这会影响后端中间件的稳定性，需进行性能调优。"
+      },
+      {
+        "id": "CVE-2026-88222",
+        "reason": "Heap-based buffer overflow in the WDAC OLE DB provider for SQL allows unauthorized remote code execution, compromising database connectivity layers and middleware integrations.",
+        "reason_en": "Heap-based buffer overflow in the WDAC OLE DB provider for SQL allows unauthorized remote code execution, compromising database connectivity layers and middleware integrations.",
+        "reason_zh": "SQL 的 WDAC OLE DB 提供程序中存在基于堆的缓冲区溢出漏洞，允许未授权的远程代码执行，从而破坏数据库连接层和中间件集成。"
+      },
+      {
+        "id": "CVE-2026-70003",
+        "reason": "Cryptographic signature verification failure in the JDBC Driver for SQL Server enables unauthorized security feature bypass, risking data integrity and secure database connections.",
+        "reason_en": "Cryptographic signature verification failure in the JDBC Driver for SQL Server enables unauthorized security feature bypass, risking data integrity and secure database connections.",
+        "reason_zh": "SQL Server JDBC 驱动程序中的加密签名验证失败漏洞可导致未授权的安全功能绕过，危及数据完整性和安全的数据库连接。"
+      },
+      {
+        "id": "CVE-2026-88111",
+        "reason": "Heap-based buffer overflow in SQL Server permits network-based code execution by authorized users, threatening core database engine stability and data confidentiality.",
+        "reason_en": "Heap-based buffer overflow in SQL Server permits network-based code execution by authorized users, threatening core database engine stability and data confidentiality.",
+        "reason_zh": "SQL Server 中的基于堆的缓冲区溢出漏洞允许授权用户通过网络执行代码，威胁核心数据库引擎的稳定性和数据机密性。"
+      },
+      {
+        "id": "CVE-2026-67375",
+        "reason": "SQL Server stack-based buffer overflow enables remote privilege escalation, directly threatening database integrity, confidentiality, and service availability.",
+        "reason_en": "SQL Server stack-based buffer overflow enables remote privilege escalation, directly threatening database integrity, confidentiality, and service availability.",
+        "reason_zh": "SQL Server 中的基于栈的缓冲区溢出漏洞可实现远程权限提升，直接威胁数据库的完整性、机密性和服务可用性。"
+      },
+      {
+        "id": "CVE-2026-67374",
+        "reason": "SQL Server heap overflow allows remote code execution, creating critical risks for database-driven applications and backend services.",
+        "reason_en": "SQL Server heap overflow allows remote code execution, creating critical risks for database-driven applications and backend services.",
+        "reason_zh": "SQL Server 堆溢出漏洞允许远程代码执行，为数据库驱动型应用和后端服务带来严重风险。"
+      },
+      {
+        "id": "CVE-2026-67632",
+        "reason": "SQL Server heap overflow (8.8) allows authenticated remote code execution, threatening enterprise data repositories and application backends.",
+        "reason_en": "SQL Server heap overflow (8.8) allows authenticated remote code execution, threatening enterprise data repositories and application backends.",
+        "reason_zh": "SQL Server 堆溢出漏洞（8.8）允许已认证的远程代码执行，威胁企业数据存储库及应用后端。"
+      },
+      {
+        "id": "CVE-2026-67637",
+        "reason": "Another critical SQL Server heap overflow (8.8) enabling remote code execution, requiring immediate patching to prevent unauthorized data exfiltration.",
+        "reason_en": "Another critical SQL Server heap overflow (8.8) enabling remote code execution, requiring immediate patching to prevent unauthorized data exfiltration.",
+        "reason_zh": "另一处关键的 SQL Server 堆溢出漏洞（8.8）可启用远程代码执行，需立即修补以防止未授权的数据外泄。"
+      },
+      {
+        "id": "CVE-2026-67387",
+        "reason": "SQL Server untrusted pointer dereference (8.8) facilitates remote privilege escalation, effectively bypassing database security boundaries and access controls.",
+        "reason_en": "SQL Server untrusted pointer dereference (8.8) facilitates remote privilege escalation, effectively bypassing database security boundaries and access controls.",
+        "reason_zh": "SQL Server 不受信任指针解引用漏洞（8.8）可促成远程权限提升，有效绕过数据库安全边界和访问控制。"
+      },
+      {
+        "id": "CVE-2026-67391",
+        "reason": "Heap-based buffer overflow in SQL Server enables network-based code execution against critical database services.",
+        "reason_en": "Heap-based buffer overflow in SQL Server enables network-based code execution against critical database services.",
+        "reason_zh": "SQL Server 中的基于堆的缓冲区溢出漏洞可对关键数据库服务实现基于网络的代码执行。"
+      },
+      {
+        "id": "CVE-2026-94511",
+        "reason": "Heap overflow in SQL Server allows network code execution with elevated privileges, risking full database compromise.",
+        "reason_en": "Heap overflow in SQL Server allows network code execution with elevated privileges, risking full database compromise.",
+        "reason_zh": "SQL Server 堆溢出漏洞允许以高权限执行网络代码，可能导致整个数据库被攻破。"
+      },
+      {
+        "id": "CVE-2026-22591",
+        "reason": "SQL filtering implementation flaw in eprosima Fast DDS permits unauthenticated remote code execution in DDS messaging domains.",
+        "reason_en": "SQL filtering implementation flaw in eprosima Fast DDS permits unauthenticated remote code execution in DDS messaging domains.",
+        "reason_zh": "eprosima Fast DDS 中 SQL 过滤实现缺陷允许在 DDS 消息域中进行未认证的远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-21524",
+        "reason": "Azure Data Explorer exposure of sensitive information allows network-based data leakage, directly impacting analytical database workloads.",
+        "reason_en": "Azure Data Explorer exposure of sensitive information allows network-based data leakage, directly impacting analytical database workloads.",
+        "reason_zh": "Azure Data Explorer 敏感信息泄露漏洞允许基于网络的数据外泄，直接影响分析型数据库工作负载。"
+      },
+      {
+        "id": "CVE-2026-21218",
+        "reason": ".NET improper handling of missing special elements enables network spoofing, affecting enterprise application frameworks and message serialization.",
+        "reason_en": ".NET improper handling of missing special elements enables network spoofing, affecting enterprise application frameworks and message serialization.",
+        "reason_zh": ".NET 对缺失特殊元素的处理不当可导致网络欺骗，影响企业应用框架和消息序列化。"
+      },
+      {
+        "id": "CVE-2026-20803",
+        "reason": "Missing authentication in SQL Server allows network-based privilege escalation, potentially granting attackers elevated database access.",
+        "reason_en": "Missing authentication in SQL Server allows network-based privilege escalation, potentially granting attackers elevated database access.",
+        "reason_zh": "SQL Server 中缺失身份验证机制允许基于网络的权限提升，可能使攻击者获得高权限数据库访问能力。"
+      },
+      {
+        "id": "CVE-2026-138429",
+        "reason": "Remote API authentication failure in pgweb exposes raw database query interfaces to unauthorized external users.",
+        "reason_en": "Remote API authentication failure in pgweb exposes raw database query interfaces to unauthorized external users.",
+        "reason_zh": "pgweb 远程 API 身份验证失败漏洞将原始数据库查询接口暴露给未授权的外部用户。"
+      },
+      {
+        "id": "CVE-2026-127054",
+        "reason": "XML external entity injection in the REST parser allows authenticated users to resolve external entities and exfiltrate sensitive internal data.",
+        "reason_en": "XML external entity injection in the REST parser allows authenticated users to resolve external entities and exfiltrate sensitive internal data.",
+        "reason_zh": "REST 解析器中的 XML 外部实体注入漏洞允许已认证用户解析外部实体并外泄敏感内部数据。"
+      }
+    ],
+    "Other": [
+      {
+        "id": "CVE-2026-16493",
+        "reason": "Ansible constructs git clone commands without proper option separators, allowing crafted URLs to inject malicious arguments during collection installation.",
+        "reason_en": "Ansible constructs git clone commands without proper option separators, allowing crafted URLs to inject malicious arguments during collection installation.",
+        "reason_zh": "Ansible 在构造 git clone 命令时未使用正确的选项分隔符，导致在安装集合期间可通过构造的 URL 注入恶意参数。"
+      },
+      {
+        "id": "CVE-2026-105929",
+        "reason": "Path traversal vulnerability in ansible-galaxy role installation permits writing files outside the designated roles directory, potentially overwriting critical scripts.",
+        "reason_en": "Path traversal vulnerability in ansible-galaxy role installation permits writing files outside the designated roles directory, potentially overwriting critical scripts.",
+        "reason_zh": "ansible-galaxy 角色安装过程中的路径遍历漏洞允许在指定角色目录之外写入文件，可能覆盖关键脚本。"
+      },
+      {
+        "id": "CVE-2026-136437",
+        "reason": "Insecure deserialization in DeepSpeed's checkpoint parsing allows remote code execution when processing untrusted model state files.",
+        "reason_en": "Insecure deserialization in DeepSpeed's checkpoint parsing allows remote code execution when processing untrusted model state files.",
+        "reason_zh": "DeepSpeed 检查点解析中的不安全反序列化漏洞在处理不受信任的模型状态文件时可导致远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-137090",
+        "reason": "OS command injection in the Git clone utility allows command execution via crafted repository URLs containing shell metacharacters passed to sh -c.",
+        "reason_en": "OS command injection in the Git clone utility allows command execution via crafted repository URLs containing shell metacharacters passed to sh -c.",
+        "reason_zh": "Git clone 工具中的操作系统命令注入漏洞允许通过包含 shell 元字符的构造仓库 URL 执行命令，这些元字符将被传递至 sh -c。"
+      },
+      {
+        "id": "CVE-2026-139989",
+        "reason": "Template injection in Hugging Face model configuration allows remote code execution by manipulating tokenizer chat templates that reach the evaluation engine.",
+        "reason_en": "Template injection in Hugging Face model configuration allows remote code execution by manipulating tokenizer chat templates that reach the evaluation engine.",
+        "reason_zh": "Hugging Face 模型配置中的模板注入漏洞允许通过操纵到达评估引擎的分词器聊天模板来执行远程代码。"
+      },
+      {
+        "id": "CVE-2026-137180",
+        "reason": "Raw parameter injection before script execution allows attackers to run arbitrary system commands via saved scripts in the IT management platform.",
+        "reason_en": "Raw parameter injection before script execution allows attackers to run arbitrary system commands via saved scripts in the IT management platform.",
+        "reason_zh": "脚本执行前的原始参数注入漏洞允许攻击者通过 IT 管理平台中保存的脚本运行任意系统命令。"
+      },
+      {
+        "id": "CVE-2026-138055",
+        "reason": "Hard-coded cryptographic keys in the Cloud-CV EvalAI JWT authentication component undermine secure session management and expose user data to interception, forgery, or account takeover.",
+        "reason_en": "Hard-coded cryptographic keys in the Cloud-CV EvalAI JWT authentication component undermine secure session management and expose user data to interception, forgery, or account takeover.",
+        "reason_zh": "Cloud-CV EvalAI JWT 认证组件中的硬编码加密密钥破坏了安全的会话管理，并使用户数据面临被拦截、伪造或账户接管的风险。"
+      },
+      {
+        "id": "CVE-2026-26133",
+        "reason": "AI-specific command injection in M365 Copilot enables network-based information disclosure, highlighting emerging exploitation vectors in generative AI integrations.",
+        "reason_en": "AI-specific command injection in M365 Copilot enables network-based information disclosure, highlighting emerging exploitation vectors in generative AI integrations.",
+        "reason_zh": "M365 Copilot 中针对 AI 的命令注入漏洞可实现基于网络的信息泄露，凸显了生成式 AI 集成中新兴的攻击向量。"
+      },
+      {
+        "id": "CVE-2026-23654",
+        "reason": "Dependency on a vulnerable third-party repository in zero-shot-scfoundation allows remote code execution, underscoring critical supply chain risks in open-source AI models.",
+        "reason_en": "Dependency on a vulnerable third-party repository in zero-shot-scfoundation allows remote code execution, underscoring critical supply chain risks in open-source AI models.",
+        "reason_zh": "zero-shot-scfoundation 依赖存在漏洞的第三方仓库可导致远程代码执行，凸显了开源 AI 模型中严峻的供应链风险。"
+      },
+      {
+        "id": "CVE-2026-32178",
+        "reason": "Input validation flaws in .NET enable network-based spoofing attacks, potentially misleading users and breaking trust mechanisms in modern applications.",
+        "reason_en": "Input validation flaws in .NET enable network-based spoofing attacks, potentially misleading users and breaking trust mechanisms in modern applications.",
+        "reason_zh": ".NET 中的输入验证缺陷可导致基于网络的欺骗攻击，可能误导用户并破坏现代应用中的信任机制。"
+      },
+      {
+        "id": "CVE-2026-138382",
+        "reason": "Use-after-free and double-free vulnerabilities in the ASSIMP 3D model import library can trigger crashes or code execution when processing malicious assets.",
+        "reason_en": "Use-after-free and double-free vulnerabilities in the ASSIMP 3D model import library can trigger crashes or code execution when processing malicious assets.",
+        "reason_zh": "ASSIMP 3D 模型导入库中的释放后使用（UAF）和双重释放漏洞在处理恶意资源时可能触发崩溃或代码执行。"
+      },
+      {
+        "id": "CVE-2026-137959",
+        "reason": "n8n fails to validate workflow trigger credentials, allowing authenticated members to hijack other users' secrets and automate malicious actions.",
+        "reason_en": "n8n fails to validate workflow trigger credentials, allowing authenticated members to hijack other users' secrets and automate malicious actions.",
+        "reason_zh": "n8n 未能验证工作流触发凭据，允许已认证成员劫持其他用户的密钥并自动化恶意操作。"
+      },
+      {
+        "id": "CVE-2026-137997",
+        "reason": "Insecure deserialization in HCIPy executes arbitrary Python code via crafted pickle files, exploiting trust assumptions in scientific data workflows.",
+        "reason_en": "Insecure deserialization in HCIPy executes arbitrary Python code via crafted pickle files, exploiting trust assumptions in scientific data workflows.",
+        "reason_zh": "HCIPy 中的不安全反序列化漏洞可通过构造的 pickle 文件执行任意 Python 代码，利用了科学数据工作流中的信任假设。"
+      },
+      {
+        "id": "CVE-2026-137992",
+        "reason": "HyperSpy's reliance on automatic pickle loading enables remote code execution through manipulated model files, affecting research and imaging pipelines.",
+        "reason_en": "HyperSpy's reliance on automatic pickle loading enables remote code execution through manipulated model files, affecting research and imaging pipelines.",
+        "reason_zh": "HyperSpy 依赖自动加载 pickle 文件，攻击者可通过篡改模型文件实现远程代码执行，影响研究与图像处理流水线。"
+      },
+      {
+        "id": "CVE-2026-138028",
+        "reason": "Argument injection in Extelligence-ai's MCP server stems from insufficient rsync option filtering, allowing LLM-driven prompt attacks to execute host commands.",
+        "reason_en": "Argument injection in Extelligence-ai's MCP server stems from insufficient rsync option filtering, allowing LLM-driven prompt attacks to execute host commands.",
+        "reason_zh": "Extelligence-ai 的 MCP 服务器存在参数注入漏洞，源于对 rsync 选项过滤不足，使得基于大语言模型的提示词攻击可执行主机命令。"
+      },
+      {
+        "id": "CVE-2026-124187",
+        "reason": "Use-after-free in Microsoft Office OneNote allows unauthorized network-based code execution, targeting a widely used document creation tool.",
+        "reason_en": "Use-after-free in Microsoft Office OneNote allows unauthorized network-based code execution, targeting a widely used document creation tool.",
+        "reason_zh": "Microsoft Office OneNote 存在释放后使用漏洞，可导致未授权的网络远程代码执行，该漏洞针对一款广泛使用的文档创建工具。"
+      },
+      {
+        "id": "CVE-2026-123384",
+        "reason": "Heap-based buffer overflow in Microsoft Office Outlook enables remote code execution via malicious email attachments or links.",
+        "reason_en": "Heap-based buffer overflow in Microsoft Office Outlook enables remote code execution via malicious email attachments or links.",
+        "reason_zh": "Microsoft Office Outlook 存在基于堆的缓冲区溢出漏洞，可通过恶意邮件附件或链接实现远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-122194",
+        "reason": "Null pointer dereference in Microsoft Defender allows network-based code execution, potentially disabling or exploiting endpoint protection agents.",
+        "reason_en": "Null pointer dereference in Microsoft Defender allows network-based code execution, potentially disabling or exploiting endpoint protection agents.",
+        "reason_zh": "Microsoft Defender 存在空指针解引用漏洞，可导致网络远程代码执行，可能禁用或利用终端保护代理程序。"
+      },
+      {
+        "id": "CVE-2026-119985",
+        "reason": "Incorrect authorization in Visual Studio Code enables remote code execution, affecting developer environments and CI/CD pipelines.",
+        "reason_en": "Incorrect authorization in Visual Studio Code enables remote code execution, affecting developer environments and CI/CD pipelines.",
+        "reason_zh": "Visual Studio Code 存在权限验证错误漏洞，可导致远程代码执行，影响开发者环境及 CI/CD 流水线。"
+      },
+      {
+        "id": "CVE-2026-114151",
+        "reason": "Deserialization of untrusted data in Visual Studio allows unauthenticated remote code execution, exposing developer workstations and CI/CD pipelines to immediate compromise.",
+        "reason_en": "Deserialization of untrusted data in Visual Studio allows unauthenticated remote code execution, exposing developer workstations and CI/CD pipelines to immediate compromise.",
+        "reason_zh": "Visual Studio 中存在对不受信任数据的反序列化漏洞，可导致未认证的远程代码执行，使开发者工作站和 CI/CD 流水线面临立即被攻陷的风险。"
+      },
+      {
+        "id": "CVE-2026-113759",
+        "reason": "Microsoft Word use-after-free enables local code execution, significantly increasing phishing and malware delivery risks for end-user productivity suites.",
+        "reason_en": "Microsoft Word use-after-free enables local code execution, significantly increasing phishing and malware delivery risks for end-user productivity suites.",
+        "reason_zh": "Microsoft Word 存在释放后使用漏洞，可导致本地代码执行，显著增加了最终用户办公套件面临的钓鱼与恶意软件投递风险。"
+      },
+      {
+        "id": "CVE-2026-96016",
+        "reason": "LSASS heap overflow allows local privilege escalation, directly targeting Windows credential protection mechanisms and elevating domain compromise risk.",
+        "reason_en": "LSASS heap overflow allows local privilege escalation, directly targeting Windows credential protection mechanisms and elevating domain compromise risk.",
+        "reason_zh": "LSASS 堆溢出漏洞可导致本地权限提升，直接针对 Windows 凭据保护机制，增加域环境被攻陷的风险。"
+      },
+      {
+        "id": "CVE-2026-133842",
+        "reason": "Permission canonicalization failure in Flatpak system-helper risks sandbox escape during application runtime installations.",
+        "reason_en": "Permission canonicalization failure in Flatpak system-helper risks sandbox escape during application runtime installations.",
+        "reason_zh": "Flatpak system-helper 存在权限规范化失败漏洞，在应用程序运行时安装期间可能导致沙箱逃逸。"
+      },
+      {
+        "id": "CVE-2026-138341",
+        "reason": "Insecure SMBv1 default in KDE Smb4K mount helper exposes systems to legacy protocol attacks and downgrade exploits.",
+        "reason_en": "Insecure SMBv1 default in KDE Smb4K mount helper exposes systems to legacy protocol attacks and downgrade exploits.",
+        "reason_zh": "KDE Smb4K 挂载助手默认启用不安全的 SMBv1 协议，使系统暴露于遗留协议攻击及降级利用风险之下。"
+      },
+      {
+        "id": "CVE-2026-21537",
+        "reason": "Code injection in Microsoft Defender for Linux allows adjacent network code execution, undermining endpoint detection and response capabilities.",
+        "reason_en": "Code injection in Microsoft Defender for Linux allows adjacent network code execution, undermining endpoint detection and response capabilities.",
+        "reason_zh": "Microsoft Defender for Linux 存在代码注入漏洞，可导致相邻网络远程代码执行，削弱端点检测与响应能力。"
+      },
+      {
+        "id": "CVE-2026-21520",
+        "reason": "Copilot Studio exposes sensitive information to unauthenticated attackers over the network, risking AI-assisted application data privacy.",
+        "reason_en": "Copilot Studio exposes sensitive information to unauthenticated attackers over the network, risking AI-assisted application data privacy.",
+        "reason_zh": "Copilot Studio 通过网络向未认证的攻击者暴露敏感信息，危及 AI 辅助应用的数据隐私。"
+      },
+      {
+        "id": "CVE-2026-21535",
+        "reason": "Microsoft Teams improper access control enables network-based information disclosure, impacting secure collaboration and messaging platforms.",
+        "reason_en": "Microsoft Teams improper access control enables network-based information disclosure, impacting secure collaboration and messaging platforms.",
+        "reason_zh": "Microsoft Teams 存在访问控制不当漏洞，可导致网络远程信息泄露，影响安全协作与消息传递平台。"
+      },
+      {
+        "id": "CVE-2026-99679",
+        "reason": "Linux kernel xfs pNFS layout commit flaw risks data corruption and integrity violations in distributed storage environments.",
+        "reason_en": "Linux kernel xfs pNFS layout commit flaw risks data corruption and integrity violations in distributed storage environments.",
+        "reason_zh": "Linux 内核 xfs pNFS 布局提交缺陷可能导致分布式存储环境中的数据损坏与完整性违规。"
+      },
+      {
+        "id": "CVE-2026-119068",
+        "reason": "Memory exhaustion in Routinator via excessive rsync diagnostic output crashes DNSSEC validation tools, disrupting secure DNS resolution.",
+        "reason_en": "Memory exhaustion in Routinator via excessive rsync diagnostic output crashes DNSSEC validation tools, disrupting secure DNS resolution.",
+        "reason_zh": "Routinator 因过多的 rsync 诊断输出导致内存耗尽，致使 DNSSEC 验证工具崩溃，破坏安全 DNS 解析。"
+      },
+      {
+        "id": "CVE-2026-138345",
+        "reason": "Overly permissive folder permissions in Y Soft SAFEQ Cloud PC Client grant unintended local user access to sensitive application data.",
+        "reason_en": "Overly permissive folder permissions in Y Soft SAFEQ Cloud PC Client grant unintended local user access to sensitive application data.",
+        "reason_zh": "Y Soft SAFEQ Cloud PC Client 文件夹权限过于宽松，导致非预期的本地用户可访问敏感应用数据。"
+      }
+    ]
+  },
+  "summary": "Today's vulnerability landscape is defined by pervasive remote code execution and command injection flaws affecting desktop operating systems, cloud environments, and network infrastructure, with Microsoft ecosystems suffering extensive critical weaknesses including actively exploited components in Windows networking and Exchange Server. Significant risks persist in industrial control and IoT sectors where unauthenticated attackers can compromise device integrity, particularly through command injection vulnerabilities in consumer routers from vendors like D-Link, while emerging AI frameworks and development tools expose new attack surfaces via insecure deserialization and prompt injection techniques. Additionally, the day's findings reveal widespread authentication bypasses and privilege escalation paths within database middleware and web applications, highlighting urgent threats to enterprise identity management, container orchestration, and data processing pipelines.",
+  "summary_en": "Today's vulnerability landscape is defined by pervasive remote code execution and command injection flaws affecting desktop operating systems, cloud environments, and network infrastructure, with Microsoft ecosystems suffering extensive critical weaknesses including actively exploited components in Windows networking and Exchange Server. Significant risks persist in industrial control and IoT sectors where unauthenticated attackers can compromise device integrity, particularly through command injection vulnerabilities in consumer routers from vendors like D-Link, while emerging AI frameworks and development tools expose new attack surfaces via insecure deserialization and prompt injection techniques. Additionally, the day's findings reveal widespread authentication bypasses and privilege escalation paths within database middleware and web applications, highlighting urgent threats to enterprise identity management, container orchestration, and data processing pipelines.",
+  "summary_zh": "今日漏洞态势以普遍存在的远程代码执行和命令注入缺陷为特征，波及桌面操作系统、云环境与网络基础设施；Microsoft 生态系统遭受大量关键弱点影响，包括 Windows 网络组件和 Exchange Server 中正在被主动利用的模块。工业控制与物联网领域仍存在重大风险，未认证攻击者可借此破坏设备完整性，尤其是通过 D-Link 等厂商的消费级路由器中的命令注入漏洞；同时，新兴 AI 框架与开发工具因不安全反序列化与提示词注入技术暴露出新的攻击面。此外，今日披露的发现揭示了数据库中间件与 Web 应用中广泛的身份验证绕过与权限提升路径，凸显了对企业身份管理、容器编排及数据处理流水线的紧迫威胁。"
+}
