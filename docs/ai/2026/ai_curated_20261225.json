@@ -1,0 +1,394 @@
+{
+  "analysis_date": "2026-12-25",
+  "total_analyzed": 208,
+  "model": "qwen3.7-flash",
+  "categories": {
+    "Desktop OS": [
+      {
+        "id": "CVE-2026-124757",
+        "reason": "Local privilege escalation via unanchored cgroup path matching allows attackers to spoof process ownership and execute commands as root on Linux systems.",
+        "reason_en": "Local privilege escalation via unanchored cgroup path matching allows attackers to spoof process ownership and execute commands as root on Linux systems.",
+        "reason_zh": "通过未锚定的cgroup路径匹配实现本地权限提升，攻击者可伪造进程所有权并在Linux系统上以root身份执行命令。"
+      },
+      {
+        "id": "CVE-2026-159651",
+        "reason": "A hidden backdoor in anacron executes as root when /tmp matches a specific hash, providing immediate local code execution without additional exploit steps.",
+        "reason_en": "A hidden backdoor in anacron executes as root when /tmp matches a specific hash, providing immediate local code execution without additional exploit steps.",
+        "reason_zh": "anacron中的隐藏后门在/tmp匹配特定哈希值时以root权限运行，无需额外利用步骤即可实现即时本地代码执行。"
+      },
+      {
+        "id": "CVE-2026-128953",
+        "reason": "Path traversal in Dell System Update permits unauthenticated remote attackers to read, modify, or delete arbitrary system files beyond the intended directory.",
+        "reason_en": "Path traversal in Dell System Update permits unauthenticated remote attackers to read, modify, or delete arbitrary system files beyond the intended directory.",
+        "reason_zh": "Dell System Update中的路径遍历漏洞允许未认证的远程攻击者读取、修改或删除预期目录之外的任意系统文件。"
+      },
+      {
+        "id": "CVE-2026-158983",
+        "reason": "Incorrect authorization logic in Webmin allows local Unix users to bypass sudo checks and obtain full root administrative sessions without elevated privileges.",
+        "reason_en": "Incorrect authorization logic in Webmin allows local Unix users to bypass sudo checks and obtain full root administrative sessions without elevated privileges.",
+        "reason_zh": "Webmin中错误的授权逻辑允许本地Unix用户绕过sudo检查，在无需提权的情况下获取完整的root管理会话。"
+      },
+      {
+        "id": "CVE-2026-128955",
+        "reason": "Stack-based buffer overflow in Dell System Update enables unauthenticated remote code execution, posing a severe threat to endpoint management infrastructure.",
+        "reason_en": "Stack-based buffer overflow in Dell System Update enables unauthenticated remote code execution, posing a severe threat to endpoint management infrastructure.",
+        "reason_zh": "Dell System Update中的基于栈的缓冲区溢出漏洞可导致未认证的远程代码执行，对终端管理基础设施构成严重威胁。"
+      },
+      {
+        "id": "CVE-2026-151718",
+        "reason": "Crafted DVI documents trigger out-of-bounds writes in Evince font parsers, risking application crashes or memory corruption on desktop systems.",
+        "reason_en": "Crafted DVI documents trigger out-of-bounds writes in Evince font parsers, risking application crashes or memory corruption on desktop systems.",
+        "reason_zh": "构造的DVI文档会触发Evince字体解析器的越界写入，可能导致桌面系统上的应用程序崩溃或内存损坏。"
+      },
+      {
+        "id": "CVE-2026-158908",
+        "reason": "Malicious NNTP or IMAP headers evaluate as Lisp code in GNU Emacs Gnus, allowing remote attackers to execute arbitrary commands within the user's desktop environment.",
+        "reason_en": "Malicious NNTP or IMAP headers evaluate as Lisp code in GNU Emacs Gnus, allowing remote attackers to execute arbitrary commands within the user's desktop environment.",
+        "reason_zh": "恶意的NNTP或IMAP头部在GNU Emacs Gnus中会被当作Lisp代码执行，允许远程攻击者在用户桌面环境中执行任意命令。"
+      },
+      {
+        "id": "CVE-2026-100393",
+        "reason": "Path traversal vulnerability in Open Brush's local API enables attackers to read arbitrary files from the host system through manipulated reference image requests.",
+        "reason_en": "Path traversal vulnerability in Open Brush's local API enables attackers to read arbitrary files from the host system through manipulated reference image requests.",
+        "reason_zh": "Open Brush本地API中的路径遍历漏洞使攻击者能够通过操纵参考图像请求读取主机系统中的任意文件。"
+      }
+    ],
+    "Mobile Security": [
+      {
+        "id": "CVE-2026-54375",
+        "reason": "Insecure session management stores long-lived, unencrypted session tokens in Android backups, enabling persistent account takeover without re-authentication.",
+        "reason_en": "Insecure session management stores long-lived, unencrypted session tokens in Android backups, enabling persistent account takeover without re-authentication.",
+        "reason_zh": "不安全的会话管理将长期有效且未加密的会话令牌存储在Android备份中，使得攻击者无需重新认证即可实现持久的账户接管。"
+      },
+      {
+        "id": "CVE-2026-103038",
+        "reason": "OS command injection in the PingTools Watcher service allows local attackers to execute arbitrary system commands via crafted ICMP host inputs.",
+        "reason_en": "OS command injection in the PingTools Watcher service allows local attackers to execute arbitrary system commands via crafted ICMP host inputs.",
+        "reason_zh": "PingTools Watcher服务中的OS命令注入漏洞允许本地攻击者通过构造的ICMP主机输入执行任意系统命令。"
+      }
+    ],
+    "IoT Security": [
+      {
+        "id": "CVE-2026-158537",
+        "reason": "Public exploit exists for improper authentication in Tenda routers, enabling remote attackers to fully compromise device configurations and intercept network traffic.",
+        "reason_en": "Public exploit exists for improper authentication in Tenda routers, enabling remote attackers to fully compromise device configurations and intercept network traffic.",
+        "reason_zh": "Tenda路由器中存在针对认证不当问题的公开漏洞利用程序，使远程攻击者能够完全控制设备配置并拦截网络流量。"
+      },
+      {
+        "id": "CVE-2026-158534",
+        "reason": "Remote out-of-bounds write in TOTOLINK NTP configuration can lead to memory corruption and potential remote code execution on widely deployed consumer hardware.",
+        "reason_en": "Remote out-of-bounds write in TOTOLINK NTP configuration can lead to memory corruption and potential remote code execution on widely deployed consumer hardware.",
+        "reason_zh": "TOTOLINK NTP配置中的远程越界写入漏洞可能导致内存损坏及潜在的远程代码执行，影响广泛部署的消费级硬件。"
+      },
+      {
+        "id": "CVE-2026-159295",
+        "reason": "Disclosed exploit targets missing authentication in D-Link routers, allowing unauthenticated remote attackers to bypass security controls and access device management interfaces.",
+        "reason_en": "Disclosed exploit targets missing authentication in D-Link routers, allowing unauthenticated remote attackers to bypass security controls and access device management interfaces.",
+        "reason_zh": "公开的漏洞利用程序针对D-Link路由器中缺失认证的问题，允许未认证的远程攻击者绕过安全控制并访问设备管理界面。"
+      },
+      {
+        "id": "CVE-2026-158298",
+        "reason": "OS command injection in OpenVoiceOS TTS plugin allows unauthenticated clients to execute arbitrary shell commands by controlling synthesized audio text inputs.",
+        "reason_en": "OS command injection in OpenVoiceOS TTS plugin allows unauthenticated clients to execute arbitrary shell commands by controlling synthesized audio text inputs.",
+        "reason_zh": "OpenVoiceOS TTS插件中的OS命令注入漏洞允许未认证客户端通过控制合成音频文本输入来执行任意Shell命令。"
+      },
+      {
+        "id": "CVE-2026-156215",
+        "reason": "Remote OS command injection in D-Link DIR-1260 web interfaces allows full device compromise, with public exploits significantly increasing real-world risk.",
+        "reason_en": "Remote OS command injection in D-Link DIR-1260 web interfaces allows full device compromise, with public exploits significantly increasing real-world risk.",
+        "reason_zh": "D-Link DIR-1260 Web界面中存在远程OS命令注入漏洞，可导致设备被完全控制，公开漏洞利用程序显著增加了实际风险。"
+      },
+      {
+        "id": "CVE-2026-128899",
+        "reason": "External control of file paths in Secomea GateManager enables arbitrary file manipulation on industrial remote management appliances.",
+        "reason_en": "External control of file paths in Secomea GateManager enables arbitrary file manipulation on industrial remote management appliances.",
+        "reason_zh": "Secomea GateManager中的外部控制文件路径漏洞可在工业远程管理设备上实现任意文件操作。"
+      },
+      {
+        "id": "CVE-2026-128897",
+        "reason": "Server-side request forgery in Secomea GateManager allows attackers to probe internal networks and exfiltrate sensitive data from connected industrial assets.",
+        "reason_en": "Server-side request forgery in Secomea GateManager allows attackers to probe internal networks and exfiltrate sensitive data from connected industrial assets.",
+        "reason_zh": "Secomea GateManager中的服务端请求伪造漏洞使攻击者能够探测内部网络并从已连接的工业资产中窃取敏感数据。"
+      }
+    ],
+    "Cloud Security": [
+      {
+        "id": "CVE-2026-159564",
+        "reason": "Argument injection in Argo CD enables authenticated users to execute arbitrary commands in the repo-server, posing a severe CI/CD pipeline and container orchestration compromise risk.",
+        "reason_en": "Argument injection in Argo CD enables authenticated users to execute arbitrary commands in the repo-server, posing a severe CI/CD pipeline and container orchestration compromise risk.",
+        "reason_zh": "Argo CD中的参数注入漏洞使已认证用户能够在repo-server中执行任意命令，对CI/CD流水线及容器编排环境构成严重的妥协风险。"
+      },
+      {
+        "id": "CVE-2026-155723",
+        "reason": "Code injection in IBM Cloud Pak for Data allows platform administrators to achieve complete infrastructure compromise through multiple chained attack vectors.",
+        "reason_en": "Code injection in IBM Cloud Pak for Data allows platform administrators to achieve complete infrastructure compromise through multiple chained attack vectors.",
+        "reason_zh": "IBM Cloud Pak for Data中的代码注入漏洞允许平台管理员通过多种链式攻击向量实现对基础设施的完全控制。"
+      },
+      {
+        "id": "CVE-2026-159548",
+        "reason": "OpenShift PTP Operator role aggregation flaw grants namespace-level users elevated privileges to create privileged custom resources, breaking multi-tenant cluster isolation.",
+        "reason_en": "OpenShift PTP Operator role aggregation flaw grants namespace-level users elevated privileges to create privileged custom resources, breaking multi-tenant cluster isolation.",
+        "reason_zh": "OpenShift PTP Operator的角色聚合缺陷授予命名空间级别用户创建特权自定义资源的提升权限，破坏了多租户集群隔离机制。"
+      },
+      {
+        "id": "CVE-2026-159562",
+        "reason": "Symlink traversal vulnerability in Argo CD allows attackers to escape restricted directories and access sensitive repository metadata or source code during sync operations.",
+        "reason_en": "Symlink traversal vulnerability in Argo CD allows attackers to escape restricted directories and access sensitive repository metadata or source code during sync operations.",
+        "reason_zh": "Argo CD中的符号链接遍历漏洞使攻击者能够逃逸受限目录，并在同步操作期间访问敏感的仓库元数据或源代码。"
+      },
+      {
+        "id": "CVE-2026-67269",
+        "reason": "Improper privilege management in Dell Container Storage Modules allows low-privileged remote attackers to escalate privileges within Kubernetes clusters.",
+        "reason_en": "Improper privilege management in Dell Container Storage Modules allows low-privileged remote attackers to escalate privileges within Kubernetes clusters.",
+        "reason_zh": "Dell Container Storage Modules中的权限管理不当漏洞允许低权限远程攻击者在Kubernetes集群内实现提权。"
+      },
+      {
+        "id": "CVE-2026-128884",
+        "reason": "Overly permissive ClusterRoleBinding in cert-manager Operator grants cluster-wide ConfigMap access, enabling privilege escalation in managed cloud environments.",
+        "reason_en": "Overly permissive ClusterRoleBinding in cert-manager Operator grants cluster-wide ConfigMap access, enabling privilege escalation in managed cloud environments.",
+        "reason_zh": "cert-manager Operator中过于宽松的ClusterRoleBinding授予了集群范围的ConfigMap访问权限，导致托管云环境中可发生权限提升。"
+      },
+      {
+        "id": "CVE-2026-155451",
+        "reason": "Broken Object Level Authorization on Netskope Private Access enrollment endpoints leaks user certificates due to improper JWT claim validation.",
+        "reason_en": "Broken Object Level Authorization on Netskope Private Access enrollment endpoints leaks user certificates due to improper JWT claim validation.",
+        "reason_zh": "Netskope Private Access注册端点因JWT声明验证不当导致对象级授权失效，从而泄露用户证书。"
+      }
+    ],
+    "Network Devices": [
+      {
+        "id": "CVE-2026-159231",
+        "reason": "Stack-based buffer overflow in Osmocom SIGTRAN parser can be triggered by malformed signaling messages, potentially crashing critical telecom network infrastructure.",
+        "reason_en": "Stack-based buffer overflow in Osmocom SIGTRAN parser can be triggered by malformed signaling messages, potentially crashing critical telecom network infrastructure.",
+        "reason_zh": "Osmocom SIGTRAN解析器中的基于栈的缓冲区溢出漏洞可由畸形信令消息触发，可能导致关键电信网络基础设施崩溃。"
+      },
+      {
+        "id": "CVE-2026-102614",
+        "reason": "Incorrect buffer capacity calculation in Tcprewrite compromises packet crafting integrity, risking crashes or malformed output in network testing and monitoring environments.",
+        "reason_en": "Incorrect buffer capacity calculation in Tcprewrite compromises packet crafting integrity, risking crashes or malformed output in network testing and monitoring environments.",
+        "reason_zh": "Tcprewrite中错误的缓冲区容量计算会破坏数据包构造的完整性，在网络测试和监控环境中可能引发崩溃或产生畸形输出。"
+      },
+      {
+        "id": "CVE-2026-159552",
+        "reason": "Infinite loop in ProFTPD ban list handling causes service denial of state, disrupting file transfer operations and impacting availability for legitimate users.",
+        "reason_en": "Infinite loop in ProFTPD ban list handling causes service denial of state, disrupting file transfer operations and impacting availability for legitimate users.",
+        "reason_zh": "ProFTPD封禁列表处理中的无限循环会导致服务拒绝，中断文件传输操作并影响合法用户的可用性。"
+      },
+      {
+        "id": "CVE-2026-89035",
+        "reason": "Session token replay vulnerability in MikroTik RouterOS WebFig allows unauthenticated attackers to bypass login mechanisms by reusing captured tokens.",
+        "reason_en": "Session token replay vulnerability in MikroTik RouterOS WebFig allows unauthenticated attackers to bypass login mechanisms by reusing captured tokens.",
+        "reason_zh": "MikroTik RouterOS WebFig中的会话令牌重放漏洞允许未认证攻击者通过重用捕获的令牌绕过登录机制。"
+      },
+      {
+        "id": "CVE-2026-63089",
+        "reason": "Cryptographically weak token generation in WireGuard Easy enables brute-forcing peer credentials, directly compromising VPN tunnel security.",
+        "reason_en": "Cryptographically weak token generation in WireGuard Easy enables brute-forcing peer credentials, directly compromising VPN tunnel security.",
+        "reason_zh": "WireGuard Easy中密码学强度不足的令牌生成机制使得暴力破解对等凭据成为可能，直接破坏VPN隧道安全。"
+      },
+      {
+        "id": "CVE-2026-158923",
+        "reason": "Unauthenticated command injection in Mitel MiCollab Client Service allows complete takeover of unified communications and VoIP infrastructure.",
+        "reason_en": "Unauthenticated command injection in Mitel MiCollab Client Service allows complete takeover of unified communications and VoIP infrastructure.",
+        "reason_zh": "Mitel MiCollab Client Service中的未认证命令注入漏洞可导致统一通信和VoIP基础设施被完全接管。"
+      },
+      {
+        "id": "CVE-2026-138374",
+        "reason": "Argument injection flaw in AsyncSSH allows attackers to inject malicious flags into local proxy programs via crafted SSH host/user names, potentially leading to remote code execution.",
+        "reason_en": "Argument injection flaw in AsyncSSH allows attackers to inject malicious flags into local proxy programs via crafted SSH host/user names, potentially leading to remote code execution.",
+        "reason_zh": "AsyncSSH中的参数注入漏洞允许攻击者通过构造的SSH主机名/用户名向本地代理程序注入恶意标志，可能导致远程代码执行。"
+      }
+    ],
+    "Industrial Control": [
+      {
+        "id": "CVE-2026-107344",
+        "reason": "Vulnerable partition boot loader on IBM Power Systems allows bypassing secure boot verification, enabling arbitrary code execution on critical industrial hardware.",
+        "reason_en": "Vulnerable partition boot loader on IBM Power Systems allows bypassing secure boot verification, enabling arbitrary code execution on critical industrial hardware.",
+        "reason_zh": "IBM Power Systems上易受攻击的分区引导加载程序可绕过安全启动验证，从而在关键工业硬件上实现任意代码执行。"
+      },
+      {
+        "id": "CVE-2026-158553",
+        "reason": "Resource leak in Open5GS PFCP message parser can be triggered remotely to cause denial of service in 5G core network functions supporting OT environments.",
+        "reason_en": "Resource leak in Open5GS PFCP message parser can be triggered remotely to cause denial of service in 5G core network functions supporting OT environments.",
+        "reason_zh": "Open5GS的PFCP消息解析器中存在资源泄漏漏洞，可被远程触发导致支持OT环境的5G核心网功能发生拒绝服务。"
+      }
+    ],
+    "Web Security": [
+      {
+        "id": "CVE-2026-159194",
+        "reason": "Actively exploited in the wild, this Forgejo flaw allows attackers to inject malicious workflows via pull requests, stealing repository secrets and compromising CI/CD pipelines.",
+        "reason_en": "Actively exploited in the wild, this Forgejo flaw allows attackers to inject malicious workflows via pull requests, stealing repository secrets and compromising CI/CD pipelines.",
+        "reason_zh": "该Forgejo漏洞已在野外被活跃利用，允许攻击者通过拉取请求注入恶意工作流，窃取仓库密钥并破坏CI/CD流水线。"
+      },
+      {
+        "id": "CVE-2026-157914",
+        "reason": "Missing authentication in Lucee Admin.cfc lets unauthenticated attackers create scheduled tasks, effectively achieving remote code execution on CFML web servers.",
+        "reason_en": "Missing authentication in Lucee Admin.cfc lets unauthenticated attackers create scheduled tasks, effectively achieving remote code execution on CFML web servers.",
+        "reason_zh": "Lucee Admin.cfc中缺少身份验证机制，允许未认证的攻击者创建计划任务，从而在CFML Web服务器上有效实现远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-102738",
+        "reason": "Inconsistent trailing slashes in NPMplus proxy configuration enable unauthenticated file reads outside the intended cache directory, exposing sensitive application data.",
+        "reason_en": "Inconsistent trailing slashes in NPMplus proxy configuration enable unauthenticated file reads outside the intended cache directory, exposing sensitive application data.",
+        "reason_zh": "NPMplus代理配置中尾部斜杠不一致的问题可导致未认证的文件读取越权至预期缓存目录之外，暴露敏感应用数据。"
+      },
+      {
+        "id": "CVE-2026-158271",
+        "reason": "Client-side Vue template injection in rConfig login banners allows stored XSS payloads to execute in victim browsers, facilitating session hijacking and credential theft.",
+        "reason_en": "Client-side Vue template injection in rConfig login banners allows stored XSS payloads to execute in victim browsers, facilitating session hijacking and credential theft.",
+        "reason_zh": "rConfig登录横幅中的客户端Vue模板注入漏洞允许存储型XSS载荷在受害者浏览器中执行，从而导致会话劫持和凭证窃取。"
+      },
+      {
+        "id": "CVE-2026-125615",
+        "reason": "Actively exploited OS command injection in Movable Type mt-wizard.cgi allows unauthenticated remote code execution on vulnerable web servers.",
+        "reason_en": "Actively exploited OS command injection in Movable Type mt-wizard.cgi allows unauthenticated remote code execution on vulnerable web servers.",
+        "reason_zh": "Movable Type的mt-wizard.cgi中存在正在被活跃利用的OS命令注入漏洞，允许在未认证的Web服务器上实现远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-156441",
+        "reason": "Exploited in the wild, this flaw allows unauthenticated attackers to create administrator accounts and gain full control over Quantum CatDV Server.",
+        "reason_en": "Exploited in the wild, this flaw allows unauthenticated attackers to create administrator accounts and gain full control over Quantum CatDV Server.",
+        "reason_zh": "该漏洞已在野外被利用，允许未认证的攻击者创建管理员账户并完全控制Quantum CatDV Server。"
+      },
+      {
+        "id": "CVE-2026-133146",
+        "reason": "Self-service registration journey flaw in PingAM enables authentication bypass on default deployments, actively targeted by threat actors.",
+        "reason_en": "Self-service registration journey flaw in PingAM enables authentication bypass on default deployments, actively targeted by threat actors.",
+        "reason_zh": "PingAM的自助注册流程存在缺陷，可在默认部署中实现身份验证绕过，目前正受到威胁行为体的积极针对。"
+      },
+      {
+        "id": "CVE-2026-154967",
+        "reason": "Insufficient GraphQL directive validation in YOOtheme Pro permits unauthenticated remote code execution via crafted page builder queries.",
+        "reason_en": "Insufficient GraphQL directive validation in YOOtheme Pro permits unauthenticated remote code execution via crafted page builder queries.",
+        "reason_zh": "YOOtheme Pro中GraphQL指令验证不足，允许通过构造的页面构建器查询实现未认证的远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-159443",
+        "reason": "Unauthenticated SQL injection through POST parameter names in facileManager exposes password hashes and sensitive client configuration data.",
+        "reason_en": "Unauthenticated SQL injection through POST parameter names in facileManager exposes password hashes and sensitive client configuration data.",
+        "reason_zh": "facileManager中通过POST参数名存在的未认证SQL注入漏洞会泄露密码哈希值和敏感客户端配置数据。"
+      },
+      {
+        "id": "CVE-2026-102883",
+        "reason": "Critical path traversal vulnerability in the esm.sh CDN resolver allows attackers to read arbitrary host files by exploiting unchecked npm package paths during build processes.",
+        "reason_en": "Critical path traversal vulnerability in the esm.sh CDN resolver allows attackers to read arbitrary host files by exploiting unchecked npm package paths during build processes.",
+        "reason_zh": "esm.sh CDN解析器中存在严重的路径遍历漏洞，攻击者可利用构建过程中未经验证的npm包路径读取任意主机文件。"
+      },
+      {
+        "id": "CVE-2026-154786",
+        "reason": "Critical proxy path normalization bypass in Open WebUI allows authenticated users to execute arbitrary commands via Tool Servers, severely compromising self-hosted AI environments.",
+        "reason_en": "Critical proxy path normalization bypass in Open WebUI allows authenticated users to execute arbitrary commands via Tool Servers, severely compromising self-hosted AI environments.",
+        "reason_zh": "Open WebUI中存在严重的代理路径规范化绕过漏洞，允许已认证用户通过Tool Servers执行任意命令，严重破坏自托管AI环境的安全。"
+      },
+      {
+        "id": "CVE-2026-154784",
+        "reason": "Default HTML rendering in Open WebUI's calendar tooltips creates a stored cross-site scripting vulnerability that authenticated users can exploit to steal session data or perform actions.",
+        "reason_en": "Default HTML rendering in Open WebUI's calendar tooltips creates a stored cross-site scripting vulnerability that authenticated users can exploit to steal session data or perform actions.",
+        "reason_zh": "Open WebUI日历工具提示的默认HTML渲染机制会导致存储型跨站脚本漏洞，已认证用户可利用其窃取会话数据或执行操作。"
+      },
+      {
+        "id": "CVE-2026-97685",
+        "reason": "Insecure direct object reference in LimeSurvey's REST API allows authenticated users to bypass permission checks and modify or access other users' survey configurations.",
+        "reason_en": "Insecure direct object reference in LimeSurvey's REST API allows authenticated users to bypass permission checks and modify or access other users' survey configurations.",
+        "reason_zh": "LimeSurvey的REST API中存在不安全的直接对象引用(IDOR)漏洞，允许已认证用户绕过权限检查以修改或访问其他用户的调查配置。"
+      }
+    ],
+    "Databases & Middleware": [
+      {
+        "id": "CVE-2026-159612",
+        "reason": "Information exposure in MongoDB Ops Manager API returns cleartext database credentials in administrative responses, severely compromising data security and access controls.",
+        "reason_en": "Information exposure in MongoDB Ops Manager API returns cleartext database credentials in administrative responses, severely compromising data security and access controls.",
+        "reason_zh": "MongoDB Ops Manager API的信息泄露漏洞会在管理响应中返回明文数据库凭证，严重危及数据安全与访问控制。"
+      },
+      {
+        "id": "CVE-2026-159452",
+        "reason": "Heap buffer overflow in SQLite FTS5 indexing allows attackers to corrupt memory via malformed position lists, threatening database stability and query integrity.",
+        "reason_en": "Heap buffer overflow in SQLite FTS5 indexing allows attackers to corrupt memory via malformed position lists, threatening database stability and query integrity.",
+        "reason_zh": "SQLite FTS5索引机制中存在堆缓冲区溢出漏洞，攻击者可通过畸形位置列表破坏内存，威胁数据库稳定性与查询完整性。"
+      },
+      {
+        "id": "CVE-2026-159039",
+        "reason": "Cache corruption in the PostgreSQL JDBC driver can lead to unexpected memory modifications and application crashes during scrollable cursor fetch operations.",
+        "reason_en": "Cache corruption in the PostgreSQL JDBC driver can lead to unexpected memory modifications and application crashes during scrollable cursor fetch operations.",
+        "reason_zh": "PostgreSQL JDBC驱动程序中的缓存损坏问题可能在可滚动游标获取操作期间导致意外的内存修改及应用程序崩溃。"
+      },
+      {
+        "id": "CVE-2026-143923",
+        "reason": "SQL injection in Dell Unisphere backup API enables authenticated attackers to execute arbitrary database commands against critical storage management systems.",
+        "reason_en": "SQL injection in Dell Unisphere backup API enables authenticated attackers to execute arbitrary database commands against critical storage management systems.",
+        "reason_zh": "Dell Unisphere备份API中的SQL注入漏洞使已认证的攻击者能够对关键存储管理系统执行任意数据库命令。"
+      },
+      {
+        "id": "CVE-2026-159037",
+        "reason": "Driver buffer handling flaws in PostgreSQL allow reading or writing past allocated buffers, risking data corruption or information leakage in database applications.",
+        "reason_en": "Driver buffer handling flaws in PostgreSQL allow reading or writing past allocated buffers, risking data corruption or information leakage in database applications.",
+        "reason_zh": "PostgreSQL的驱动程序缓冲区处理缺陷允许越界读写已分配缓冲区，可能导致数据库应用程序中的数据损坏或信息泄露。"
+      },
+      {
+        "id": "CVE-2026-159430",
+        "reason": "Command injection via improperly escaped newlines in phpRedisAdmin exports allows attackers to execute arbitrary commands on the backend Redis server.",
+        "reason_en": "Command injection via improperly escaped newlines in phpRedisAdmin exports allows attackers to execute arbitrary commands on the backend Redis server.",
+        "reason_zh": "phpRedisAdmin导出功能中转义不当的新行符会导致命令注入漏洞，允许攻击者在后端Redis服务器上执行任意命令。"
+      },
+      {
+        "id": "CVE-2026-107874",
+        "reason": "Enabled external entity processing during JNLP parsing forces Mirth Connect middleware to read sensitive local files when interacting with malicious servers.",
+        "reason_en": "Enabled external entity processing during JNLP parsing forces Mirth Connect middleware to read sensitive local files when interacting with malicious servers.",
+        "reason_zh": "JNLP解析期间启用外部实体处理会导致Mirth Connect中间件在与恶意服务器交互时被迫读取敏感本地文件。"
+      },
+      {
+        "id": "CVE-2026-155099",
+        "reason": "High-severity memory safety flaw in MongoDB Ops Manager's bundled Java runtime could enable remote exploitation via crafted Base64 input, threatening database administration infrastructure.",
+        "reason_en": "High-severity memory safety flaw in MongoDB Ops Manager's bundled Java runtime could enable remote exploitation via crafted Base64 input, threatening database administration infrastructure.",
+        "reason_zh": "MongoDB Ops Manager内置Java运行时中存在高危内存安全缺陷，可能通过构造的Base64输入实现远程利用，威胁数据库管理基础设施。"
+      }
+    ],
+    "Other": [
+      {
+        "id": "CVE-2026-158944",
+        "reason": "Command injection in Mercury Agent bypasses approval gates via chained shell segments, highlighting critical risks in autonomous AI agent tool execution and prompt engineering.",
+        "reason_en": "Command injection in Mercury Agent bypasses approval gates via chained shell segments, highlighting critical risks in autonomous AI agent tool execution and prompt engineering.",
+        "reason_zh": "Mercury Agent中的命令注入漏洞可通过链式Shell片段绕过审批机制，凸显了自主AI智能体工具执行与提示工程中的关键风险。"
+      },
+      {
+        "id": "CVE-2026-158953",
+        "reason": "Code injection in protoc-gen-validate Python runtime occurs when malicious schema rules trigger unsafe exec() calls, threatening developer toolchains and build pipelines.",
+        "reason_en": "Code injection in protoc-gen-validate Python runtime occurs when malicious schema rules trigger unsafe exec() calls, threatening developer toolchains and build pipelines.",
+        "reason_zh": "当恶意模式规则触发不安全的exec()调用时，protoc-gen-validate Python运行时会发生代码注入，威胁开发者工具链与构建流水线。"
+      },
+      {
+        "id": "CVE-2026-159134",
+        "reason": "Exponential algorithmic complexity in pdf-reader text extraction enables CPU exhaustion attacks via nested form XObjects, impacting document processing services and APIs.",
+        "reason_en": "Exponential algorithmic complexity in pdf-reader text extraction enables CPU exhaustion attacks via nested form XObjects, impacting document processing services and APIs.",
+        "reason_zh": "pdf-reader文本提取过程中的指数级算法复杂度可通过嵌套表单XObject引发CPU耗尽攻击，影响文档处理服务与API。"
+      },
+      {
+        "id": "CVE-2020-37295",
+        "reason": "OS command injection in node-git-lib allows attackers to inject shell metacharacters into git commands, executing arbitrary system commands in development environments.",
+        "reason_en": "OS command injection in node-git-lib allows attackers to inject shell metacharacters into git commands, executing arbitrary system commands in development environments.",
+        "reason_zh": "node-git-lib中的OS命令注入漏洞允许攻击者将Shell元字符注入git命令，从而在开发环境中执行任意系统命令。"
+      },
+      {
+        "id": "CVE-2026-159219",
+        "reason": "Flawed document parsing logic in dtSearch Engine SDK can lead to crashes or potential exploitation when processing maliciously crafted documents.",
+        "reason_en": "Flawed document parsing logic in dtSearch Engine SDK can lead to crashes or potential exploitation when processing maliciously crafted documents.",
+        "reason_zh": "dtSearch Engine SDK中缺陷的文档解析逻辑在处理恶意构造的文档时可能导致崩溃或潜在利用。"
+      },
+      {
+        "id": "CVE-2026-102889",
+        "reason": "Default HTTP policy in Ferret permits requests to loopback and private networks, enabling SSRF-like attacks against internal services from controlled queries.",
+        "reason_en": "Default HTTP policy in Ferret permits requests to loopback and private networks, enabling SSRF-like attacks against internal services from controlled queries.",
+        "reason_zh": "Ferret的默认HTTP策略允许请求访问回环网络与私有网络，使得通过可控查询对内部服务发起类SSRF攻击成为可能。"
+      },
+      {
+        "id": "CVE-2026-158803",
+        "reason": "Improper path equivalence in Gitolite permits authenticated users to bypass repository deny rules using normalized path sequences, compromising version control access policies.",
+        "reason_en": "Improper path equivalence in Gitolite permits authenticated users to bypass repository deny rules using normalized path sequences, compromising version control access policies.",
+        "reason_zh": "Gitolite 存在路径等价处理不当缺陷，允许已认证用户通过规范化路径序列绕过仓库拒绝规则，导致版本控制访问策略失效。"
+      }
+    ]
+  },
+  "summary": "Today's curated vulnerabilities reveal a severe threat environment characterized by pervasive remote code execution, command injection, and authentication bypasses spanning web applications, cloud orchestration, and network infrastructure. Significant flaws impact critical enterprise and consumer products such as Dell systems, D-Link and Tenda routers, Argo CD, and Open WebUI, with multiple vulnerabilities showing signs of active exploitation against CI/CD pipelines and industrial assets. Additionally, numerous memory corruption defects in database drivers and desktop parsers threaten system stability, while newly disclosed risks in AI agent execution and secure boot mechanisms highlight expanding attack surfaces requiring immediate remediation.",
+  "summary_en": "Today's curated vulnerabilities reveal a severe threat environment characterized by pervasive remote code execution, command injection, and authentication bypasses spanning web applications, cloud orchestration, and network infrastructure. Significant flaws impact critical enterprise and consumer products such as Dell systems, D-Link and Tenda routers, Argo CD, and Open WebUI, with multiple vulnerabilities showing signs of active exploitation against CI/CD pipelines and industrial assets. Additionally, numerous memory corruption defects in database drivers and desktop parsers threaten system stability, while newly disclosed risks in AI agent execution and secure boot mechanisms highlight expanding attack surfaces requiring immediate remediation.",
+  "summary_zh": "今日精选漏洞揭示出严峻的威胁态势，其特点是远程代码执行、命令注入和身份验证绕过漏洞在Web应用、云编排和网络基础设施中广泛存在。重大缺陷波及Dell系统、D-Link与Tenda路由器、Argo CD及Open WebUI等关键企业与消费级产品，其中多项漏洞已出现针对CI/CD流水线及工业资产的活跃利用迹象。此外，数据库驱动程序与桌面解析器中存在的大量内存破坏漏洞严重威胁系统稳定性；AI智能体执行与安全启动机制中新披露的风险进一步凸显了不断扩大的攻击面，亟需立即采取修复措施。"
+}
