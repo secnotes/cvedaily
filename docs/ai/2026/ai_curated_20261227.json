@@ -1,0 +1,219 @@
+{
+  "analysis_date": "2026-12-27",
+  "total_analyzed": 146,
+  "model": "qwen3.7-flash",
+  "categories": {
+    "Desktop OS": [
+      {
+        "id": "CVE-2026-159651",
+        "reason": "A pre-installed local backdoor executes as root when temporary files match a specific hash, silently compromising Linux desktop and server environments.",
+        "reason_en": "A pre-installed local backdoor executes as root when temporary files match a specific hash, silently compromising Linux desktop and server environments.",
+        "reason_zh": "预置的本地后门在临时文件匹配特定哈希值时以root权限执行，悄无声息地破坏Linux桌面和服务器环境。"
+      },
+      {
+        "id": "CVE-2026-160204",
+        "reason": "DLL hijacking via an unauthenticated named pipe enables low-privileged users to escalate to administrator rights on Windows workstations.",
+        "reason_en": "DLL hijacking via an unauthenticated named pipe enables low-privileged users to escalate to administrator rights on Windows workstations.",
+        "reason_zh": "通过未认证的命名管道进行DLL劫持，使低权限用户能够在Windows工作站上提权至管理员权限。"
+      },
+      {
+        "id": "CVE-2026-100226",
+        "reason": "Local command execution as SYSTEM via unprotected IPC in Input Leap provides a straightforward path for privilege escalation on Windows workstations.",
+        "reason_en": "Local command execution as SYSTEM via unprotected IPC in Input Leap provides a straightforward path for privilege escalation on Windows workstations.",
+        "reason_zh": "在Input Leap中，通过未受保护的IPC实现SYSTEM级别的本地命令执行，为Windows工作站上的权限提升提供了直接途径。"
+      },
+      {
+        "id": "CVE-2026-137739",
+        "reason": "DHCP client component flaw allows local privilege escalation to SYSTEM, affecting legacy VMS TCP/IP stacks and expanding attack surfaces on older Windows systems.",
+        "reason_en": "DHCP client component flaw allows local privilege escalation to SYSTEM, affecting legacy VMS TCP/IP stacks and expanding attack surfaces on older Windows systems.",
+        "reason_zh": "DHCP客户端组件缺陷允许本地权限提升至SYSTEM级别，影响遗留VMS TCP/IP协议栈，并扩大旧版Windows系统的攻击面。"
+      }
+    ],
+    "Mobile Security": [],
+    "IoT Security": [
+      {
+        "id": "CVE-2026-160415",
+        "reason": "Unauthenticated OS command injection through Socket.IO handlers enables attackers to execute shell commands on embedded media players, potentially compromising device firmware or network configurations.",
+        "reason_en": "Unauthenticated OS command injection through Socket.IO handlers enables attackers to execute shell commands on embedded media players, potentially compromising device firmware or network configurations.",
+        "reason_zh": "通过Socket.IO处理程序进行的未认证OS命令注入，使攻击者能够在嵌入式媒体播放器上执行Shell命令，可能导致设备固件或网络配置被攻破。"
+      },
+      {
+        "id": "CVE-2026-160127",
+        "reason": "Missing authorization in video surveillance software allows non-admins to mint persistent API keys, enabling long-term unauthorized control of camera systems.",
+        "reason_en": "Missing authorization in video surveillance software allows non-admins to mint persistent API keys, enabling long-term unauthorized control of camera systems.",
+        "reason_zh": "视频监控软件中缺失授权检查，允许非管理员用户生成持久化API密钥，从而实现长期未经授权控制摄像头系统。"
+      },
+      {
+        "id": "CVE-2026-152000",
+        "reason": "Bypass of trust-anchor verification in Veraison allows malicious devices to present untrusted evidence, undermining supply chain attestation integrity.",
+        "reason_en": "Bypass of trust-anchor verification in Veraison allows malicious devices to present untrusted evidence, undermining supply chain attestation integrity.",
+        "reason_zh": "Veraison中信任锚验证绕过漏洞，使恶意设备能够提交不受信任的证据，破坏供应链证明的完整性。"
+      }
+    ],
+    "Cloud Security": [
+      {
+        "id": "CVE-2026-71197",
+        "reason": "DNS rebinding bypasses host deny lists in OpenStack Glance, allowing authenticated users to fetch cloud metadata and credentials from restricted internal endpoints.",
+        "reason_en": "DNS rebinding bypasses host deny lists in OpenStack Glance, allowing authenticated users to fetch cloud metadata and credentials from restricted internal endpoints.",
+        "reason_zh": "DNS重绑定绕过OpenStack Glance中的主机拒绝列表，允许已认证用户从受限的内部端点获取云元数据和凭据。"
+      },
+      {
+        "id": "CVE-2026-159640",
+        "reason": "OS command injection and path traversal in container deployment patches allow service creators to execute arbitrary commands with elevated privileges on the host system.",
+        "reason_en": "OS command injection and path traversal in container deployment patches allow service creators to execute arbitrary commands with elevated privileges on the host system.",
+        "reason_zh": "容器部署补丁中的OS命令注入与路径遍历漏洞，允许服务创建者在宿主机上以高权限执行任意命令。"
+      },
+      {
+        "id": "CVE-2026-131919",
+        "reason": "Authenticated command injection in OpenStack Networking-Generic-Switch enables attackers to run arbitrary switch commands, disrupting network operations.",
+        "reason_en": "Authenticated command injection in OpenStack Networking-Generic-Switch enables attackers to run arbitrary switch commands, disrupting network operations.",
+        "reason_zh": "OpenStack Networking-Generic-Switch中的已认证命令注入漏洞，使攻击者能够运行任意交换机命令，从而破坏网络运营。"
+      },
+      {
+        "id": "CVE-2026-160085",
+        "reason": "Authorization flaw in Portainer allows non-admin users to recreate restricted containers, bypassing Docker resource controls and escalating privileges.",
+        "reason_en": "Authorization flaw in Portainer allows non-admin users to recreate restricted containers, bypassing Docker resource controls and escalating privileges.",
+        "reason_zh": "Portainer中的授权缺陷允许非管理员用户重建受限容器，绕过Docker资源控制并提升权限。"
+      }
+    ],
+    "Network Devices": [
+      {
+        "id": "CVE-2026-78120",
+        "reason": "Out-of-bounds write in sample converters can crash HAProxy instances or lead to memory corruption, disrupting critical network load balancing and traffic routing.",
+        "reason_en": "Out-of-bounds write in sample converters can crash HAProxy instances or lead to memory corruption, disrupting critical network load balancing and traffic routing.",
+        "reason_zh": "采样转换器中的越界写入可导致HAProxy实例崩溃或引发内存损坏，从而破坏关键的网络负载均衡与流量路由。"
+      },
+      {
+        "id": "CVE-2026-160420",
+        "reason": "Integer underflow in stream setup allows unauthenticated attackers to corrupt memory buffers in software-defined radio networks, causing denial of service or potential code execution.",
+        "reason_en": "Integer underflow in stream setup allows unauthenticated attackers to corrupt memory buffers in software-defined radio networks, causing denial of service or potential code execution.",
+        "reason_zh": "流设置中的整数下溢漏洞使未认证攻击者能够破坏软件定义无线电网络中的内存缓冲区，导致拒绝服务或潜在代码执行。"
+      },
+      {
+        "id": "CVE-2026-146900",
+        "reason": "Remote unauthenticated heap overflow in Solace brokers enables full broker compromise or denial of service, impacting critical enterprise messaging infrastructure.",
+        "reason_en": "Remote unauthenticated heap overflow in Solace brokers enables full broker compromise or denial of service, impacting critical enterprise messaging infrastructure.",
+        "reason_zh": "Solace消息代理中的远程未认证堆溢出漏洞可导致代理完全沦陷或拒绝服务，影响关键的企业消息中间件基础设施。"
+      },
+      {
+        "id": "CVE-2026-159152",
+        "reason": "Unauthenticated access to SSH private keys via default credentials poses an immediate risk for lateral movement and infrastructure takeover.",
+        "reason_en": "Unauthenticated access to SSH private keys via default credentials poses an immediate risk for lateral movement and infrastructure takeover.",
+        "reason_zh": "通过默认凭据未认证访问SSH私钥，对横向移动和基础设施接管构成直接风险。"
+      }
+    ],
+    "Industrial Control": [
+      {
+        "id": "CVE-2026-160222",
+        "reason": "Eval injection in data export endpoints permits unauthenticated remote code execution on IoT data gateways, directly threatening operational technology environments.",
+        "reason_en": "Eval injection in data export endpoints permits unauthenticated remote code execution on IoT data gateways, directly threatening operational technology environments.",
+        "reason_zh": "数据导出端点中的Eval注入漏洞允许在未认证的情况下在IoT数据网关上执行远程代码，直接威胁操作技术环境。"
+      },
+      {
+        "id": "CVE-2026-160230",
+        "reason": "SQL injection via unvalidated adapter configuration allows operator-level users to manipulate underlying databases in industrial monitoring systems.",
+        "reason_en": "SQL injection via unvalidated adapter configuration allows operator-level users to manipulate underlying databases in industrial monitoring systems.",
+        "reason_zh": "通过未验证的适配器配置引发的SQL注入漏洞，允许操作员级用户在工业监控系统中操纵底层数据库。"
+      },
+      {
+        "id": "CVE-2026-160090",
+        "reason": "Incorrect authorization checks in OCO-Server allow group writers to deploy arbitrary packages to individual machines, violating strict OT deployment policies.",
+        "reason_en": "Incorrect authorization checks in OCO-Server allow group writers to deploy arbitrary packages to individual machines, violating strict OT deployment policies.",
+        "reason_zh": "OCO-Server中不正确的授权检查允许组写入者将任意软件包部署到单台机器，违反严格的OT部署策略。"
+      }
+    ],
+    "Web Security": [
+      {
+        "id": "CVE-2026-160414",
+        "reason": "Unauthenticated authentication bypass allows attackers to log in as any contact using only an email address, leading to complete account takeover and document manipulation.",
+        "reason_en": "Unauthenticated authentication bypass allows attackers to log in as any contact using only an email address, leading to complete account takeover and document manipulation.",
+        "reason_zh": "未认证的身份验证绕过漏洞使攻击者仅凭电子邮件地址即可冒充任何联系人登录，导致账户完全接管及文档篡改。"
+      },
+      {
+        "id": "CVE-2026-156692",
+        "reason": "Unauthenticated SQL injection in comment loading affects a widely deployed Joomla extension, enabling direct database extraction and potential full site compromise.",
+        "reason_en": "Unauthenticated SQL injection in comment loading affects a widely deployed Joomla extension, enabling direct database extraction and potential full site compromise.",
+        "reason_zh": "评论加载功能中的未认证SQL注入漏洞影响了一个广泛部署的Joomla扩展，使攻击者能够直接提取数据库数据并可能导致整个网站沦陷。"
+      },
+      {
+        "id": "CVE-2026-160390",
+        "reason": "Server-side request forgery in automation workflows lets authenticated users redirect internal fetch requests to scan corporate networks or exfiltrate sensitive data.",
+        "reason_en": "Server-side request forgery in automation workflows lets authenticated users redirect internal fetch requests to scan corporate networks or exfiltrate sensitive data.",
+        "reason_zh": "自动化工作流中的服务器端请求伪造漏洞允许已认证用户重定向内部获取请求，以扫描企业内部网络或窃取敏感数据。"
+      },
+      {
+        "id": "CVE-2023-7028",
+        "reason": "Widely exploited in the wild (CISA KEV), allows attackers to intercept password reset emails for any GitLab instance, compromising account recovery security.",
+        "reason_en": "Widely exploited in the wild (CISA KEV), allows attackers to intercept password reset emails for any GitLab instance, compromising account recovery security.",
+        "reason_zh": "已在野外被广泛利用（CISA KEV），使攻击者能够拦截任意GitLab实例的密码重置邮件，破坏账户恢复安全。"
+      },
+      {
+        "id": "CVE-2026-160086",
+        "reason": "Authentication bypass in goauthentik proxy outpost allows unauthenticated users to skip session validation, granting unauthorized access to protected applications.",
+        "reason_en": "Authentication bypass in goauthentik proxy outpost allows unauthenticated users to skip session validation, granting unauthorized access to protected applications.",
+        "reason_zh": "goauthentik代理节点中的身份验证绕过漏洞允许未认证用户跳过会话验证，从而获得对受保护应用的未授权访问。"
+      },
+      {
+        "id": "CVE-2026-109652",
+        "reason": "Server-side template injection in Frappe ERPNext allows authenticated operators to execute arbitrary expressions, potentially leading to full application compromise.",
+        "reason_en": "Server-side template injection in Frappe ERPNext allows authenticated operators to execute arbitrary expressions, potentially leading to full application compromise.",
+        "reason_zh": "Frappe ERPNext中的服务器端模板注入漏洞允许已认证的操作员执行任意表达式，可能导致整个应用程序沦陷。"
+      }
+    ],
+    "Databases & Middleware": [
+      {
+        "id": "CVE-2026-160212",
+        "reason": "Improper TLS certificate validation accepts any certificate before authentication, exposing database connectors to man-in-the-middle attacks and credential interception.",
+        "reason_en": "Improper TLS certificate validation accepts any certificate before authentication, exposing database connectors to man-in-the-middle attacks and credential interception.",
+        "reason_zh": "不当的TLS证书验证机制在认证前接受任意证书，使数据库连接器面临中间人攻击和凭据窃听风险。"
+      },
+      {
+        "id": "CVE-2023-54430",
+        "reason": "Default disabling of TLS verification in JavaScript event source libraries leaves applications vulnerable to session hijacking and data interception.",
+        "reason_en": "Default disabling of TLS verification in JavaScript event source libraries leaves applications vulnerable to session hijacking and data interception.",
+        "reason_zh": "JavaScript事件源库默认禁用TLS验证，导致应用程序易受会话劫持和数据窃听攻击。"
+      },
+      {
+        "id": "CVE-2026-160082",
+        "reason": "Improper certificate validation in the pgx PostgreSQL driver enables man-in-the-middle attacks using any public CA certificate, exposing database traffic.",
+        "reason_en": "Improper certificate validation in the pgx PostgreSQL driver enables man-in-the-middle attacks using any public CA certificate, exposing database traffic.",
+        "reason_zh": "pgx PostgreSQL驱动程序的证书验证不当漏洞，使得使用任意公共CA证书实施中间人攻击成为可能，导致数据库流量暴露。"
+      }
+    ],
+    "Other": [
+      {
+        "id": "CVE-2026-160397",
+        "reason": "Recursive array serialization bypasses VM memory budgets, causing rapid resource exhaustion and denial of service in expression evaluation engines.",
+        "reason_en": "Recursive array serialization bypasses VM memory budgets, causing rapid resource exhaustion and denial of service in expression evaluation engines.",
+        "reason_zh": "递归数组序列化绕过虚拟机内存预算限制，导致表达式求值引擎中资源迅速耗尽并引发拒绝服务。"
+      },
+      {
+        "id": "CVE-2026-160395",
+        "reason": "Symlink-based privilege escalation allows users to replace world-writable log files, tricking root daemons into executing arbitrary commands.",
+        "reason_en": "Symlink-based privilege escalation allows users to replace world-writable log files, tricking root daemons into executing arbitrary commands.",
+        "reason_zh": "基于符号链接的权限提升漏洞使用户能够替换全局可写的日志文件，诱骗root守护进程执行任意命令。"
+      },
+      {
+        "id": "CVE-2026-160131",
+        "reason": "OS command injection in LibreOffice conversion library allows attackers to execute arbitrary commands by manipulating output directories, affecting document processing pipelines.",
+        "reason_en": "OS command injection in LibreOffice conversion library allows attackers to execute arbitrary commands by manipulating output directories, affecting document processing pipelines.",
+        "reason_zh": "LibreOffice转换库中的OS命令注入漏洞使攻击者能够通过操纵输出目录执行任意命令，影响文档处理流水线。"
+      },
+      {
+        "id": "CVE-2026-158483",
+        "reason": "Heap out-of-bounds read/write in llama.cpp RPC server enables memory corruption and potential code execution via crafted tensor requests in AI inference services.",
+        "reason_en": "Heap out-of-bounds read/write in llama.cpp RPC server enables memory corruption and potential code execution via crafted tensor requests in AI inference services.",
+        "reason_zh": "llama.cpp RPC 服务器存在堆越界读写漏洞，可导致内存损坏及潜在代码执行，攻击者可通过向 AI 推理服务发送构造的张量请求利用该漏洞。"
+      },
+      {
+        "id": "CVE-2026-160106",
+        "reason": "Server-side request forgery in OpenStatus monitoring tools allows authenticated users to probe internal networks and exfiltrate sensitive data via crafted monitor configurations.",
+        "reason_en": "Server-side request forgery in OpenStatus monitoring tools allows authenticated users to probe internal networks and exfiltrate sensitive data via crafted monitor configurations.",
+        "reason_zh": "OpenStatus 监控工具存在服务端请求伪造漏洞，已认证用户可通过构造监控配置探测内部网络并窃取敏感数据。"
+      }
+    ]
+  },
+  "summary": "Today's threat landscape is dominated by web security and cloud infrastructure vulnerabilities featuring authentication bypasses, remote code execution, and server-side request forgery that threaten account integrity and system control. Critical vendor-specific risks include GitLab password reset interception, Frappe ERPNext template injection, Portainer container privilege escalation, and OpenStack metadata exposure, alongside dangerous memory corruption flaws in HAProxy and Solace network equipment. Furthermore, database middleware faces systemic man-in-the-middle risks due to improper TLS certificate validation, while industrial and IoT systems remain exposed to unauthenticated command injection and supply chain attestation failures.",
+  "summary_en": "Today's threat landscape is dominated by web security and cloud infrastructure vulnerabilities featuring authentication bypasses, remote code execution, and server-side request forgery that threaten account integrity and system control. Critical vendor-specific risks include GitLab password reset interception, Frappe ERPNext template injection, Portainer container privilege escalation, and OpenStack metadata exposure, alongside dangerous memory corruption flaws in HAProxy and Solace network equipment. Furthermore, database middleware faces systemic man-in-the-middle risks due to improper TLS certificate validation, while industrial and IoT systems remain exposed to unauthenticated command injection and supply chain attestation failures.",
+  "summary_zh": "当前威胁态势以 Web 安全与云基础设施漏洞为主，此类漏洞常涉及身份验证绕过、远程代码执行和服务端请求伪造，严重威胁账户完整性与系统控制权。关键厂商特定风险包括 GitLab 密码重置拦截、Frappe ERPNext 模板注入、Portainer 容器提权及 OpenStack 元数据泄露，同时 HAProxy 与 Solace 网络设备中存在高危内存破坏漏洞。此外，因 TLS 证书验证机制不当，数据库中间件面临系统性中间人攻击风险；工业系统与物联网设备则仍暴露于未授权命令注入及供应链证明失效的威胁之下。"
+}
