@@ -1,0 +1,195 @@
+{
+  "analysis_date": "2027-01-02",
+  "total_analyzed": 145,
+  "model": "qwen3.7-flash",
+  "categories": {
+    "Desktop OS": [
+      {
+        "id": "CVE-2026-163888",
+        "reason": "Incomplete recipe filter in calibre Content server allows authenticated users to bypass format validation and execute arbitrary code via malicious recipe archives targeting desktop readers.",
+        "reason_en": "Incomplete recipe filter in calibre Content server allows authenticated users to bypass format validation and execute arbitrary code via malicious recipe archives targeting desktop readers.",
+        "reason_zh": "calibre Content server 中不完整的食谱过滤器允许已认证用户绕过格式验证，并通过针对桌面阅读器的恶意食谱归档包执行任意代码。"
+      },
+      {
+        "id": "CVE-2026-160825",
+        "reason": "Lack of output size limits in pdf-reader LZW decoding enables attackers to trigger catastrophic memory exhaustion and application crashes via crafted PDF documents on desktop systems.",
+        "reason_en": "Lack of output size limits in pdf-reader LZW decoding enables attackers to trigger catastrophic memory exhaustion and application crashes via crafted PDF documents on desktop systems.",
+        "reason_zh": "pdf-reader 的 LZW 解码缺乏输出尺寸限制，攻击者可利用桌面系统上的构造 PDF 文档触发灾难性内存耗尽及应用程序崩溃。"
+      },
+      {
+        "id": "CVE-2026-155159",
+        "reason": "Allows attackers to exhaust system memory by triggering unbounded zlib inflation in crafted PDFs, severely impacting desktop applications that rely on this parser for document rendering.",
+        "reason_en": "Allows attackers to exhaust system memory by triggering unbounded zlib inflation in crafted PDFs, severely impacting desktop applications that rely on this parser for document rendering.",
+        "reason_zh": "该漏洞允许攻击者在构造的 PDF 中触发无界 zlib 解压缩，从而耗尽系统内存，严重破坏依赖该解析器进行文档渲染的桌面应用程序。"
+      }
+    ],
+    "Mobile Security": [],
+    "IoT Security": [
+      {
+        "id": "CVE-2025-70291",
+        "reason": "Heap-based buffer overflow in Denx U-Boot bootloader during the mv command implementation allows local attackers to escalate privileges or disrupt the boot sequence on embedded systems.",
+        "reason_en": "Heap-based buffer overflow in Denx U-Boot bootloader during the mv command implementation allows local attackers to escalate privileges or disrupt the boot sequence on embedded systems.",
+        "reason_zh": "Denx U-Boot 引导程序在执行 mv 命令时存在基于堆的缓冲区溢出漏洞，本地攻击者可借此提权或干扰嵌入式系统的启动流程。"
+      },
+      {
+        "id": "CVE-2026-162641",
+        "reason": "OS command injection in lrnselfreliance WROLPi archive microservice allows attackers to execute arbitrary commands via manipulated URL parameters, compromising containerized IoT workloads.",
+        "reason_en": "OS command injection in lrnselfreliance WROLPi archive microservice allows attackers to execute arbitrary commands via manipulated URL parameters, compromising containerized IoT workloads.",
+        "reason_zh": "lrnselfreliance WROLPi 归档微服务中存在操作系统命令注入漏洞，攻击者可通过篡改 URL 参数执行任意命令，从而导致容器化物联网工作负载被攻破。"
+      },
+      {
+        "id": "CVE-2026-155828",
+        "reason": "Exposes an OS command injection flaw in monitoring device configuration settings, potentially allowing remote attackers to execute arbitrary commands on connected IoT infrastructure.",
+        "reason_en": "Exposes an OS command injection flaw in monitoring device configuration settings, potentially allowing remote attackers to execute arbitrary commands on connected IoT infrastructure.",
+        "reason_zh": "监控设备配置设置中存在操作系统命令注入漏洞，可能导致远程攻击者在已连接的物联网基础设施上执行任意命令。"
+      }
+    ],
+    "Cloud Security": [
+      {
+        "id": "CVE-2026-127227",
+        "reason": "Identity provider broker login flow flaw in Red Hat Keycloak allows session manipulation, enabling attackers to hijack authenticated user sessions and bypass multi-factor authentication controls.",
+        "reason_en": "Identity provider broker login flow flaw in Red Hat Keycloak allows session manipulation, enabling attackers to hijack authenticated user sessions and bypass multi-factor authentication controls.",
+        "reason_zh": "Red Hat Keycloak 的身份提供商代理登录流程存在缺陷，可导致会话操纵，使攻击者能够劫持已认证用户会话并绕过多因素身份验证机制。"
+      },
+      {
+        "id": "CVE-2026-112264",
+        "reason": "Dockerfile instruction injection in BentoML allows attackers to embed arbitrary build commands via crafted configuration files, compromising container image integrity and supply chain security.",
+        "reason_en": "Dockerfile instruction injection in BentoML allows attackers to embed arbitrary build commands via crafted configuration files, compromising container image integrity and supply chain security.",
+        "reason_zh": "BentoML 中存在 Dockerfile 指令注入漏洞，攻击者可通过构造的配置文件嵌入任意构建命令，从而破坏容器镜像完整性及供应链安全。"
+      },
+      {
+        "id": "CVE-2027-26732",
+        "reason": "Improper link resolution in DVC allows attackers to escape workspace directories via symlinked outputs, potentially overwriting critical system files or injecting malicious artifacts into CI/CD pipelines.",
+        "reason_en": "Improper link resolution in DVC allows attackers to escape workspace directories via symlinked outputs, potentially overwriting critical system files or injecting malicious artifacts into CI/CD pipelines.",
+        "reason_zh": "DVC 中存在不正确的链接解析漏洞，攻击者可借助符号链接输出逃逸工作区目录，进而覆盖关键系统文件或向 CI/CD 流水线注入恶意工件。"
+      },
+      {
+        "id": "CVE-2026-156884",
+        "reason": "Enables remote code execution on cloud-hosted video conferencing nodes due to improper input validation, posing a critical risk to managed collaboration services.",
+        "reason_en": "Enables remote code execution on cloud-hosted video conferencing nodes due to improper input validation, posing a critical risk to managed collaboration services.",
+        "reason_zh": "因输入验证不当，该漏洞可在云托管视频会议节点上实现远程代码执行，对托管型协作服务构成严重威胁。"
+      }
+    ],
+    "Network Devices": [
+      {
+        "id": "CVE-2026-163802",
+        "reason": "Remote OS command injection in D-Link DCS-932L camera firmware allows unauthenticated attackers to execute arbitrary system commands, fully compromising the device and adjacent network segments.",
+        "reason_en": "Remote OS command injection in D-Link DCS-932L camera firmware allows unauthenticated attackers to execute arbitrary system commands, fully compromising the device and adjacent network segments.",
+        "reason_zh": "D-Link DCS-932L 摄像头固件中存在远程操作系统命令注入漏洞，未经身份验证的攻击者可执行任意系统命令，导致设备及周边网络段被完全接管。"
+      },
+      {
+        "id": "CVE-2026-163799",
+        "reason": "Remote OS command injection in D-Link DAP-1360 router firmware via CGI parameters enables complete device takeover and facilitates lateral movement within enterprise networks.",
+        "reason_en": "Remote OS command injection in D-Link DAP-1360 router firmware via CGI parameters enables complete device takeover and facilitates lateral movement within enterprise networks.",
+        "reason_zh": "D-Link DAP-1360 路由器固件中通过 CGI 参数存在远程操作系统命令注入漏洞，可导致设备被完全接管，并便于在企业网络内进行横向移动。"
+      },
+      {
+        "id": "CVE-2026-163801",
+        "reason": "Stack-based buffer overflow in D-Link DAP-1360 CGI handler can be triggered remotely to execute arbitrary code or cause persistent denial of service on affected routers.",
+        "reason_en": "Stack-based buffer overflow in D-Link DAP-1360 CGI handler can be triggered remotely to execute arbitrary code or cause persistent denial of service on affected routers.",
+        "reason_zh": "D-Link DAP-1360 CGI 处理器中存在基于栈的缓冲区溢出漏洞，可被远程触发以执行任意代码，或在受影响路由器上引发持续性拒绝服务。"
+      },
+      {
+        "id": "CVE-2026-158615",
+        "reason": "A zero-copy forwarding flaw in HAProxy can cause an out-of-bounds write that corrupts internal pointers, destabilizing high-performance network load balancers and reverse proxies.",
+        "reason_en": "A zero-copy forwarding flaw in HAProxy can cause an out-of-bounds write that corrupts internal pointers, destabilizing high-performance network load balancers and reverse proxies.",
+        "reason_zh": "HAProxy 中存在零拷贝转发缺陷，可能引发越界写入并破坏内部指针，导致高性能网络负载均衡器与反向代理运行失稳。"
+      }
+    ],
+    "Industrial Control": [
+      {
+        "id": "CVE-2026-149358",
+        "reason": "Features a built-in privileged service account with predictable credentials, already confirmed exploited in the wild, granting unauthorized control over critical HVAC and building management systems.",
+        "reason_en": "Features a built-in privileged service account with predictable credentials, already confirmed exploited in the wild, granting unauthorized control over critical HVAC and building management systems.",
+        "reason_zh": "该系统内置了凭据可预测的特权服务账户，且已在真实环境中被证实遭利用，攻击者可借此未经授权控制关键的暖通空调及楼宇管理系统。"
+      }
+    ],
+    "Web Security": [
+      {
+        "id": "CVE-2026-115934",
+        "reason": "Unauthenticated SQL injection in Craft CMS front-end search allows stacked query execution and direct administrator escalation, posing a critical risk to widely deployed CMS installations.",
+        "reason_en": "Unauthenticated SQL injection in Craft CMS front-end search allows stacked query execution and direct administrator escalation, posing a critical risk to widely deployed CMS installations.",
+        "reason_zh": "Craft CMS 前端搜索功能存在未授权 SQL 注入漏洞，支持执行堆叠查询并直接提权至管理员，对广泛部署的 CMS 实例构成严重威胁。"
+      },
+      {
+        "id": "CVE-2026-149920",
+        "reason": "Public GraphQL endpoints in Craft CMS enable unauthenticated remote code execution, allowing attackers to bypass authentication entirely and take over the underlying PHP environment.",
+        "reason_en": "Public GraphQL endpoints in Craft CMS enable unauthenticated remote code execution, allowing attackers to bypass authentication entirely and take over the underlying PHP environment.",
+        "reason_zh": "Craft CMS 公开的 GraphQL 端点可导致未授权远程代码执行，使攻击者能够完全绕过身份验证并接管底层 PHP 运行环境。"
+      },
+      {
+        "id": "CVE-2026-65691",
+        "reason": "Unsafe reflection in Microweber CMS allows unauthenticated attackers to invoke arbitrary loaded PHP classes via the public API route, leading to immediate remote code execution.",
+        "reason_en": "Unsafe reflection in Microweber CMS allows unauthenticated attackers to invoke arbitrary loaded PHP classes via the public API route, leading to immediate remote code execution.",
+        "reason_zh": "Microweber CMS 中存在不安全的反射漏洞，未授权攻击者可通过公开 API 路由调用任意已加载的 PHP 类，从而直接导致远程代码执行。"
+      },
+      {
+        "id": "CVE-2026-159730",
+        "reason": "Object injection vulnerability in AutomatorWP plugin enables unauthenticated attackers to deserialize malicious payloads, resulting in arbitrary code execution on vulnerable WordPress sites.",
+        "reason_en": "Object injection vulnerability in AutomatorWP plugin enables unauthenticated attackers to deserialize malicious payloads, resulting in arbitrary code execution on vulnerable WordPress sites.",
+        "reason_zh": "AutomatorWP 插件存在对象注入漏洞，未授权攻击者可反序列化恶意载荷，导致目标 WordPress 站点发生任意代码执行。"
+      },
+      {
+        "id": "CVE-2026-160013",
+        "reason": "Remote code inclusion flaw in Contest Gallery permits attackers to inject and execute arbitrary PHP code through user-managed galleries, bypassing standard upload restrictions.",
+        "reason_en": "Remote code inclusion flaw in Contest Gallery permits attackers to inject and execute arbitrary PHP code through user-managed galleries, bypassing standard upload restrictions.",
+        "reason_zh": "Contest Gallery 存在远程代码包含漏洞，攻击者可借助用户管理的图库注入并执行任意 PHP 代码，从而绕过常规上传限制。"
+      },
+      {
+        "id": "CVE-2026-160777",
+        "reason": "Exploits a Slack import flag misconfiguration to bypass authentication entirely, already confirmed exploited in the wild against IT service management platforms.",
+        "reason_en": "Exploits a Slack import flag misconfiguration to bypass authentication entirely, already confirmed exploited in the wild against IT service management platforms.",
+        "reason_zh": "该漏洞利用 Slack 导入标志的错误配置完全绕过身份验证，且已在真实环境中被证实用于攻击 IT 服务管理平台。"
+      }
+    ],
+    "Databases & Middleware": [
+      {
+        "id": "CVE-2026-163904",
+        "reason": "Stored SQL injection in PostGIS topology extension allows database roles to inject malicious SQL via unescaped topology names, threatening data integrity and enabling privilege escalation.",
+        "reason_en": "Stored SQL injection in PostGIS topology extension allows database roles to inject malicious SQL via unescaped topology names, threatening data integrity and enabling privilege escalation.",
+        "reason_zh": "PostGIS 拓扑扩展中存在存储型 SQL 注入漏洞，数据库角色可通过未转义的拓扑名称注入恶意 SQL，危及数据完整性并实现权限提升。"
+      },
+      {
+        "id": "CVE-2026-163880",
+        "reason": "Prototype pollution in Countly Server analytics middleware allows unauthenticated attackers to manipulate core object properties, potentially disrupting service functionality and exposing internal telemetry data.",
+        "reason_en": "Prototype pollution in Countly Server analytics middleware allows unauthenticated attackers to manipulate core object properties, potentially disrupting service functionality and exposing internal telemetry data.",
+        "reason_zh": "Countly Server 分析中间件存在原型链污染漏洞，未授权攻击者可操纵核心对象属性，可能导致服务功能中断及内部遥测数据泄露。"
+      },
+      {
+        "id": "CVE-2026-157950",
+        "reason": "Leverages predictable session identifiers in the Model Context Protocol server implementation, allowing authenticated attackers to intercept or manipulate transient connections within Java-based middleware frameworks.",
+        "reason_en": "Leverages predictable session identifiers in the Model Context Protocol server implementation, allowing authenticated attackers to intercept or manipulate transient connections within Java-based middleware frameworks.",
+        "reason_zh": "该漏洞利用 Model Context Protocol 服务器实现中可预测的会话标识符，使已认证攻击者能够拦截或篡改基于 Java 的中间件框架内的临时连接。"
+      }
+    ],
+    "Other": [
+      {
+        "id": "CVE-2026-163887",
+        "reason": "Insecure deserialization in huggingface_hub allows attackers to bypass safetensors validation by publishing malicious model shards, leading to remote code execution in ML development environments.",
+        "reason_en": "Insecure deserialization in huggingface_hub allows attackers to bypass safetensors validation by publishing malicious model shards, leading to remote code execution in ML development environments.",
+        "reason_zh": "huggingface_hub 存在不安全的反序列化漏洞，攻击者可通过发布恶意模型分片绕过 safetensors 验证，进而在机器学习开发环境中实现远程代码执行。"
+      },
+      {
+        "id": "CVE-2027-26734",
+        "reason": "Insecure deserialization in BEIR framework passes unsanitized pickle files to load functions, enabling arbitrary code execution when researchers process embedding datasets locally.",
+        "reason_en": "Insecure deserialization in BEIR framework passes unsanitized pickle files to load functions, enabling arbitrary code execution when researchers process embedding datasets locally.",
+        "reason_zh": "BEIR 框架存在不安全的反序列化漏洞，会将未过滤的 pickle 文件直接传入加载函数，研究人员在本地处理嵌入数据集时将面临任意代码执行风险。"
+      },
+      {
+        "id": "CVE-2026-34418",
+        "reason": "Missing authentication on MikoPBX REST endpoints allows unauthenticated attackers to download sensitive call recordings, violating privacy compliance and exposing organizational communications.",
+        "reason_en": "Missing authentication on MikoPBX REST endpoints allows unauthenticated attackers to download sensitive call recordings, violating privacy compliance and exposing organizational communications.",
+        "reason_zh": "MikoPBX REST 接口缺失身份验证机制，未授权攻击者可下载敏感通话录音，导致隐私合规违规及企业内部通信泄露。"
+      },
+      {
+        "id": "CVE-2026-163738",
+        "reason": "Passes untrusted scientific data file tokens directly to Python's eval(), enabling arbitrary code execution when researchers or analysts open malicious simulation files.",
+        "reason_en": "Passes untrusted scientific data file tokens directly to Python's eval(), enabling arbitrary code execution when researchers or analysts open malicious simulation files.",
+        "reason_zh": "该漏洞将不可信的科学数据文件令牌直接传入 Python 的 eval() 函数，研究人员或分析师打开恶意仿真文件时将触发任意代码执行。"
+      }
+    ]
+  },
+  "summary": "Today's vulnerability landscape is dominated by remote code execution and operating system command injection flaws across web security, network devices, and IoT security categories. Prominent compromises affect widely deployed content management systems such as Craft CMS and WordPress extensions, alongside enterprise networking hardware from D-Link and load balancers running HAProxy. Cloud security and development tooling also faced significant exposure through configuration weaknesses in Red Hat Keycloak and BentoML, while machine learning environments introduced insecure deserialization risks. Collectively, these findings highlight a persistent reliance on unauthenticated exploitation vectors and inadequate input validation across critical software ecosystems.",
+  "summary_en": "Today's vulnerability landscape is dominated by remote code execution and operating system command injection flaws across web security, network devices, and IoT security categories. Prominent compromises affect widely deployed content management systems such as Craft CMS and WordPress extensions, alongside enterprise networking hardware from D-Link and load balancers running HAProxy. Cloud security and development tooling also faced significant exposure through configuration weaknesses in Red Hat Keycloak and BentoML, while machine learning environments introduced insecure deserialization risks. Collectively, these findings highlight a persistent reliance on unauthenticated exploitation vectors and inadequate input validation across critical software ecosystems.",
+  "summary_zh": "当前漏洞态势以 Web 安全、网络设备与物联网领域的远程代码执行及操作系统命令注入漏洞为主。主要受损目标包括广泛部署的内容管理系统（如 Craft CMS 与 WordPress 扩展）、D-Link 企业级网络设备以及运行 HAProxy 的负载均衡器。云安全与开发工具也因 Red Hat Keycloak 和 BentoML 的配置缺陷遭受严重威胁，同时机器学习环境引入了不安全的反序列化风险。综合来看，这些发现凸显了关键软件生态系统中对未授权利用路径的持续依赖及输入验证机制的普遍不足。"
+}
